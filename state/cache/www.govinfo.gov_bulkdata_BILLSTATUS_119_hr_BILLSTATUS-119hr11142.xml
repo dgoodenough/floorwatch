@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<billStatus>
+  <version>3.0.0</version>
+  <bill>
+    <number>11142</number>
+    <updateDate>2026-12-04T09:06:16Z</updateDate>
+    <updateDateIncludingText>2026-12-04T09:06:16Z</updateDateIncludingText>
+    <originChamber>House</originChamber>
+    <originChamberCode>H</originChamberCode>
+    <type>HR</type>
+    <introducedDate>2026-11-24</introducedDate>
+    <congress>119</congress>
+    <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/11142</legislationUrl>
+    <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 178 (Tuesday, November 24, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. STEIL:H.R. 11142.Congress has the power to enact this legislation pursuantto the following:Article I, Section 4, Clause 1 of the Constitution.[Page H6333]</pre>]]></constitutionalAuthorityStatementText>
+    <committees>
+      <item>
+        <systemCode>hsha00</systemCode>
+        <name>Committee on House Administration</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-11-24T17:00:30Z</date>
+          </item>
+        </activities>
+      </item>
+    </committees>
+    <relatedBills>
+      <item>
+        <title>Stop Insider Trading Act</title>
+        <congress>119</congress>
+        <number>7008</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-09-30</actionDate>
+          <text>Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 253.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>House</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Stop Insider Trading Act</title>
+        <congress>119</congress>
+        <number>4134</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-03-18</actionDate>
+          <text>Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.</title>
+        <congress>119</congress>
+        <number>1679</number>
+        <type>HRES</type>
+        <latestAction>
+          <actionDate>2026-12-02</actionDate>
+          <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+          <actionTime>15:02:30</actionTime>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>House</identifiedBy>
+          </item>
+          <item>
+            <type>Procedurally related</type>
+            <identifiedBy>House</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+    </relatedBills>
+    <actions>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <actionTime>10:15:06</actionTime>
+        <text>Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.</text>
+        <type>Floor</type>
+        <actionCode>H1L210</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-11-24</actionDate>
+        <text>Referred to the House Committee on House Administration.</text>
+        <type>IntroReferral</type>
+        <actionCode>H11100</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsha00</systemCode>
+            <name>Committee on House Administration</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-11-24</actionDate>
+        <text>Introduced in House</text>
+        <type>IntroReferral</type>
+        <actionCode>Intro-H</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-11-24</actionDate>
+        <text>Introduced in House</text>
+        <type>IntroReferral</type>
+        <actionCode>1000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+    </actions>
+    <sponsors>
+      <item>
+        <bioguideId>S001213</bioguideId>
+        <fullName>Rep. Steil, Bryan [R-WI-1]</fullName>
+        <firstName>Bryan</firstName>
+        <lastName>Steil</lastName>
+        <party>R</party>
+        <state>WI</state>
+        <district>1</district>
+        <isByRequest>N</isByRequest>
+      </item>
+    </sponsors>
+    <policyArea>
+      <name>Congress</name>
+    </policyArea>
+    <subjects>
+      <legislativeSubjects>
+        <item>
+          <name>Family relationships</name>
+          <updateDate>2026-12-03T18:47:09Z</updateDate>
+        </item>
+        <item>
+          <name>Financial services and investments</name>
+          <updateDate>2026-12-03T18:46:51Z</updateDate>
+        </item>
+        <item>
+          <name>Government ethics and transparency, public corruption</name>
+          <updateDate>2026-12-03T18:46:56Z</updateDate>
+        </item>
+        <item>
+          <name>Government information and archives</name>
+          <updateDate>2026-12-03T18:47:03Z</updateDate>
+        </item>
+        <item>
+          <name>Members of Congress</name>
+          <updateDate>2026-12-03T18:46:39Z</updateDate>
+        </item>
+        <item>
+          <name>Securities</name>
+          <updateDate>2026-12-03T18:46:45Z</updateDate>
+        </item>
+      </legislativeSubjects>
+      <policyArea>
+        <name>Congress</name>
+        <updateDate>2026-11-25T17:27:43Z</updateDate>
+      </policyArea>
+    </subjects>
+    <summaries>
+      <summary>
+        <versionCode>00</versionCode>
+        <actionDate>2026-11-24</actionDate>
+        <actionDesc>Introduced in House</actionDesc>
+        <updateDate>2026-11-25T20:24:49Z</updateDate>
+        <text><![CDATA[<p><strong>Stop Insider Trading Act</strong></p><p>This bill generally prohibits Members of Congress and their spouses and dependent children from purchasing stocks and requires public notice before these individuals may sell stocks.</p><p>Specifically, Members of Congress and the spouses and dependent children of Members may not purchase covered investments. Between 7 and 14 days before a Member or a covered spouse or dependent sells a covered investment, the relevant Member must file public notice of the intent to sell with the Clerk of the House of Representatives or the Secretary of the Senate. The Clerk or Secretary must publish this notice online. If the individual decides not to sell the covered investment, the notice must be withdrawn.</p><p>Under the bill, a <em>covered investment</em> is a security issued by a publicly traded company or a comparable economic interest. Some investments are exempt, including interest in a widely held investment fund and certain investments held in a trust.</p><p>Violations of these provisions are subject to a fee and, in the case of a purchase, a requirement to sell the covered investment. The fee must equal the sum of (1) the greater of $2,000 or 10% of the transaction value, and (2) any net gain realized from the transaction during a specified period. The fee may not be paid using campaign donations or Members’ official allowances.</p><p>Certain transactions by covered spouses and dependents are permitted, including&nbsp;trades&nbsp;made as part of employment compensation and the automatic reinvestment of dividends into the same stock or interest.</p>]]></text>
+      </summary>
+    </summaries>
+    <title>Stop Insider Trading Act</title>
+    <titles>
+      <item>
+        <titleType>Display Title</titleType>
+        <titleTypeCode>45</titleTypeCode>
+        <title>Stop Insider Trading Act</title>
+        <updateDate>2026-11-25T09:23:39Z</updateDate>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Introduced</titleType>
+        <titleTypeCode>101</titleTypeCode>
+        <title>Stop Insider Trading Act</title>
+        <updateDate>2026-11-25T09:23:38Z</updateDate>
+        <billTextVersionName>Introduced in House</billTextVersionName>
+        <billTextVersionCode>IH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title as Introduced</titleType>
+        <titleTypeCode>6</titleTypeCode>
+        <title>To amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes.</title>
+        <updateDate>2026-11-25T09:18:46Z</updateDate>
+        <billTextVersionName>Introduced in House</billTextVersionName>
+        <billTextVersionCode>IH</billTextVersionCode>
+      </item>
+    </titles>
+    <textVersions>
+      <item>
+        <type>Introduced in House</type>
+        <date>2026-11-24T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr11142ih/xml/BILLS-119hr11142ih.xml</url>
+          </item>
+        </formats>
+      </item>
+    </textVersions>
+    <latestAction>
+      <actionDate>2026-12-01</actionDate>
+      <text>Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.</text>
+      <actionTime>10:15:06</actionTime>
+    </latestAction>
+  </bill>
+  <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:format>text/xml</dc:format>
+    <dc:language>EN</dc:language>
+    <dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+    <dc:contributor>Congressional Research Service, Library of Congress</dc:contributor>
+    <dc:description>This file contains bill summaries and statuses for federal legislation. A bill summary describes the most significant provisions of a piece of legislation and details the effects the legislative text may have on current law and federal programs. Bill summaries are authored by the Congressional Research Service (CRS) of the Library of Congress. As stated in Public Law 91-510 (2 USC 166 (d)(6)), one of the duties of CRS is "to prepare summaries and digests of bills and resolutions of a public general nature introduced in the Senate or House of Representatives". For more information, refer to the User Guide that accompanies this file.</dc:description>
+  </dublinCore>
+</billStatus>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<legislative_activity>
+<legislative_header>CURRENT HOUSE FLOOR PROCEEDINGS</legislative_header>
+<legislative_day date="20261127" previous-legislative-day-convened="20261124T12:00:00">LEGISLATIVE DAY OF NOVEMBER 27, 2026 </legislative_day>
+<legislative_congress congress="119" session="2"> 119TH CONGRESS - SECOND SESSION </legislative_congress>
+<language>en-us</language>
+<copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+<pubDate>Sun, 29 Nov 2026 08:00:01 EST</pubDate>
+<floor_actions>
+<legislative_day_finished next-legislative-day-convenes="20261130T12:00">Yes</legislative_day_finished>
+<floor_action act-id="H61000" update-date-time="20261127T12:22" unique-id="47246">
+<action_time for-search="20261127T12:04:38">12:04:38 P.M. -</action_time>
+<action_description>
+The Speaker announced that the House do now adjourn pursuant to clause 13 of Rule I. The next meeting is scheduled for 12:00 p.m. on November 30, 2026.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261127T12:20" unique-id="47244">
+<action_time for-search="20261127T12:03:26">12:03:26 P.M. -</action_time>
+<action_description>
+National Advisory Committee on Institutional Quality and Integrity - Pursuant to 20 U.S.C 1011c, and the order of the House of January 3, 2025, the Speaker appointed, for a term of six years, upon the recommendation of the Majority Leader: Ms. Jennifer Blum, Arlington, Virginia, Mr. Mark Brenner, Phoenix, Arizona, and Ms. Erin Valdez, Cedar Park, Texas, and upon the recommendation of the Minority Leader: Mr. Benjamin Cannon, Portland, Oregon.
+</action_description>
+</floor_action>
+<floor_action act-id="H24800" update-date-time="20261127T12:10" unique-id="47243">
+<action_time for-search="20261127T12:02:25">12:02:25 P.M. -</action_time>
+<action_description>
+The House received a communication from Representative Hern (OK) wherein he resigns as a member of the House of Representatives effective on November 27, 2026.
+</action_description>
+</floor_action>
+<floor_action act-id="H24500" update-date-time="20261127T12:09" unique-id="47241">
+<action_time for-search="20261127T12:02:20">12:02:20 P.M. -</action_time>
+<action_description>
+The House received a message from the Clerk. Pursuant to the permission granted in Clause 2(h) of Rule II of the Rules of the U.S. House of Representatives, the Clerk notified the House that he had received the following message from the Secretary of the Senate on November 24, 2026, at 3:24 p.m.: That the Senate passed <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/2347">H.R. 2347</a> with an amendment.
+</action_description>
+</floor_action>
+<floor_action act-id="H2C000" update-date-time="20261127T12:04" unique-id="47240">
+<action_time for-search="20261127T12:01:44">12:01:44 P.M. -</action_time>
+<action_description>
+PLEDGE OF ALLEGIANCE - The Chair led the House in reciting the Pledge of Allegiance to the Flag.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261127T12:04" unique-id="47239">
+<action_time for-search="20261127T12:01:34">12:01:34 P.M. -</action_time>
+<action_description>
+SPEAKER'S APPROVAL OF THE JOURNAL - Pursuant to clause 13 of Rule I, the Journal of the last day's proceedings was approved.
+</action_description>
+</floor_action>
+<floor_action act-id="H21000" update-date-time="20261127T12:00" unique-id="47238">
+<action_time for-search="20261127T12:00:18">12:00:18 P.M. -</action_time>
+<action_description>
+Today's prayer was offered by the House Chaplain, Chaplain Margaret Grun Kibben.
+</action_description>
+</floor_action>
+<floor_action act-id="H22000" update-date-time="20261127T12:00" unique-id="47237">
+<action_time for-search="20261127T12:00:05">12:00:05 P.M. -</action_time>
+<action_description>
+The Speaker designated the Honorable Adrian Smith to act as Speaker pro tempore for today.
+</action_description>
+</floor_action>
+<floor_action act-id="H20100" update-date-time="20261127T12:00" unique-id="47236">
+<action_time for-search="20261127T12:00:00">12:00:00 P.M. -</action_time>
+<action_description>
+The House convened, starting a new legislative day.
+</action_description>
+</floor_action>
+</floor_actions>
+</legislative_activity>

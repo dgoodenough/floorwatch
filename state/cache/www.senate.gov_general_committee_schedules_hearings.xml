@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?><css_meetings_scheduled>
+  <meeting>
+    <cmte_code/>
+    <committee/>
+    <type/>
+    <date>05-DEC-2026</date>
+    <date_iso_8601>2026-12-05</date_iso_8601>
+    <day_of_week>Today</day_of_week>
+    <time>12:00:00</time>
+    <room/>
+    <matter>No committee hearings scheduled</matter>
+    <video_url/>
+    <senate_cable_channel/>
+  </meeting>
+  <meeting>
+    <identifier>338917</identifier>
+    <last_update>12-02-2026 05:39:56 PM</last_update>
+    <last_update_iso_8601>2026-12-02T17:39:56.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>JCSE00</cmte_code>
+    <committee>Commission on Security and Cooperation in Europe</committee>
+    <type>Open Hearing</type>
+    <date>07-DEC-2026 12:00 PM</date>
+    <date_iso_8601>2026-12-07</date_iso_8601>
+    <day_of_week>Monday</day_of_week>
+    <time>12:00 PM</time>
+    <time_iso_8601>12:00:00</time_iso_8601>
+    <room>RHOB-2247</room>
+    <video_url>https://www.senate.gov/isvp/?comm=csce&amp;filename=csce120726</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>To receive a briefing on the war spillover into the Baltic States, focusing on drones, electronic warfare, and sabotage.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338913</identifier>
+    <last_update>12-01-2026 06:18:40 PM</last_update>
+    <last_update_iso_8601>2026-12-01T18:18:40.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSJU00</cmte_code>
+    <committee>Judiciary</committee>
+    <type>Open Business Meeting</type>
+    <date>08-DEC-2026 09:00 AM</date>
+    <date_iso_8601>2026-12-08</date_iso_8601>
+    <day_of_week>Tuesday</day_of_week>
+    <time>09:00 AM</time>
+    <time_iso_8601>09:00:00</time_iso_8601>
+    <room>SH-216</room>
+    <video_url>https://www.senate.gov/isvp/?comm=judiciary&amp;filename=judiciary120826</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents>
+      <AssociatedDocument congress="119" document_description="Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee, vice Thomas A. Varlan, retiring." document_num="1272" document_prefix="PN" partition="01"/>
+      <AssociatedDocument congress="119" document_description="Philip Axt , of North Dakota, to be United States District Judge for the District of North Dakota, vice Daniel Mack Traynor, elevated." document_num="1272" document_prefix="PN" partition="02"/>
+      <AssociatedDocument congress="119" document_description="Bradford J. Kelley, of Louisiana, to be United States District Judge for the Eastern District of Louisiana, vice Anna St. John, resigning." document_num="1272" document_prefix="PN" partition="06"/>
+      <AssociatedDocument congress="119" document_description="Arthur Kleinschmidt, of Virginia, to be an Assistant Attorney General, vice Amy Lefkowitz Solomon, resigned." document_num="1428" document_prefix="PN" partition="0 "/>
+      <AssociatedDocument congress="119" document_description="Philip Lawrence Aubart, of North Carolina, to be United States District Judge for the Middle District of North Carolina, vice William Lindsay Osteen, Jr., retiring." document_num="1429" document_prefix="PN" partition="01"/>
+      <AssociatedDocument congress="119" document_description="Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, vice Leslie Southwick, retiring." document_num="1429" document_prefix="PN" partition="02"/>
+      <AssociatedDocument congress="119" document_description="Joseph Patrick Falvey, of Indiana, to be United States District Judge for the Northern District of Indiana, vice Philip P. Simon, retiring." document_num="1429" document_prefix="PN" partition="05"/>
+      <AssociatedDocument congress="119" document_description="Eric James Hamilton, of Nebraska, to be United States District Judge for the District of Nebraska, vice Robert F. Rossiter, Jr., retiring." document_num="1429" document_prefix="PN" partition="07"/>
+      <AssociatedDocument congress="119" document_description="Brian S. Meyers, of North Carolina, to be United States District Judge for the Eastern District of North Carolina, vice Terrence W. Boyle, retiring." document_num="1429" document_prefix="PN" partition="08"/>
+      <AssociatedDocument congress="119" document_description="James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, vice Bobby E. Shepherd, retiring." document_num="1478" document_prefix="PN" partition="0 "/>
+      <AssociatedDocument congress="119" document_description="William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina, vice Timothy M. Cain, retired." document_num="1505" document_prefix="PN" partition="02"/>
+      <AssociatedDocument congress="119" document_description="James P. Sullivan, of Texas, to be United States District Judge for the Western District of Texas, vice Alan D. Albright, resigned." document_num="1505" document_prefix="PN" partition="03"/>
+    </Documents>
+    <matter>Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District Judge for the Eastern District of Tennessee, Philip Lawrence Aubart, to be United States District Judge for the Middle District of North Carolina, Philip Axt, to be United States District Judge for the District of North Dakota, Joseph Patrick Falvey, to be United States District Judge for the Northern District of Indiana, Eric James Hamilton, to be United States District Judge for the District of Nebraska, Bradford J. Kelley, to be United States District Judge for the Eastern District of Louisiana, William Grayson Lambert, to be United States District Judge for the District of South Carolina, Brian S. Meyers, to be United States District Judge for the Eastern District of North Carolina, and James P. Sullivan, to be United States District Judge for the Western District of Texas, and Arthur Kleinschmidt, of Virginia, to be an Assistant Attorney General, Department of Justice.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338914</identifier>
+    <last_update>12-01-2026 06:36:18 PM</last_update>
+    <last_update_iso_8601>2026-12-01T18:36:18.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSCM00</cmte_code>
+    <committee>Commerce, Science, and Transportation</committee>
+    <type>Open Business Meeting</type>
+    <date>08-DEC-2026 10:00 AM</date>
+    <date_iso_8601>2026-12-08</date_iso_8601>
+    <day_of_week>Tuesday</day_of_week>
+    <time>10:00 AM</time>
+    <time_iso_8601>10:00:00</time_iso_8601>
+    <room>SR-253</room>
+    <video_url>https://www.senate.gov/isvp/?comm=commerce&amp;filename=commerce120826</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents>
+      <AssociatedDocument congress="119" document_description="Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner for the term of seven years from September 26, 2026, vice Alvaro M. Bedoya, term expired." document_num="1425" document_prefix="PN" partition="0 "/>
+      <AssociatedDocument congress="119" document_description="Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation, vice Christopher A. Coes, resigned." document_num="1430" document_prefix="PN" partition="09"/>
+      <AssociatedDocument congress="119" document_description="Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission for a term of seven years from October 27, 2026. (Reappointment)" document_num="1479" document_prefix="PN" partition="09"/>
+    </Documents>
+    <matter>Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338919</identifier>
+    <last_update>12-03-2026 10:47:27 AM</last_update>
+    <last_update_iso_8601>2026-12-03T10:47:27.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSEG00</cmte_code>
+    <committee>Energy and Natural Resources</committee>
+    <type>Open Hearing</type>
+    <date>09-DEC-2026 09:30 AM</date>
+    <date_iso_8601>2026-12-09</date_iso_8601>
+    <day_of_week>Wednesday</day_of_week>
+    <time>09:30 AM</time>
+    <time_iso_8601>09:30:00</time_iso_8601>
+    <room>SD-366</room>
+    <video_url>https://www.senate.gov/isvp/?comm=energy&amp;filename=energy120926</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents>
+      <AssociatedDocument congress="119" document_description="A bill to require the Department of the Interior and the Department of Agriculture to establish online portals to accept, process, and dispose of certain Form 299s, and for other purposes." document_num="1665" document_prefix="HR"/>
+      <AssociatedDocument congress="119" document_description="A bill to reestablish the National Coal Council in the Department of Energy to provide advice and recommendations to the Secretary of Energy on matters related to coal and the coal industry, and for other purposes." document_num="3015" document_prefix="HR"/>
+      <AssociatedDocument congress="119" document_description="A bill to require the Secretary of the Interior to carry out a program for Post-Disaster Reforestation and Restoration Program, and for other purposes." document_num="528" document_prefix="HR"/>
+      <AssociatedDocument congress="119" document_description="A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, and for other purposes." document_num="1052" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to authorize certain States to take certain actions on certain Federal land to secure an international border of the United States, and for other purposes." document_num="157" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to authorize the Secretary of the Interior to provide funding for the National Law Enforcement Museum, and for other purposes." document_num="3719" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to amend the Uranium Mill Tailings Radiation Control Act of 1978 to extend the authorization of a disposal site in Mesa County, Colorado, until the site is filled to designed capacity." document_num="4005" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to designate the POW/MIA Memorial and Museum in Jacksonville, Florida, as the National POW/MIA Memorial and Museum, and for other purposes." document_num="4282" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to designate as a component of the National Heritage Area System the Arkansas Delta National Heritage Area in the State of Arkansas, and for other purposes." document_num="5422" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to establish a National Critical Minerals Council within the Executive Office of the President to develop and coordinate the implementation of a national critical mineral and material strategy for the United States, and for other purposes." document_num="5587" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to amend the Secure Rural Schools and Community Self-Determination Act of 2000 to restore the full 75-percent payment to counties from the Oregon and California land-grant fund, and for other purposes." document_num="5607" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to extend the Secure Rural Schools and Community Self-Determination Act of 2000, and for other purposes." document_num="5608" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to amend the Wild and Scenic Rivers Act to designate certain river segments in the State of Oregon as components of the National Wild and Scenic Rivers System, and for other purposes." document_num="5647" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to make additional Federal public land available for selection under the Alaska Native Vietnam era veterans land allotment program, and for other purposes." document_num="5649" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to establish the Lone Star Coastal National Recreation Area to conserve, protect, and promote the economic benefits of the natural, cultural, and recreational resources of the Upper and Middle Texas Gulf Coast as a unit of the National Park System." document_num="5677" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to amend the Mineral Leasing Act for Acquired Lands and the Mineral Leasing Act to increase the State share of oil and gas leasing revenue from acquired lands, and for other purposes." document_num="5688" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to provide for the replacement of the plaque at Lincoln Memorial commemorating the &quot;I Have a Dream&quot; speech of Martin Luther King, Jr." document_num="5690" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area." document_num="5759" document_prefix="SN"/>
+      <AssociatedDocument congress="119" document_description="A bill to prohibit natural asset companies from entering into any agreement with respect to land in the State of Utah or natural assets on or in land in the State of Utah." document_num="941" document_prefix="SN"/>
+    </Documents>
+    <matter>Hearings to examine S.157, to authorize certain States to take certain actions on certain Federal land to secure an international border of the United States, S.941, to prohibit natural asset companies from entering into any agreement with respect to land in the State of Utah or natural assets on or in land in the State of Utah, S.1052, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, S.3719, to authorize the Secretary of the Interior to provide funding for the National Law Enforcement Museum, S.4005, to amend the Uranium Mill Tailings Radiation Control Act of 1978 to extend the authorization of a disposal site in Mesa County, Colorado, until the site is filled to designed capacity, S.4282, to designate the POW/MIA Memorial and Museum in Jacksonville, Florida, as the National POW/MIA Memorial and Museum, S.5422, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to designate as a component of the National Heritage Area System the Arkansas Delta National Heritage Area in the State of Arkansas, S.5587, to establish a National Critical Minerals Council within the Executive Office of the President to develop and coordinate the implementation of a national critical mineral and material strategy for the United States, S.5607, to amend the Secure Rural Schools and Community Self-Determination Act of 2000 to restore the full 75-percent payment to counties from the Oregon and California land-grant fund, S.5608, to extend the Secure Rural Schools and Community Self-Determination Act of 2000, S.5647, to amend the Wild and Scenic Rivers Act to designate certain river segments in the State of Oregon as components of the National Wild and Scenic Rivers System, S.5649, to make additional Federal public land available for selection under the Alaska Native Vietnam era veterans land allotment program, S.5677, to establish the Lone Star Coastal National Recreation Area to conserve, protect, and promote the economic benefits of the natural, cultural, and recreational resources of the Upper and Middle Texas Gulf Coast as a unit of the National Park System, S.5688, to amend the Mineral Leasing Act for Acquired Lands and the Mineral Leasing Act to increase the State share of oil and gas leasing revenue from acquired lands, S.5690, to provide for the replacement of the plaque at Lincoln Memorial commemorating the "I Have a Dream" speech of Martin Luther King, Jr, S.5759, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area, H.R.528, to require the Secretary of the Interior to carry out a program for Post-Disaster Reforestation and Restoration Program, an original bill to promote fish habitat through the enhancement of certain offshore oil and gas platforms and pipelines as artificial reefs, an original bill to authorize restoration and water-management projects in the Great Salt Lake Basin, to direct the evaluation of Federal reclamation projects in the State of Utah for efficiency and rediversion opportunities, to authorize installation of operable gates along the Great Salt Lake causeway, to authorize appropriations therefor, to deauthorize uncommenced or nonredirected Federal reclamation authorizations in the State of Utah,  H.R.1665, to require the Department of the Interior and the Department of Agriculture to establish online portals to accept, process, and dispose of certain Form 299s, and H.R.3015, to reestablish the National Coal Council in the Department of Energy to provide advice and recommendations to the Secretary of Energy on matters related to coal and the coal industry.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338918</identifier>
+    <last_update>12-02-2026 05:43:33 PM</last_update>
+    <last_update_iso_8601>2026-12-02T17:43:33.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SLIN00</cmte_code>
+    <committee>Intelligence</committee>
+    <type>Open Hearing</type>
+    <date>09-DEC-2026 03:00 PM</date>
+    <date_iso_8601>2026-12-09</date_iso_8601>
+    <day_of_week>Wednesday</day_of_week>
+    <time>03:00 PM</time>
+    <time_iso_8601>15:00:00</time_iso_8601>
+    <room>SH-216</room>
+    <video_url>https://www.senate.gov/isvp/?comm=intel&amp;filename=intel120926</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine how China-linked transnational criminal organizations affect the American people.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338916</identifier>
+    <last_update>12-02-2026 03:41:18 PM</last_update>
+    <last_update_iso_8601>2026-12-02T15:41:18.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SPAG00</cmte_code>
+    <committee>Aging</committee>
+    <type>Open Hearing</type>
+    <date>09-DEC-2026 03:30 PM</date>
+    <date_iso_8601>2026-12-09</date_iso_8601>
+    <day_of_week>Wednesday</day_of_week>
+    <time>03:30 PM</time>
+    <time_iso_8601>15:30:00</time_iso_8601>
+    <room>SD-G50</room>
+    <video_url>https://www.senate.gov/isvp/?comm=aging&amp;filename=aging120926</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine fraud and American seniors, focusing on information you need to know.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338915</identifier>
+    <last_update>12-02-2026 10:19:11 AM</last_update>
+    <last_update_iso_8601>2026-12-02T10:19:11.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SPAG00</cmte_code>
+    <committee>Aging</committee>
+    <type>Open Hearing</type>
+    <date>09-DEC-2026 04:00 PM</date>
+    <date_iso_8601>2026-12-09</date_iso_8601>
+    <day_of_week>Wednesday</day_of_week>
+    <time>04:00 PM</time>
+    <time_iso_8601>16:00:00</time_iso_8601>
+    <room>SR-418</room>
+    <video_url>https://www.senate.gov/isvp/?comm=aging&amp;filename=aging120926</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine from blueprint to execution, focusing on examining the management and implementation of VA's RISE initiative.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338911</identifier>
+    <last_update>12-02-2026 02:32:30 PM</last_update>
+    <last_update_iso_8601>2026-12-02T14:32:30.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSAS00</cmte_code>
+    <committee>Armed Services</committee>
+    <type>Open Hearing</type>
+    <date>10-DEC-2026 09:30 AM</date>
+    <date_iso_8601>2026-12-10</date_iso_8601>
+    <day_of_week>Thursday</day_of_week>
+    <time>09:30 AM</time>
+    <time_iso_8601>09:30:00</time_iso_8601>
+    <room>SD-G50</room>
+    <video_url>https://www.senate.gov/isvp/?comm=armed&amp;filename=armedA120326</video_url>
+    <senate_cable_channel> 11.1</senate_cable_channel>
+    <Documents>
+      <AssociatedDocument congress="119" document_description="The following named officer for appointment in the United States Space Force to the grade indicated while assigned to a position of importance and responsibility under title 10, U.S.C., section 601: Lt. Gen. David N. Miller Jr., to be General" document_num="1413" document_prefix="PN"/>
+      <AssociatedDocument congress="119" document_description="The following named officer for appointment in the United States Army to the grade indicated while serving in a position of importance and responsibility under title 10, U.S.C., section 601: Lt. Gen. Patrick D. Frank, to be General" document_num="1511" document_prefix="PN"/>
+    </Documents>
+    <matter>Hearings to examine the nominations of Lieutenant General Patrick D. Frank, USA, to be general and Commander, United States Northern Command/Commander, North American Aerospace Defense Command, and Lieutenant General David N. Miller, Jr., USSF, to be general and Commander, United States Space Command, both of the Department of Defense.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338920</identifier>
+    <last_update>12-03-2026 09:50:43 AM</last_update>
+    <last_update_iso_8601>2026-12-03T09:50:43.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSGA00</cmte_code>
+    <committee>Homeland Security and Governmental Affairs</committee>
+    <type>Open Hearing</type>
+    <date>10-DEC-2026 09:45 AM</date>
+    <date_iso_8601>2026-12-10</date_iso_8601>
+    <day_of_week>Thursday</day_of_week>
+    <time>09:45 AM</time>
+    <time_iso_8601>09:45:00</time_iso_8601>
+    <room>SD-342</room>
+    <video_url>https://www.senate.gov/isvp/?comm=govtaff&amp;filename=govtaff121026</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents>
+      <AssociatedDocument congress="119" document_description="Kirsten Davies, of Tennessee, to be National Cyber Director, vice Sean Cairncross." document_num="1516" document_prefix="PN" partition="01"/>
+    </Documents>
+    <matter>Hearings to examine the nomination of Kirsten Davies, of Tennessee, to be National Cyber Director.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338921</identifier>
+    <last_update>12-03-2026 10:02:51 AM</last_update>
+    <last_update_iso_8601>2026-12-03T10:02:51.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSHR00</cmte_code>
+    <committee>Health, Education, Labor, and Pensions</committee>
+    <type>Open Business Meeting</type>
+    <date>10-DEC-2026 10:00 AM</date>
+    <date_iso_8601>2026-12-10</date_iso_8601>
+    <day_of_week>Thursday</day_of_week>
+    <time>10:00 AM</time>
+    <time_iso_8601>10:00:00</time_iso_8601>
+    <room>SD-430</room>
+    <video_url>https://www.senate.gov/isvp/?comm=help&amp;filename=help121026</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents>
+      <AssociatedDocument congress="119" document_description="Walter Darr, of Texas, to be Federal Mediation and Conciliation Director, vice Richard Giacolone." document_num="1098" document_prefix="PN" partition="02"/>
+      <AssociatedDocument congress="119" document_description="Matthew Zandi, of California, to be a Member of the Equal Employment Opportunity Commission for a term expiring July 1, 2031, vice Jocelyn Samuels, term expired." document_num="1430" document_prefix="PN" partition="10"/>
+    </Documents>
+    <matter>Business meeting to consider the nominations of Matthew Zandi, of California, to be a Member of the Equal Employment Opportunity Commission, and Walter Darr, of Texas, to be Federal Mediation and Conciliation Director.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338940</identifier>
+    <last_update>12-03-2026 06:46:14 PM</last_update>
+    <last_update_iso_8601>2026-12-03T18:46:14.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SLIN00</cmte_code>
+    <committee>Intelligence</committee>
+    <type>Closed Business Meeting</type>
+    <date>10-DEC-2026 12:00 PM</date>
+    <date_iso_8601>2026-12-10</date_iso_8601>
+    <day_of_week>Thursday</day_of_week>
+    <time>12:00 PM</time>
+    <time_iso_8601>12:00:00</time_iso_8601>
+    <room>S-216</room>
+    <video_url>
+    </video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Closed business meeting to consider certain intelligence matters.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338941</identifier>
+    <last_update>12-04-2026 04:35:39 PM</last_update>
+    <last_update_iso_8601>2026-12-04T16:35:39.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSGA00</cmte_code>
+    <committee>Homeland Security and Governmental Affairs</committee>
+    <type>Open Business Meeting</type>
+    <date>11-DEC-2026 09:30 AM</date>
+    <date_iso_8601>2026-12-11</date_iso_8601>
+    <day_of_week>Friday</day_of_week>
+    <time>09:30 AM</time>
+    <time_iso_8601>09:30:00</time_iso_8601>
+    <room>SD-342</room>
+    <video_url>https://www.senate.gov/isvp/?comm=govtaff&amp;filename=govtaff121126</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents>
+      <AssociatedDocument congress="119" document_description="Michael Chamberlain, of Virginia, to be Director of the Office of Government Ethics for a term of five years, vice David Huitema." document_num="1097" document_prefix="PN" partition="0 "/>
+      <AssociatedDocument congress="119" document_description="Michael LoSapio, of New Jersey, to be Director of the Cybersecurity and Infrastructure Security Agency, Department of Homeland Security, vice Jen Easterly, resigned." document_num="1426" document_prefix="PN" partition="0 "/>
+      <AssociatedDocument congress="119" document_description="Kirsten Davies, of Tennessee, to be National Cyber Director, vice Sean Cairncross." document_num="1516" document_prefix="PN" partition="01"/>
+    </Documents>
+    <matter>Business meeting to consider the nominations of Michael Chamberlain, of Virginia, to be Director of the Office of Government Ethics, Kirsten Davies, of Tennessee, to be National Cyber Director, and Michael LoSapio, of New Jersey, to be Director of the Cybersecurity and Infrastructure Security Agency, Department of Homeland Security.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338942</identifier>
+    <last_update>12-04-2026 04:39:22 PM</last_update>
+    <last_update_iso_8601>2026-12-04T16:39:22.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>JCSE00</cmte_code>
+    <committee>Commission on Security and Cooperation in Europe</committee>
+    <type>Open Hearing</type>
+    <date>11-DEC-2026 11:30 AM</date>
+    <date_iso_8601>2026-12-11</date_iso_8601>
+    <day_of_week>Friday</day_of_week>
+    <time>11:30 AM</time>
+    <time_iso_8601>11:30:00</time_iso_8601>
+    <room>CHOB-210</room>
+    <video_url>https://www.senate.gov/isvp/?comm=csce&amp;filename=csce121126</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine governing after Orban, focusing on how Hungary's new leadership is reforming, rebuilding, and navigating foreign relationships.</matter>
+  </meeting>
+</css_meetings_scheduled>

@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<legislative_activity>
+<legislative_header>CURRENT HOUSE FLOOR PROCEEDINGS</legislative_header>
+<legislative_day date="20261202" previous-legislative-day-convened="20261201T11:00:00">LEGISLATIVE DAY OF DECEMBER  2, 2026 </legislative_day>
+<legislative_congress congress="119" session="2"> 119TH CONGRESS - SECOND SESSION </legislative_congress>
+<language>en-us</language>
+<copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+<pubDate>Thu, 03 Dec 2026 08:45:01 EST</pubDate>
+<floor_actions>
+<legislative_day_finished next-legislative-day-convenes="20261203T09:00">Yes</legislative_day_finished>
+<floor_action act-id="H61000" update-date-time="20261202T17:27" unique-id="47588">
+<action_time for-search="20261202T17:21:30">5:21:30 P.M. -</action_time>
+<action_description>
+The House adjourned pursuant to a previous special order. The next meeting is scheduled for 9:00 a.m. on December 3, 2026.
+</action_description>
+</floor_action>
+<floor_action act-id="H60100" update-date-time="20261202T17:27" unique-id="47587">
+<action_time for-search="20261202T17:21:28">5:21:28 P.M. -</action_time>
+<action_description>
+On motion to adjourn Agreed to by voice vote.
+</action_description>
+</floor_action>
+<floor_action act-id="H60000" update-date-time="20261202T17:27" unique-id="47586">
+<action_time for-search="20261202T17:21:00">5:21:00 P.M. -</action_time>
+<action_description>
+Mrs. Kiggans (VA) moved that the House do now adjourn.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T17:23" unique-id="47584">
+<action_time for-search="20261202T17:20:20">5:20:20 P.M. -</action_time>
+<action_item>H. Res. 1430</action_item>
+<action_description>
+UNANIMOUS CONSENT REQUEST - Mrs. Kiggans (VA) asked unanimous consent that <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-resolution/1430"><a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-resolution/1430">H. Res. 1430</a></a> be laid on the table. Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T16:42" unique-id="47583">
+<action_time for-search="20261202T16:42:24">4:42:24 P.M. -</action_time>
+<action_description>
+SPECIAL ORDER SPEECHES - The House has concluded all anticipated legislative business and has proceeded to Special Order speeches.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T16:21" unique-id="47582">
+<action_time for-search="20261202T16:20:37">4:20:37 P.M. -</action_time>
+<action_description>
+ONE MINUTE SPEECHES - The House proceeded with further one minute speeches.
+</action_description>
+</floor_action>
+<floor_action act-id="H29400" update-date-time="20261202T16:21" unique-id="47581">
+<action_time for-search="20261202T16:19:59">4:19:59 P.M. -</action_time>
+<action_description>
+Mr. Moore (NC) asked unanimous consent that when the House adjourns today, it adjourn to meet at 9:00 a.m. on December 3. Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261202T16:19" unique-id="47580">
+<action_time for-search="20261202T16:19:01">4:19:01 P.M. -</action_time>
+<action_item>S. 4850</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37300" update-date-time="20261202T16:19" unique-id="47579">
+<action_time for-search="20261202T16:18:51">4:18:51 P.M. -</action_time>
+<action_item>S. 4850</action_item>
+<action_description>
+On motion to suspend the rules and pass the bill Agreed to by voice vote.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T16:19" unique-id="47578">
+<action_time for-search="20261202T16:18:30">4:18:30 P.M. -</action_time>
+<action_item>S. 4850</action_item>
+<action_description>
+Considered as unfinished business. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/senate-bill/4850">S. 4850</a> &#8212; "<b>To amend title 28, United States Code, to adjust thresholds relating to jurisdiction for inflation</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261202T16:19" unique-id="47577">
+<action_time for-search="20261202T16:18:29">4:18:29 P.M. -</action_time>
+<action_item>S. 4631</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37300" update-date-time="20261202T16:19" unique-id="47576">
+<action_time for-search="20261202T16:18:26">4:18:26 P.M. -</action_time>
+<action_item>S. 4631</action_item>
+<action_description>
+On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T16:19" unique-id="47575">
+<action_time for-search="20261202T16:17:57">4:17:57 P.M. -</action_time>
+<action_item>S. 4631</action_item>
+<action_description>
+Considered as unfinished business. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/senate-bill/4631">S. 4631</a> &#8212; "<b>To ensure that whistleblowers, including contractors, are protected from retaliation when a Federal employee orders a reprisal, and for other purposes</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261202T16:17" unique-id="47574">
+<action_time for-search="20261202T16:17:44">4:17:44 P.M. -</action_time>
+<action_item>H.R. 4382</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37300" update-date-time="20261202T16:27" unique-id="47573">
+<action_time for-search="20261202T16:17:43">4:17:43 P.M. -</action_time>
+<action_item>H.R. 4382</action_item>
+<action_description>
+On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 410 - 0 <a rel="vote" href="http://clerk.house.gov/cgi-bin/vote.asp?year=2026&amp;rollnumber=338">(Roll no. 338)</a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T16:09" unique-id="47571">
+<action_time for-search="20261202T16:08:53">4:08:53 P.M. -</action_time>
+<action_item>H.R. 4382</action_item>
+<action_description>
+Considered as unfinished business. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/4382">H.R. 4382</a> &#8212; "<b>To require the Secretary of the Treasury to mint coins in commemoration of the 2028 Olympic and Paralympic Games in Los Angeles, California, and the 2034 Olympics and Paralympic Winter Games in Salt Lake City, Utah</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261202T16:09" unique-id="47570">
+<action_time for-search="20261202T16:08:52">4:08:52 P.M. -</action_time>
+<action_item>H.R. 5267</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37100" update-date-time="20261202T16:27" unique-id="47569">
+<action_time for-search="20261202T16:08:50">4:08:50 P.M. -</action_time>
+<action_item>H.R. 5267</action_item>
+<action_description>
+On passage Passed by the Yeas and Nays: 231 - 187 <a rel="vote" href="http://clerk.house.gov/cgi-bin/vote.asp?year=2026&amp;rollnumber=337">(Roll no. 337)</a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T15:34" unique-id="47567">
+<action_time for-search="20261202T15:33:49">3:33:49 P.M. -</action_time>
+<action_item>H.R. 5267</action_item>
+<action_description>
+Considered as unfinished business. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/5267">H.R. 5267</a> &#8212; "<b>To preserve the franchise business model</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T15:35" unique-id="47566">
+<action_time for-search="20261202T15:33:27">3:33:27 P.M. -</action_time>
+<action_description>
+UNFINISHED BUSINESS - The Chair announced the unfinished business was the question on passage of <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/5267">H.R. 5267</a>, and on motion to suspend the rules and pass <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/4382">H.R. 4382</a>, which had been debated earlier and on which further proceedings had been postponed.
+</action_description>
+</floor_action>
+<floor_action act-id="H20100" update-date-time="20261202T15:34" unique-id="47565">
+<action_time for-search="20261202T15:33:22">3:33:22 P.M. -</action_time>
+<action_description>
+The House convened, returning from a recess continuing the legislative day of December 2.
+</action_description>
+</floor_action>
+<floor_action act-id="H61000" update-date-time="20261202T15:26" unique-id="47564">
+<action_time for-search="20261202T15:23:55">3:23:55 P.M. -</action_time>
+<action_description>
+The Speaker announced that the House do now recess for a period of less than 15 minutes.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T15:26" unique-id="47563">
+<action_time for-search="20261202T15:23:41">3:23:41 P.M. -</action_time>
+<action_item>H.R. 5267</action_item>
+<action_description>
+POSTPONED PROCEEDINGS - At the conclusion of debate on <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/5267"><a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/5267">H.R. 5267</a></a>, the Chair put the question on passage of the bill and by voice vote, announced that the ayes had prevailed. Mr. Scott (VA) demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.
+</action_description>
+</floor_action>
+<floor_action act-id="H35000" update-date-time="20261202T15:24" unique-id="47562">
+<action_time for-search="20261202T15:23:02">3:23:02 P.M. -</action_time>
+<action_item>H.R. 5267</action_item>
+<action_description>
+The previous question was ordered pursuant to the rule.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T15:06" unique-id="47561">
+<action_time for-search="20261202T15:05:58">3:05:58 P.M. -</action_time>
+<action_item>H.R. 5267</action_item>
+<action_description>
+DEBATE - The House proceeded with one hour of debate on <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/5267"><a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/5267">H.R. 5267</a></a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T15:06" unique-id="47558">
+<action_time for-search="20261202T15:05:11">3:05:11 P.M. -</action_time>
+<action_item>H.R. 5267</action_item>
+<action_description>
+Rule provides for consideration of <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/3495">H.R. 3495</a> and <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/5267">H.R. 5267</a>. The resolution provides for consideration of <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/3495">H.R. 3495</a> and <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/5267">H.R. 5267</a> under a closed rule with one hour of debate and one motion to recommit on each bill.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T15:06" unique-id="47557">
+<action_time for-search="20261202T15:05:06">3:05:06 P.M. -</action_time>
+<action_item>H.R. 5267</action_item>
+<action_description>
+Considered under the provisions of rule <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-resolution/1665">H. Res. 1665</a>. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/5267">H.R. 5267</a> &#8212; "<b>To preserve the franchise business model</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261202T15:03" unique-id="47555">
+<action_time for-search="20261202T15:02:30">3:02:30 P.M. -</action_time>
+<action_item>H. Res. 1679</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37100" update-date-time="20261202T15:12" unique-id="47553">
+<action_time for-search="20261202T15:02:28">3:02:28 P.M. -</action_time>
+<action_item>H. Res. 1679</action_item>
+<action_description>
+On agreeing to the resolution Agreed to by recorded vote: 212 - 206 <a rel="vote" href="http://clerk.house.gov/cgi-bin/vote.asp?year=2026&amp;rollnumber=336">(Roll no. 336)</a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H35000" update-date-time="20261202T15:12" unique-id="47551">
+<action_time for-search="20261202T14:53:53">2:53:53 P.M. -</action_time>
+<action_item>H. Res. 1679</action_item>
+<action_description>
+On ordering the previous question Agreed to by the Yeas and Nays: 210 - 207 <a rel="vote" href="http://clerk.house.gov/cgi-bin/vote.asp?year=2026&amp;rollnumber=335">(Roll no. 335)</a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T14:46" unique-id="47549">
+<action_time for-search="20261202T14:45:27">2:45:27 P.M. -</action_time>
+<action_item>H. Res. 1679</action_item>
+<action_description>
+Considered as unfinished business. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-resolution/1679">H. Res. 1679</a> &#8212; "<b>Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261202T14:45" unique-id="47548">
+<action_time for-search="20261202T14:45:14">2:45:14 P.M. -</action_time>
+<action_item>S. 162</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37300" update-date-time="20261202T15:12" unique-id="47547">
+<action_time for-search="20261202T14:45:13">2:45:13 P.M. -</action_time>
+<action_item>S. 162</action_item>
+<action_description>
+On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 382 - 42 <a rel="vote" href="http://clerk.house.gov/cgi-bin/vote.asp?year=2026&amp;rollnumber=334">(Roll no. 334)</a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T13:49" unique-id="47544">
+<action_time for-search="20261202T13:48:35">1:48:35 P.M. -</action_time>
+<action_item>S. 162</action_item>
+<action_description>
+Considered as unfinished business. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/senate-bill/162">S. 162</a> &#8212; "<b>To amend parts B and E of title IV of the Social Security Act to improve foster and adoptive parent recruitment and retention, and for other purposes</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261202T13:48" unique-id="47543">
+<action_time for-search="20261202T13:47:59">1:47:59 P.M. -</action_time>
+<action_item>H.R. 4449</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37300" update-date-time="20261202T13:48" unique-id="47542">
+<action_time for-search="20261202T13:47:57">1:47:57 P.M. -</action_time>
+<action_item>H.R. 4449</action_item>
+<action_description>
+On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T13:39" unique-id="47541">
+<action_time for-search="20261202T13:38:55">1:38:55 P.M. -</action_time>
+<action_item>H.R. 4449</action_item>
+<action_description>
+DEBATE - The House proceeded with forty minutes of debate on <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/4449"><a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/4449">H.R. 4449</a></a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T13:39" unique-id="47540">
+<action_time for-search="20261202T13:38:52">1:38:52 P.M. -</action_time>
+<action_item>H.R. 4449</action_item>
+<action_description>
+Considered under suspension of the rules.
+</action_description>
+</floor_action>
+<floor_action act-id="H30300" update-date-time="20261202T13:39" unique-id="47539">
+<action_time for-search="20261202T13:38:43">1:38:43 P.M. -</action_time>
+<action_item>H.R. 4449</action_item>
+<action_description>
+Mr. Lucas moved to suspend the rules and pass the bill, as amended. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/4449">H.R. 4449</a> &#8212; "<b>To amend the Securities Exchange Act of 1934 to establish Offices of Small Business within rule writing divisions of the Securities and Exchange Commission to coordinate on rules and policy priorities related to capital formation</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261202T13:39" unique-id="47538">
+<action_time for-search="20261202T13:38:42">1:38:42 P.M. -</action_time>
+<action_item>H.R. 1628</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37300" update-date-time="20261202T13:39" unique-id="47537">
+<action_time for-search="20261202T13:38:38">1:38:38 P.M. -</action_time>
+<action_item>H.R. 1628</action_item>
+<action_description>
+On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T13:21" unique-id="47536">
+<action_time for-search="20261202T13:21:29">1:21:29 P.M. -</action_time>
+<action_item>H.R. 1628</action_item>
+<action_description>
+DEBATE - The House proceeded with forty minutes of debate on <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/1628"><a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/1628">H.R. 1628</a></a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T13:21" unique-id="47535">
+<action_time for-search="20261202T13:21:27">1:21:27 P.M. -</action_time>
+<action_item>H.R. 1628</action_item>
+<action_description>
+Considered under suspension of the rules.
+</action_description>
+</floor_action>
+<floor_action act-id="H30300" update-date-time="20261202T13:32" unique-id="47534">
+<action_time for-search="20261202T13:21:07">1:21:07 P.M. -</action_time>
+<action_item>H.R. 1628</action_item>
+<action_description>
+Mr. Lucas moved to suspend the rules and pass the bill, as amended. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/1628">H.R. 1628</a> &#8212; "<b>To award a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261202T13:21" unique-id="47533">
+<action_time for-search="20261202T13:21:06">1:21:06 P.M. -</action_time>
+<action_item>S. 645</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37300" update-date-time="20261202T13:21" unique-id="47532">
+<action_time for-search="20261202T13:21:04">1:21:04 P.M. -</action_time>
+<action_item>S. 645</action_item>
+<action_description>
+On motion to suspend the rules and pass the bill Agreed to by voice vote.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T13:06" unique-id="47531">
+<action_time for-search="20261202T13:06:19">1:06:19 P.M. -</action_time>
+<action_item>S. 645</action_item>
+<action_description>
+DEBATE - The House proceeded with forty minutes of debate on <a rel="bill" href="https://www.congress.gov/bill/119th-congress/senate-bill/645"><a rel="bill" href="https://www.congress.gov/bill/119th-congress/senate-bill/645">S. 645</a></a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T13:06" unique-id="47530">
+<action_time for-search="20261202T13:06:18">1:06:18 P.M. -</action_time>
+<action_item>S. 645</action_item>
+<action_description>
+Considered under suspension of the rules.
+</action_description>
+</floor_action>
+<floor_action act-id="H30300" update-date-time="20261202T13:06" unique-id="47529">
+<action_time for-search="20261202T13:06:07">1:06:07 P.M. -</action_time>
+<action_item>S. 645</action_item>
+<action_description>
+Mr. Lucas moved to suspend the rules and pass the bill. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/senate-bill/645">S. 645</a> &#8212; "<b>To award a Congressional Gold Medal, collectively, to the individuals and communities who volunteered or donated items to the North Platte Canteen in North Platte, Nebraska, during World War II from December 25, 1941, to April 1, 1946</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H37220" update-date-time="20261202T13:05" unique-id="47528">
+<action_time for-search="20261202T13:05:43">1:05:43 P.M. -</action_time>
+<action_item>H.R. 4382</action_item>
+<action_description>
+At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T12:56" unique-id="47527">
+<action_time for-search="20261202T12:56:08">12:56:08 P.M. -</action_time>
+<action_item>H.R. 4382</action_item>
+<action_description>
+DEBATE - The House proceeded with forty minutes of debate on <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/4382"><a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/4382">H.R. 4382</a></a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T12:56" unique-id="47526">
+<action_time for-search="20261202T12:56:06">12:56:06 P.M. -</action_time>
+<action_item>H.R. 4382</action_item>
+<action_description>
+Considered under suspension of the rules.
+</action_description>
+</floor_action>
+<floor_action act-id="H30300" update-date-time="20261202T12:56" unique-id="47525">
+<action_time for-search="20261202T12:56:02">12:56:02 P.M. -</action_time>
+<action_item>H.R. 4382</action_item>
+<action_description>
+Mr. Lucas moved to suspend the rules and pass the bill. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/4382">H.R. 4382</a> &#8212; "<b>To require the Secretary of the Treasury to mint coins in commemoration of the 2028 Olympic and Paralympic Games in Los Angeles, California, and the 2034 Olympics and Paralympic Winter Games in Salt Lake City, Utah</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H37220" update-date-time="20261202T12:54" unique-id="47524">
+<action_time for-search="20261202T12:54:46">12:54:46 P.M. -</action_time>
+<action_item>S. 162</action_item>
+<action_description>
+At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T12:39" unique-id="47523">
+<action_time for-search="20261202T12:39:06">12:39:06 P.M. -</action_time>
+<action_item>S. 162</action_item>
+<action_description>
+DEBATE - The House proceeded with forty minutes of debate on <a rel="bill" href="https://www.congress.gov/bill/119th-congress/senate-bill/162"><a rel="bill" href="https://www.congress.gov/bill/119th-congress/senate-bill/162">S. 162</a></a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T12:39" unique-id="47522">
+<action_time for-search="20261202T12:39:04">12:39:04 P.M. -</action_time>
+<action_item>S. 162</action_item>
+<action_description>
+Considered under suspension of the rules.
+</action_description>
+</floor_action>
+<floor_action act-id="H30300" update-date-time="20261202T12:39" unique-id="47521">
+<action_time for-search="20261202T12:39:00">12:39:00 P.M. -</action_time>
+<action_item>S. 162</action_item>
+<action_description>
+Mr. Smith (MO) moved to suspend the rules and pass the bill. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/senate-bill/162">S. 162</a> &#8212; "<b>To amend parts B and E of title IV of the Social Security Act to improve foster and adoptive parent recruitment and retention, and for other purposes</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261202T12:38" unique-id="47520">
+<action_time for-search="20261202T12:38:22">12:38:22 P.M. -</action_time>
+<action_item>H.R. 3514</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37300" update-date-time="20261202T12:38" unique-id="47519">
+<action_time for-search="20261202T12:38:19">12:38:19 P.M. -</action_time>
+<action_item>H.R. 3514</action_item>
+<action_description>
+On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T12:14" unique-id="47515">
+<action_time for-search="20261202T12:14:28">12:14:28 P.M. -</action_time>
+<action_item>H.R. 3514</action_item>
+<action_description>
+DEBATE - The House proceeded with forty minutes of debate on <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/3514"><a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/3514">H.R. 3514</a></a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261202T12:14" unique-id="47514">
+<action_time for-search="20261202T12:14:26">12:14:26 P.M. -</action_time>
+<action_item>H.R. 3514</action_item>
+<action_description>
+Considered under suspension of the rules.
+</action_description>
+</floor_action>
+<floor_action act-id="H30300" update-date-time="20261202T12:14" unique-id="47513">
+<action_time for-search="20261202T12:14:01">12:14:01 P.M. -</action_time>
+<action_item>H.R. 3514</action_item>
+<action_description>
+Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/3514">H.R. 3514</a> &#8212; "<b>To amend title XVIII of the Social Security Act to establish requirements with respect to the use of prior authorization under Medicare Advantage plans</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H26200" update-date-time="20261202T12:14" unique-id="47512">
+<action_time for-search="20261202T12:13:30">12:13:30 P.M. -</action_time>
+<action_description>
+The Speaker announced that votes on suspensions, if ordered, will be postponed until a time to be announced.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T12:04" unique-id="47510">
+<action_time for-search="20261202T12:03:03">12:03:03 P.M. -</action_time>
+<action_description>
+ONE MINUTE SPEECHES - The House proceeded with one minute speeches which by direction of the Chair, would be limited to 15 per side of the aisle.
+</action_description>
+</floor_action>
+<floor_action act-id="H24300" update-date-time="20261202T12:04" unique-id="47508">
+<action_time for-search="20261202T12:02:35">12:02:35 P.M. -</action_time>
+<action_description>
+The House received a message from the Senate. The Senate passed S. 4600 and H.R. 1155.
+</action_description>
+</floor_action>
+<floor_action act-id="H2C000" update-date-time="20261202T12:02" unique-id="47507">
+<action_time for-search="20261202T12:02:12">12:02:12 P.M. -</action_time>
+<action_description>
+PLEDGE OF ALLEGIANCE - The Chair designated Ms. Ross to lead the Members in reciting the Pledge of Allegiance to the Flag.
+</action_description>
+</floor_action>
+<floor_action act-id="H21000" update-date-time="20261202T12:00" unique-id="47506">
+<action_time for-search="20261202T12:00:33">12:00:33 P.M. -</action_time>
+<action_description>
+Today's prayer was offered by the House Chaplain, Chaplain Margaret Grun Kibben.
+</action_description>
+</floor_action>
+<floor_action act-id="H20100" update-date-time="20261202T12:00" unique-id="47505">
+<action_time for-search="20261202T12:00:00">12:00:00 P.M. -</action_time>
+<action_description>
+The House convened, returning from a recess continuing the legislative day of December 2.
+</action_description>
+</floor_action>
+<floor_action act-id="H61000" update-date-time="20261202T11:31" unique-id="47504">
+<action_time for-search="20261202T11:29:59">11:29:59 A.M. -</action_time>
+<action_description>
+The Speaker announced that the House do now recess. The next meeting is scheduled for 12:00 P.M. today.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261202T10:04" unique-id="47503">
+<action_time for-search="20261202T10:00:54">10:00:54 A.M. -</action_time>
+<action_description>
+MORNING-HOUR DEBATE - The House proceeded with Morning-Hour Debate. At the conclusion of Morning-Hour, the House will recess until 12:00 p.m. for the start of legislative business.
+</action_description>
+</floor_action>
+<floor_action act-id="H22000" update-date-time="20261202T10:00" unique-id="47502">
+<action_time for-search="20261202T10:00:33">10:00:33 A.M. -</action_time>
+<action_description>
+The Speaker designated the Honorable Earl L. "Buddy" Carter to act as Speaker pro tempore for today.
+</action_description>
+</floor_action>
+<floor_action act-id="H20100" update-date-time="20261202T10:00" unique-id="47501">
+<action_time for-search="20261202T10:00:00">10:00:00 A.M. -</action_time>
+<action_description>
+The House convened, starting a new legislative day.
+</action_description>
+</floor_action>
+</floor_actions>
+</legislative_activity>
