@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?><css_meetings_scheduled>
+  <meeting>
+    <cmte_code/>
+    <committee/>
+    <type/>
+    <date>12-DEC-2026</date>
+    <date_iso_8601>2026-12-12</date_iso_8601>
+    <day_of_week>Today</day_of_week>
+    <time>04:00:00</time>
+    <room/>
+    <matter>No committee hearings scheduled</matter>
+    <video_url/>
+    <senate_cable_channel/>
+  </meeting>
+  <meeting>
+    <identifier>338963</identifier>
+    <last_update>12-08-2026 08:15:05 PM</last_update>
+    <last_update_iso_8601>2026-12-08T20:15:05.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSBK00</cmte_code>
+    <committee>Banking, Housing, and Urban Affairs</committee>
+    <type>Open Hearing</type>
+    <date>15-DEC-2026 10:00 AM</date>
+    <date_iso_8601>2026-12-15</date_iso_8601>
+    <day_of_week>Tuesday</day_of_week>
+    <time>10:00 AM</time>
+    <time_iso_8601>10:00:00</time_iso_8601>
+    <room>SD-538</room>
+    <video_url>https://www.senate.gov/isvp/?comm=banking&amp;filename=banking121526</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>An oversight hearing to examine the Prudential regulators.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338965</identifier>
+    <last_update>12-10-2026 01:01:26 PM</last_update>
+    <last_update_iso_8601>2026-12-10T13:01:26.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSJU00</cmte_code>
+    <committee>Judiciary</committee>
+    <type>Open Hearing</type>
+    <date>15-DEC-2026 10:30 AM</date>
+    <date_iso_8601>2026-12-15</date_iso_8601>
+    <day_of_week>Tuesday</day_of_week>
+    <time>10:30 AM</time>
+    <time_iso_8601>10:30:00</time_iso_8601>
+    <room>SH-216</room>
+    <video_url>https://www.senate.gov/isvp/?comm=judiciary&amp;filename=judiciary121526</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine hiding in plain sight, focusing on the deadly rise of kratom and its spin-offs.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338960</identifier>
+    <last_update>12-08-2026 11:53:48 AM</last_update>
+    <last_update_iso_8601>2026-12-08T11:53:48.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>JCSE00</cmte_code>
+    <committee>Commission on Security and Cooperation in Europe</committee>
+    <type>Open Hearing</type>
+    <date>15-DEC-2026 02:00 PM</date>
+    <date_iso_8601>2026-12-15</date_iso_8601>
+    <day_of_week>Tuesday</day_of_week>
+    <time>02:00 PM</time>
+    <time_iso_8601>14:00:00</time_iso_8601>
+    <room>CHOB-360</room>
+    <video_url>https://www.senate.gov/isvp/?comm=csce&amp;filename=csce121526</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>To receive a briefing on the cold front, focusing on deterring Russia in the Artic and defending NATO's northern flank.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338962</identifier>
+    <last_update>12-11-2026 10:22:12 AM</last_update>
+    <last_update_iso_8601>2026-12-11T10:22:12.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSGA01</cmte_code>
+    <committee>Homeland Security and Governmental Affairs</committee>
+    <sub_cmte>Investigations Subcommittee</sub_cmte>
+    <type>Open Hearing</type>
+    <date>15-DEC-2026 02:30 PM</date>
+    <date_iso_8601>2026-12-15</date_iso_8601>
+    <day_of_week>Tuesday</day_of_week>
+    <time>02:30 PM</time>
+    <time_iso_8601>14:30:00</time_iso_8601>
+    <room>SD-342</room>
+    <video_url>https://www.senate.gov/isvp/?comm=govtaff&amp;filename=govtaff121526</video_url>
+    <senate_cable_channel> 19.1</senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine medical freedom, focusing on how we lost it, and how to reclaim it.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338961</identifier>
+    <last_update>12-08-2026 03:02:48 PM</last_update>
+    <last_update_iso_8601>2026-12-08T15:02:48.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSJU04</cmte_code>
+    <committee>Judiciary</committee>
+    <sub_cmte>Border Security and Immigration Subcommittee</sub_cmte>
+    <type>Open Hearing</type>
+    <date>15-DEC-2026 02:30 PM</date>
+    <date_iso_8601>2026-12-15</date_iso_8601>
+    <day_of_week>Tuesday</day_of_week>
+    <time>02:30 PM</time>
+    <time_iso_8601>14:30:00</time_iso_8601>
+    <room>SD-562</room>
+    <video_url>https://www.senate.gov/isvp/?comm=judiciary&amp;filename=judiciary121526</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine the "Arsenal of Democracy", focusing on how critical skilled workers can bolster America's defense industrial base.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338971</identifier>
+    <last_update>12-11-2026 10:55:11 AM</last_update>
+    <last_update_iso_8601>2026-12-11T10:55:11.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SLIN00</cmte_code>
+    <committee>Intelligence</committee>
+    <type>Closed Hearing</type>
+    <date>15-DEC-2026 03:45 PM</date>
+    <date_iso_8601>2026-12-15</date_iso_8601>
+    <day_of_week>Tuesday</day_of_week>
+    <time>03:45 PM</time>
+    <time_iso_8601>15:45:00</time_iso_8601>
+    <room>SH-219</room>
+    <video_url>
+    </video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>To receive a closed briefing on certain intelligence matters.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338966</identifier>
+    <last_update>12-09-2026 09:54:09 AM</last_update>
+    <last_update_iso_8601>2026-12-09T09:54:09.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSBU00</cmte_code>
+    <committee>Budget</committee>
+    <type>Open Hearing</type>
+    <date>16-DEC-2026 10:00 AM</date>
+    <date_iso_8601>2026-12-16</date_iso_8601>
+    <day_of_week>Wednesday</day_of_week>
+    <time>10:00 AM</time>
+    <time_iso_8601>10:00:00</time_iso_8601>
+    <room>SD-608</room>
+    <video_url>https://www.senate.gov/isvp/?comm=budget&amp;filename=budget121626</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine the U.S. federal budget, focusing on the reality.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338968</identifier>
+    <last_update>12-09-2026 08:20:47 PM</last_update>
+    <last_update_iso_8601>2026-12-09T20:20:47.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSFR00</cmte_code>
+    <committee>Foreign Relations</committee>
+    <type>Closed Hearing</type>
+    <date>16-DEC-2026 10:00 AM</date>
+    <date_iso_8601>2026-12-16</date_iso_8601>
+    <day_of_week>Wednesday</day_of_week>
+    <time>10:00 AM</time>
+    <time_iso_8601>10:00:00</time_iso_8601>
+    <room>SVC-217</room>
+    <video_url>
+    </video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>To receive a closed briefing on an update on Venezuela.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338967</identifier>
+    <last_update>12-09-2026 04:23:20 PM</last_update>
+    <last_update_iso_8601>2026-12-09T16:23:20.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSJU21</cmte_code>
+    <committee>Judiciary</committee>
+    <sub_cmte>Constitution Subcommittee</sub_cmte>
+    <type>Open Hearing</type>
+    <date>16-DEC-2026 02:30 PM</date>
+    <date_iso_8601>2026-12-16</date_iso_8601>
+    <day_of_week>Wednesday</day_of_week>
+    <time>02:30 PM</time>
+    <time_iso_8601>14:30:00</time_iso_8601>
+    <room>SD-562</room>
+    <video_url>https://www.senate.gov/isvp/?comm=judiciary&amp;filename=judiciary121626</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine courting ruin, focusing on court packing and the Constitution.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338972</identifier>
+    <last_update>12-11-2026 10:56:44 AM</last_update>
+    <last_update_iso_8601>2026-12-11T10:56:44.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SLIN00</cmte_code>
+    <committee>Intelligence</committee>
+    <type>Closed Hearing</type>
+    <date>16-DEC-2026 03:00 PM</date>
+    <date_iso_8601>2026-12-16</date_iso_8601>
+    <day_of_week>Wednesday</day_of_week>
+    <time>03:00 PM</time>
+    <time_iso_8601>15:00:00</time_iso_8601>
+    <room>SH-219</room>
+    <video_url>
+    </video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>To receive a closed briefing on certain intelligence matters.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338964</identifier>
+    <last_update>12-08-2026 08:15:43 PM</last_update>
+    <last_update_iso_8601>2026-12-08T20:15:43.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSBK00</cmte_code>
+    <committee>Banking, Housing, and Urban Affairs</committee>
+    <type>Open Hearing</type>
+    <date>17-DEC-2026 09:00 AM</date>
+    <date_iso_8601>2026-12-17</date_iso_8601>
+    <day_of_week>Thursday</day_of_week>
+    <time>09:00 AM</time>
+    <time_iso_8601>09:00:00</time_iso_8601>
+    <room>SH-216</room>
+    <video_url>https://www.senate.gov/isvp/?comm=banking&amp;filename=banking121726</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>An oversight hearing to examine U.S. export controls.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338969</identifier>
+    <last_update>12-10-2026 03:47:45 PM</last_update>
+    <last_update_iso_8601>2026-12-10T15:47:45.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>JCSE00</cmte_code>
+    <committee>Commission on Security and Cooperation in Europe</committee>
+    <type>Open Hearing</type>
+    <date>17-DEC-2026 10:00 AM</date>
+    <date_iso_8601>2026-12-17</date_iso_8601>
+    <day_of_week>Thursday</day_of_week>
+    <time>10:00 AM</time>
+    <time_iso_8601>10:00:00</time_iso_8601>
+    <room>SR-220</room>
+    <video_url>https://www.senate.gov/isvp/?comm=csce&amp;filename=csce121726</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine another winter of Russian terror in Ukraine.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338973</identifier>
+    <last_update>12-11-2026 12:39:46 PM</last_update>
+    <last_update_iso_8601>2026-12-11T12:39:46.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSAP16</cmte_code>
+    <committee>Appropriations</committee>
+    <sub_cmte>Commerce, Justice, Science, and Related Agencies Subcommittee</sub_cmte>
+    <type>Open Hearing</type>
+    <date>17-DEC-2026 11:00 AM</date>
+    <date_iso_8601>2026-12-17</date_iso_8601>
+    <day_of_week>Thursday</day_of_week>
+    <time>11:00 AM</time>
+    <time_iso_8601>11:00:00</time_iso_8601>
+    <room>SD-138</room>
+    <video_url>https://www.senate.gov/isvp/?comm=approps&amp;filename=appropsA121726</video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>Hearings to examine a review of the Center for Advancing Innovation and Standards for Super Intelligence.</matter>
+  </meeting>
+  <meeting>
+    <identifier>338970</identifier>
+    <last_update>12-11-2026 01:53:38 PM</last_update>
+    <last_update_iso_8601>2026-12-11T13:53:38.000000Z-05:00</last_update_iso_8601>
+    <cmte_code>SSFR00</cmte_code>
+    <committee>Foreign Relations</committee>
+    <type>Closed Hearing</type>
+    <date>17-DEC-2026 11:00 AM</date>
+    <date_iso_8601>2026-12-17</date_iso_8601>
+    <day_of_week>Thursday</day_of_week>
+    <time>11:00 AM</time>
+    <time_iso_8601>11:00:00</time_iso_8601>
+    <room>SVC-217</room>
+    <video_url>
+    </video_url>
+    <senate_cable_channel>
+    </senate_cable_channel>
+    <Documents/>
+    <matter>To receive a closed briefing on an update on Greenland and the Arctic.</matter>
+  </meeting>
+</css_meetings_scheduled>

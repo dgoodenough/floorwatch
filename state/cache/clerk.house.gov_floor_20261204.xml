@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<legislative_activity>
+<legislative_header>CURRENT HOUSE FLOOR PROCEEDINGS</legislative_header>
+<legislative_day date="20261204" previous-legislative-day-convened="20261203T09:00:00">LEGISLATIVE DAY OF DECEMBER  4, 2026 </legislative_day>
+<legislative_congress congress="119" session="2"> 119TH CONGRESS - SECOND SESSION </legislative_congress>
+<language>en-us</language>
+<copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+<pubDate>Sun, 06 Dec 2026 07:45:02 EST</pubDate>
+<floor_actions>
+<legislative_day_finished next-legislative-day-convenes="20261208T12:00">Yes</legislative_day_finished>
+<floor_action act-id="H61000" update-date-time="20261204T10:03" unique-id="47887">
+<action_time for-search="20261204T10:02:54">10:02:54 A.M. -</action_time>
+<action_description>
+The Speaker announced that the House do now adjourn pursuant to a previous special order. The next meeting is scheduled for 12:00 p.m. on December 8, 2026.
+</action_description>
+</floor_action>
+<floor_action act-id="H2C000" update-date-time="20261204T10:01" unique-id="47885">
+<action_time for-search="20261204T10:01:47">10:01:47 A.M. -</action_time>
+<action_description>
+PLEDGE OF ALLEGIANCE - The Chair led the House in reciting the Pledge of Allegiance to the Flag.
+</action_description>
+</floor_action>
+<floor_action act-id="H23100" update-date-time="20261204T10:01" unique-id="47884">
+<action_time for-search="20261204T10:01:43">10:01:43 A.M. -</action_time>
+<action_description>
+The Speaker announced approval of the Journal.  Pursuant to clause 1, rule I, the Journal stands approved.
+</action_description>
+</floor_action>
+<floor_action act-id="H21000" update-date-time="20261204T10:00" unique-id="47883">
+<action_time for-search="20261204T10:00:29">10:00:29 A.M. -</action_time>
+<action_description>
+Today's prayer was offered by the House Chaplain, Chaplain Margaret Grun Kibben.
+</action_description>
+</floor_action>
+<floor_action act-id="H22000" update-date-time="20261204T10:00" unique-id="47882">
+<action_time for-search="20261204T10:00:13">10:00:13 A.M. -</action_time>
+<action_description>
+The Speaker designated the Honorable Mike Bost to act as Speaker pro tempore for today.
+</action_description>
+</floor_action>
+<floor_action act-id="H20100" update-date-time="20261204T09:59" unique-id="47881">
+<action_time for-search="20261204T10:00:00">10:00:00 A.M. -</action_time>
+<action_description>
+The House convened, starting a new legislative day.
+</action_description>
+</floor_action>
+</floor_actions>
+</legislative_activity>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<legislative_activity>
+<legislative_header>CURRENT HOUSE FLOOR PROCEEDINGS</legislative_header>
+<legislative_day date="20261203" previous-legislative-day-convened="20261202T10:00:00">LEGISLATIVE DAY OF DECEMBER  3, 2026 </legislative_day>
+<legislative_congress congress="119" session="2"> 119TH CONGRESS - SECOND SESSION </legislative_congress>
+<language>en-us</language>
+<copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+<pubDate>Fri, 04 Dec 2026 09:30:02 EST</pubDate>
+<floor_actions>
+<legislative_day_finished next-legislative-day-convenes="20261204T10:00">Yes</legislative_day_finished>
+<floor_action act-id="H61000" update-date-time="20261203T12:33" unique-id="47704">
+<action_time for-search="20261203T12:31:51">12:31:51 P.M. -</action_time>
+<action_description>
+The House adjourned pursuant to a previous special order. The next meeting is scheduled for 10:00 a.m. on December 4, 2026.
+</action_description>
+</floor_action>
+<floor_action act-id="H60100" update-date-time="20261203T12:33" unique-id="47703">
+<action_time for-search="20261203T12:31:50">12:31:50 P.M. -</action_time>
+<action_description>
+On motion to adjourn Agreed to by voice vote.
+</action_description>
+</floor_action>
+<floor_action act-id="H60000" update-date-time="20261203T12:33" unique-id="47702">
+<action_time for-search="20261203T12:31:40">12:31:40 P.M. -</action_time>
+<action_description>
+Mr. Roy moved that the House do now adjourn.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261203T11:27" unique-id="47697">
+<action_time for-search="20261203T11:27:11">11:27:11 A.M. -</action_time>
+<action_description>
+SPECIAL ORDER SPEECHES - The House has concluded all anticipated legislative business and has proceeded to Special Order speeches.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261203T11:27" unique-id="47696">
+<action_time for-search="20261203T10:34:30">10:34:30 A.M. -</action_time>
+<action_description>
+NOTIFICATION OF INTENT TO OFFER RESOLUTION - Mr. Al Green (TX) notified the House of his intent to offer a privileged resolution pursuant to clause 2(a)(1) of rule IX. The Chair announced that a determination will be made at the time designated for consideration of the resolution.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261203T10:21" unique-id="47679">
+<action_time for-search="20261203T10:18:09">10:18:09 A.M. -</action_time>
+<action_description>
+ONE MINUTE SPEECHES - The House resumed with one minute speeches.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261203T10:21" unique-id="47678">
+<action_time for-search="20261203T10:17:01">10:17:01 A.M. -</action_time>
+<action_description>
+Mr. McDowell asked unanimous consent that, when the House adjourns on Thursday, December 3, 2026, it adjourn to meet at 10:00 a.m. on Friday, December 4, 2026, and further when the House adjourns on that day, it adjourn to meet on Tuesday, December 8, 2026, at noon for Morning-Hour debate and 2:00 p.m. for legislative business. Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H24300" update-date-time="20261203T10:20" unique-id="47680">
+<action_time for-search="20261203T10:16:44">10:16:44 A.M. -</action_time>
+<action_description>
+The House received a message from the Senate. The Senate passed S. 1433, S. 1552, S. 2357, S. 5463, and H.R. 185.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261203T10:13" unique-id="47677">
+<action_time for-search="20261203T10:12:20">10:12:20 A.M. -</action_time>
+<action_description>
+ONE MINUTE SPEECHES - The House proceeded with further one minute speeches.
+</action_description>
+</floor_action>
+<floor_action act-id="H38310" update-date-time="20261203T10:11" unique-id="47676">
+<action_time for-search="20261203T10:11:30">10:11:30 A.M. -</action_time>
+<action_item>H.R. 3495</action_item>
+<action_description>
+Motion to reconsider laid on the table Agreed to without objection.
+</action_description>
+</floor_action>
+<floor_action act-id="H37100" update-date-time="20261203T10:17" unique-id="47675">
+<action_time for-search="20261203T10:11:26">10:11:26 A.M. -</action_time>
+<action_item>H.R. 3495</action_item>
+<action_description>
+On passage Passed by the Yeas and Nays: 237 - 180 <a rel="vote" href="http://clerk.house.gov/cgi-bin/vote.asp?year=2026&amp;rollnumber=339">(Roll no. 339)</a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H35000" update-date-time="20261203T09:35" unique-id="47672">
+<action_time for-search="20261203T09:34:32">9:34:32 A.M. -</action_time>
+<action_item>H.R. 3495</action_item>
+<action_description>
+The previous question was ordered pursuant to the rule.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261203T09:19" unique-id="47671">
+<action_time for-search="20261203T09:19:40">9:19:40 A.M. -</action_time>
+<action_item>H.R. 3495</action_item>
+<action_description>
+DEBATE - The House proceeded with one hour of debate on <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/3495"><a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/3495">H.R. 3495</a></a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261203T09:19" unique-id="47668">
+<action_time for-search="20261203T09:18:55">9:18:55 A.M. -</action_time>
+<action_item>H.R. 3495</action_item>
+<action_description>
+Rule provides for consideration of H.R. 11142, <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/3495">H.R. 3495</a> and H.R. 5267. The resolution provides for consideration of H.R. 11142, <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/3495">H.R. 3495</a>, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.
+</action_description>
+</floor_action>
+<floor_action act-id="H30000" update-date-time="20261203T09:19" unique-id="47667">
+<action_time for-search="20261203T09:18:50">9:18:50 A.M. -</action_time>
+<action_item>H.R. 3495</action_item>
+<action_description>
+Considered under the provisions of rule <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-resolution/1679">H. Res. 1679</a>. <a rel="bill" href="https://www.congress.gov/bill/119th-congress/house-bill/3495">H.R. 3495</a> &#8212; "<b>To amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes</b>."
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261203T09:08" unique-id="47664">
+<action_time for-search="20261203T09:08:21">9:08:21 A.M. -</action_time>
+<action_description>
+ONE MINUTE SPEECHES - The House proceeded with one minute speeches which by direction of the Chair, would be limited to 5 per side of the aisle.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261203T09:13" unique-id="47665">
+<action_time for-search="20261203T09:07:50">9:07:50 A.M. -</action_time>
+<action_description>
+ADJUSTMENT OF THE WHOLE NUMBER OF THE HOUSE - Under clause 5(d) of Rule XX, the Chair announced to the House that, in light of the resignation of the gentleman from California, Mr. Gomez, the whole number of the House is 432.
+</action_description>
+</floor_action>
+<floor_action act-id="H24800" update-date-time="20261203T09:12" unique-id="47666">
+<action_time for-search="20261203T09:07:11">9:07:11 A.M. -</action_time>
+<action_description>
+The House received a communication from Representative Gomez wherein he resigns as a member of the House of Representatives effective at 9:00 a.m. on December 3, 2026.
+</action_description>
+</floor_action>
+<floor_action act-id="H2C000" update-date-time="20261203T09:06" unique-id="47663">
+<action_time for-search="20261203T09:06:20">9:06:20 A.M. -</action_time>
+<action_description>
+PLEDGE OF ALLEGIANCE - The Chair designated Mr. Hudson to lead the Members in reciting the Pledge of Allegiance to the Flag.
+</action_description>
+</floor_action>
+<floor_action act-id="H23100" update-date-time="20261203T09:06" unique-id="47662">
+<action_time for-search="20261203T09:06:17">9:06:17 A.M. -</action_time>
+<action_description>
+The Speaker announced approval of the Journal.  Pursuant to clause 1, rule I, the Journal stands approved.
+</action_description>
+</floor_action>
+<floor_action act-id="H21000" update-date-time="20261203T09:05" unique-id="47661">
+<action_time for-search="20261203T09:04:50">9:04:50 A.M. -</action_time>
+<action_description>
+Today's prayer was offered by Rev. Dr. Matt Riggsbee, First Baptist Church Southern Pines, Southern Pines, North Carolina.
+</action_description>
+</floor_action>
+<floor_action act-id="H20100" update-date-time="20261203T09:04" unique-id="47660">
+<action_time for-search="20261203T09:00:00">9:00:00 A.M. -</action_time>
+<action_description>
+The House convened, starting a new legislative day.
+</action_description>
+</floor_action>
+</floor_actions>
+</legislative_activity>
