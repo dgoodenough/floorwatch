@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<billStatus>
+  <version>3.0.0</version>
+  <bill>
+    <number>7273</number>
+    <updateDate>2026-12-19T11:56:40Z</updateDate>
+    <updateDateIncludingText>2026-12-19T11:56:40Z</updateDateIncludingText>
+    <originChamber>House</originChamber>
+    <originChamberCode>H</originChamberCode>
+    <type>HR</type>
+    <introducedDate>2026-01-30</introducedDate>
+    <congress>119</congress>
+    <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/7273</legislationUrl>
+    <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 22 (Friday, January 30, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. BABIN:H.R. 7273.Congress has the power to enact this legislation pursuantto the following:U.S. Constitution, Article I, Section 8, Clause 18:``The Congress shall have Power . . . To make all Lawswhich shall be necessary and proper for carrying intoExecution the forgoing Powers, and all other Powers vested bythis Constitution in the Government of the United States, orin any Department or Officer thereof.''[Page H1922]</pre>]]></constitutionalAuthorityStatementText>
+    <committees>
+      <item>
+        <systemCode>hssy00</systemCode>
+        <name>Science, Space, and Technology Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Reported By</name>
+            <date>2026-12-16T20:11:12Z</date>
+          </item>
+          <item>
+            <name>Markup By</name>
+            <date>2026-02-04T15:00:00Z</date>
+          </item>
+          <item>
+            <name>Referred To</name>
+            <date>2026-01-30T15:32:25Z</date>
+          </item>
+        </activities>
+      </item>
+    </committees>
+    <relatedBills>
+      <item>
+        <title>To require a report on merits and options for establishing an institute relating to space resources, and for other purposes.</title>
+        <congress>119</congress>
+        <number>6638</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-12-11</actionDate>
+          <text>Referred to the House Committee on Science, Space, and Technology.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>NASA Talent Exchange Program Act</title>
+        <congress>119</congress>
+        <number>5122</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-09-03</actionDate>
+          <text>Referred to the House Committee on Science, Space, and Technology.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>ASCEND Act</title>
+        <congress>119</congress>
+        <number>2600</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-02-24</actionDate>
+          <text>Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 344.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Celestial Time Standardization Act</title>
+        <congress>119</congress>
+        <number>2313</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-04-29</actionDate>
+          <text>Ordered to be Reported by Voice Vote.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>ACERO Act</title>
+        <congress>119</congress>
+        <number>390</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-02-24</actionDate>
+          <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+    </relatedBills>
+    <actions>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Passed Senate without amendment by Unanimous Consent.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <text>Passed Senate: Passed Senate without amendment by Unanimous Consent.</text>
+        <type>Floor</type>
+        <actionCode>17000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Received in the Senate, read twice.</text>
+        <type>IntroReferral</type>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>23:18:44</actionTime>
+        <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+        <type>Floor</type>
+        <actionCode>H38310</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>23:18:43</actionTime>
+        <text>On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377).</text>
+        <type>Floor</type>
+        <actionCode>H37300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>377</rollNumber>
+            <url>https://clerk.house.gov/evs/2026/roll377.xml</url>
+            <chamber>House</chamber>
+            <congress>119</congress>
+            <date>2026-12-17T04:18:43Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>23:18:43</actionTime>
+        <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377).</text>
+        <type>Floor</type>
+        <actionCode>8000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>377</rollNumber>
+            <url>https://clerk.house.gov/evs/2026/roll377.xml</url>
+            <chamber>House</chamber>
+            <congress>119</congress>
+            <date>2026-12-17T04:18:43Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>23:15:40</actionTime>
+        <text>Considered as unfinished business.</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>19:53:40</actionTime>
+        <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+        <type>Floor</type>
+        <actionCode>H37220</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>19:34:25</actionTime>
+        <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 7273.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>19:34:24</actionTime>
+        <text>Considered under suspension of the rules.</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>19:34:09</actionTime>
+        <text>Mr. Babin moved to suspend the rules and pass the bill, as amended.</text>
+        <type>Floor</type>
+        <actionCode>H30300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <text>Placed on the Union Calendar, Calendar No. 816.</text>
+        <type>Calendars</type>
+        <actionCode>H12410</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <calendarNumber>
+          <calendar>U00816</calendar>
+        </calendarNumber>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <text>Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-934.</text>
+        <type>Committee</type>
+        <actionCode>H12200</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hssy00</systemCode>
+            <name>Science, Space, and Technology Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <text>Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-934.</text>
+        <type>Committee</type>
+        <actionCode>5000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hssy00</systemCode>
+            <name>Science, Space, and Technology Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-02-04</actionDate>
+        <committees>
+          <item>
+            <systemCode>hssy00</systemCode>
+            <name>Science, Space, and Technology Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <code>1</code>
+          <name>House committee actions</name>
+        </sourceSystem>
+        <text>Ordered to be Reported (Amended) by the Yeas and Nays: 37 - 0.</text>
+        <type>Committee</type>
+      </item>
+      <item>
+        <actionDate>2026-02-04</actionDate>
+        <committees>
+          <item>
+            <systemCode>hssy00</systemCode>
+            <name>Science, Space, and Technology Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <code>1</code>
+          <name>House committee actions</name>
+        </sourceSystem>
+        <text>Committee Consideration and Mark-up Session Held</text>
+        <type>Committee</type>
+      </item>
+      <item>
+        <actionDate>2026-01-30</actionDate>
+        <text>Referred to the House Committee on Science, Space, and Technology.</text>
+        <type>IntroReferral</type>
+        <actionCode>H11100</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hssy00</systemCode>
+            <name>Science, Space, and Technology Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-01-30</actionDate>
+        <text>Introduced in House</text>
+        <type>IntroReferral</type>
+        <actionCode>Intro-H</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-01-30</actionDate>
+        <text>Introduced in House</text>
+        <type>IntroReferral</type>
+        <actionCode>1000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+    </actions>
+    <sponsors>
+      <item>
+        <bioguideId>B001291</bioguideId>
+        <fullName>Rep. Babin, Brian [R-TX-36]</fullName>
+        <firstName>Brian</firstName>
+        <lastName>Babin</lastName>
+        <party>R</party>
+        <state>TX</state>
+        <district>36</district>
+        <isByRequest>N</isByRequest>
+      </item>
+    </sponsors>
+    <cosponsors>
+      <item>
+        <bioguideId>L000397</bioguideId>
+        <fullName>Rep. Lofgren, Zoe [D-CA-18]</fullName>
+        <firstName>Zoe</firstName>
+        <lastName>Lofgren</lastName>
+        <party>D</party>
+        <state>CA</state>
+        <district>18</district>
+        <sponsorshipDate>2026-01-30</sponsorshipDate>
+        <isOriginalCosponsor>True</isOriginalCosponsor>
+      </item>
+      <item>
+        <bioguideId>H001099</bioguideId>
+        <fullName>Rep. Haridopolos, Mike [R-FL-8]</fullName>
+        <firstName>Mike</firstName>
+        <lastName>Haridopolos</lastName>
+        <party>R</party>
+        <state>FL</state>
+        <district>8</district>
+        <sponsorshipDate>2026-01-30</sponsorshipDate>
+        <isOriginalCosponsor>True</isOriginalCosponsor>
+      </item>
+      <item>
+        <bioguideId>F000477</bioguideId>
+        <fullName>Rep. Foushee, Valerie P. [D-NC-4]</fullName>
+        <firstName>Valerie</firstName>
+        <lastName>Foushee</lastName>
+        <party>D</party>
+        <state>NC</state>
+        <middleName>P.</middleName>
+        <district>4</district>
+        <sponsorshipDate>2026-01-30</sponsorshipDate>
+        <isOriginalCosponsor>True</isOriginalCosponsor>
+      </item>
+    </cosponsors>
+    <policyArea>
+      <name>Science, Technology, Communications</name>
+    </policyArea>
+    <subjects>
+      <legislativeSubjects>
+        <item>
+          <name>Advanced technology and technological innovations</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Advisory bodies</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Agricultural research</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Air quality</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Appropriations</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Atmospheric science and weather</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Aviation and airports</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Climate change and greenhouse gases</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Computers and information technology</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Congressional oversight</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Education programs funding</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Environmental assessment, monitoring, research</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Environmental technology</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Geography and mapping</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Government information and archives</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Government studies and investigations</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Higher education</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>International organizations and cooperation</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>National Aeronautics and Space Administration</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Public contracts and procurement</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Public-private cooperation</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Research and development</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Science and engineering education</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Space flight and exploration</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Spacecraft and satellites</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Technology assessment</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Telephone and wireless communication</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Water quality</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+        <item>
+          <name>Water use and supply</name>
+          <updateDate>2026-02-10T17:18:42Z</updateDate>
+        </item>
+      </legislativeSubjects>
+      <policyArea>
+        <name>Science, Technology, Communications</name>
+        <updateDate>2026-02-02T14:41:28Z</updateDate>
+      </policyArea>
+    </subjects>
+    <summaries>
+      <summary>
+        <versionCode>00</versionCode>
+        <actionDate>2026-01-30</actionDate>
+        <actionDesc>Introduced in House</actionDesc>
+        <updateDate>2026-06-04T18:42:33Z</updateDate>
+        <text><![CDATA[<p><strong>NASA Reauthorization Act of 2026</strong></p><p>This bill reauthorizes through FY2026 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions.</p><p>Specifically, the bill requires NASA to submit to Congress a strategy for research and operations in low-Earth orbit. (<em>Low-Earth orbit</em> generally encompasses an altitude of up to 2,000 kilometers.) With respect to the ISS, which sits in low-Earth orbit, NASA must generally maintain a flight cadence necessary to support productive use of the station through its operational lifetime. The bill provides statutory authority for NASA's acquisition of ISS deorbit capabilities from a commercial entity and specifies that NASA must not, to the greatest extent practicable, reduce or deprioritize ISS activities.&nbsp;(In 2024, NASA contracted with SpaceX for the development of an ISS deorbit vehicle.)</p><p>Further, NASA must report on the risk to science and technology research posed by lack of access to a low-Earth orbit platform (i.e., after retirement of the ISS). NASA may continue to enter into agreements with U.S. commercial entities for the development of one or more private, low-Earth orbit platforms.</p><p>Separately, the bill directs NASA to continue efforts to support crewed lunar landings and Mars explorations, including through partnerships with the private sector (i.e., the Moon to Mars and Artemis programs).</p><p>Finally, NASA must continue researching advanced air mobility, unmanned aircraft systems (i.e., drones), and hypersonic technologies.</p>]]></text>
+      </summary>
+      <summary>
+        <versionCode>97</versionCode>
+        <actionDate>2026-12-16</actionDate>
+        <actionDesc>Other Summary Version, House</actionDesc>
+        <updateDate>2026-12-16T18:34:14Z</updateDate>
+        <text><![CDATA[<p><em>The following analysis is based on <a href="https://docs.house.gov/billsthisweek/20261214/H7273_SUS2_xml.pdf">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>NASA Authorization Act of 2026</strong></p><p>This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions.</p><p>For example, the bill explicitly requires NASA to maintain the capability for a continuous U.S. human presence in low-Earth orbit through FY2032. (<em>Low-Earth orbit</em> encompasses orbits that are relatively close to Earth, at a maximum altitude of approximately 2,000 kilometers.)</p><p>NASA must continue flights to the ISS, which sits in low-Earth orbit, to support the health and safety of ISS crew and make productive use of the station while it is operational. NASA must also continue to plan and administer the eventual transfer of research and operations from the ISS to one or more private, low-Earth orbit platforms and provide regular briefings to Congress on this process.</p><p>Within 30 days of enactment, NASA must submit to Congress an independent cost estimate for any capabilities procured to deorbit the ISS. (In 2024, NASA contracted with SpaceX for an ISS deorbit vehicle.)</p><p>Separately, the bill directs NASA to continue supporting the development of human-rated lunar landing capabilities and to maintain NASA’s rocket propulsion system testing capabilities. The bill also provides statutory authority for NASA’s development of a U.S. outpost on the surface of the moon.</p><p>Further, NASA must continue researching advanced air mobility, unmanned aircraft systems (i.e., drones), and hypersonic technologies.</p>]]></text>
+      </summary>
+    </summaries>
+    <title>NASA Authorization Act</title>
+    <titles>
+      <item>
+        <titleType>Display Title</titleType>
+        <titleTypeCode>45</titleTypeCode>
+        <title>NASA Authorization Act</title>
+        <updateDate>2026-12-18T06:43:22Z</updateDate>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Passed House</titleType>
+        <titleTypeCode>104</titleTypeCode>
+        <title>NASA Authorization Act</title>
+        <updateDate>2026-12-18T06:43:22Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title from EH (Engrossed in House) bill text</titleType>
+        <titleTypeCode>259</titleTypeCode>
+        <title>To reauthorize the National Aeronautics and Space Administration, and for other purposes.</title>
+        <updateDate>2026-12-18T06:43:22Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Reported to House</titleType>
+        <titleTypeCode>102</titleTypeCode>
+        <title>NASA Reauthorization Act of 2026</title>
+        <updateDate>2026-12-18T01:13:18Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Reported in House</billTextVersionName>
+        <billTextVersionCode>RH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Introduced</titleType>
+        <titleTypeCode>101</titleTypeCode>
+        <title>NASA Reauthorization Act of 2026</title>
+        <updateDate>2026-01-31T09:23:15Z</updateDate>
+        <billTextVersionName>Introduced in House</billTextVersionName>
+        <billTextVersionCode>IH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title as Introduced</titleType>
+        <titleTypeCode>6</titleTypeCode>
+        <title>To reauthorize the National Aeronautics and Space Administration, and for other purposes.</title>
+        <updateDate>2026-01-31T09:18:17Z</updateDate>
+        <billTextVersionName>Introduced in House</billTextVersionName>
+        <billTextVersionCode>IH</billTextVersionCode>
+      </item>
+    </titles>
+    <textVersions>
+      <item>
+        <type>Reported in House</type>
+        <date>2026-12-16T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr7273rh/xml/BILLS-119hr7273rh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
+        <type>Engrossed in House</type>
+        <date>2026-12-16T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr7273eh/xml/BILLS-119hr7273eh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
+        <type>Introduced in House</type>
+        <date>2026-01-30T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr7273ih/xml/BILLS-119hr7273ih.xml</url>
+          </item>
+        </formats>
+      </item>
+    </textVersions>
+    <latestAction>
+      <actionDate>2026-12-18</actionDate>
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+    </latestAction>
+  </bill>
+  <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:format>text/xml</dc:format>
+    <dc:language>EN</dc:language>
+    <dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+    <dc:contributor>Congressional Research Service, Library of Congress</dc:contributor>
+    <dc:description>This file contains bill summaries and statuses for federal legislation. A bill summary describes the most significant provisions of a piece of legislation and details the effects the legislative text may have on current law and federal programs. Bill summaries are authored by the Congressional Research Service (CRS) of the Library of Congress. As stated in Public Law 91-510 (2 USC 166 (d)(6)), one of the duties of CRS is "to prepare summaries and digests of bills and resolutions of a public general nature introduced in the Senate or House of Representatives". For more information, refer to the User Guide that accompanies this file.</dc:description>
+  </dublinCore>
+</billStatus>
