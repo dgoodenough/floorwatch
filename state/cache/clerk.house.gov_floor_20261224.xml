@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<legislative_activity>
+<legislative_header>CURRENT HOUSE FLOOR PROCEEDINGS</legislative_header>
+<legislative_day date="20261224" previous-legislative-day-convened="20261221T09:00:00">LEGISLATIVE DAY OF DECEMBER 24, 2026 </legislative_day>
+<legislative_congress congress="119" session="2"> 119TH CONGRESS - SECOND SESSION </legislative_congress>
+<language>en-us</language>
+<copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+<pubDate>Fri, 25 Dec 2026 23:45:01 EST</pubDate>
+<floor_actions>
+<legislative_day_finished next-legislative-day-convenes="20261228T10:30">Yes</legislative_day_finished>
+<floor_action act-id="H61000" update-date-time="20261224T11:21" unique-id="51149">
+<action_time for-search="20261224T11:09:53">11:09:53 A.M. -</action_time>
+<action_description>
+The Speaker announced that the House do now adjourn pursuant to clause 13 of Rule I. The next meeting is scheduled for 10:30 a.m. on December 28, 2026.
+</action_description>
+</floor_action>
+<floor_action act-id="H24400" update-date-time="20261224T17:13" unique-id="51148">
+<action_time for-search="20261224T11:09:39">11:09:39 A.M. -</action_time>
+<action_description>
+The House received a communication from the Honorable Mike Johnson, Speaker of the House. The Chair announced the appointment of the Honorable Christopher H. Smith to act as Speaker pro tempore to sign enrolled bills and joint resolutions through the remainder of the One Hundred and Nineteenth Congress.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261224T11:20" unique-id="51147">
+<action_time for-search="20261224T11:08:59">11:08:59 A.M. -</action_time>
+<action_description>
+ADJUSTMENT OF THE WHOLE NUMBER OF THE HOUSE - Under clause 5(d) of Rule XX, the Chair announced to the House that, in light of the resignation of the gentlewoman from Colorado, Ms. Boebert, the whole number of the House is 431.
+</action_description>
+</floor_action>
+<floor_action act-id="H24800" update-date-time="20261224T17:13" unique-id="51146">
+<action_time for-search="20261224T11:07:19">11:07:19 A.M. -</action_time>
+<action_description>
+The House received a communication from Representative Boebert wherein she resigns as a member of the House of Representatives effective December 21, 2026.
+</action_description>
+</floor_action>
+<floor_action act-id="H24500" update-date-time="20261224T11:22" unique-id="51145">
+<action_time for-search="20261224T11:06:48">11:06:48 A.M. -</action_time>
+<action_description>
+The House received a message from the Clerk. Pursuant to the permission granted in Clause 2(h) of Rule II of the Rules of the U.S. House of Representatives, the Clerk notified the House that he had received the following message from the Secretary of the Senate on December 22 at 2:00 p.m.: That the Senate agrees to the House amendment to <a rel="bill" href="https://www.congress.gov/bill/119th-congress/senate-bill/282">S. 282</a>.
+</action_description>
+</floor_action>
+<floor_action act-id="H2C000" update-date-time="20261224T11:02" unique-id="51144">
+<action_time for-search="20261224T11:02:36">11:02:36 A.M. -</action_time>
+<action_description>
+PLEDGE OF ALLEGIANCE - The Chair led the House in reciting the Pledge of Allegiance to the Flag.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261224T11:02" unique-id="51143">
+<action_time for-search="20261224T11:02:25">11:02:25 A.M. -</action_time>
+<action_description>
+SPEAKER'S APPROVAL OF THE JOURNAL - Pursuant to clause 13 of Rule I, the Journal of the last day's proceedings was approved.
+</action_description>
+</floor_action>
+<floor_action act-id="H21000" update-date-time="20261224T11:01" unique-id="51142">
+<action_time for-search="20261224T11:01:10">11:01:10 A.M. -</action_time>
+<action_description>
+Today's prayer was offered by the House Chaplain, Chaplain Margaret Grun Kibben.
+</action_description>
+</floor_action>
+<floor_action act-id="H22000" update-date-time="20261224T11:01" unique-id="51141">
+<action_time for-search="20261224T11:00:49">11:00:49 A.M. -</action_time>
+<action_description>
+The Speaker designated the Honorable Christopher H. Smith to act as Speaker pro tempore for today.
+</action_description>
+</floor_action>
+<floor_action act-id="H20100" update-date-time="20261224T11:00" unique-id="51139">
+<action_time for-search="20261224T11:00:00">11:00:00 A.M. -</action_time>
+<action_description>
+The House convened, starting a new legislative day.
+</action_description>
+</floor_action>
+</floor_actions>
+</legislative_activity>

@@ -1,0 +1,4365 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<billStatus>
+  <version>3.0.0</version>
+  <bill>
+    <number>11270</number>
+    <updateDate>2026-12-24T12:08:20Z</updateDate>
+    <updateDateIncludingText>2026-12-24T12:08:20Z</updateDateIncludingText>
+    <originChamber>House</originChamber>
+    <originChamberCode>H</originChamberCode>
+    <type>HR</type>
+    <introducedDate>2026-12-09</introducedDate>
+    <congress>119</congress>
+    <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/11270</legislationUrl>
+    <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 187 (Wednesday, December 9, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. THOMPSON of Pennsylvania:H.R. 11270.Congress has the power to enact this legislation pursuantto the following:The ability to regulate interstate commerce and withforeign Nations pursuant to Article 1, Section 8, Clause 3includes the power to regulate commodity prices, practicesaffecting them and the trading or donation of the commoditiesto impoverished nations. In addition, the Congress has thepower to provide for the general Welfare of the United Statesunder Article 1, Section 8, Clause 1 which includes the powerto promote the development of Rural America through researchand extension of credit.[Page H6812]</pre>]]></constitutionalAuthorityStatementText>
+    <committees>
+      <item>
+        <systemCode>hsag00</systemCode>
+        <name>Agriculture Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-12-09T15:00:25Z</date>
+          </item>
+        </activities>
+      </item>
+    </committees>
+    <relatedBills>
+      <item>
+        <title>Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.</title>
+        <congress>119</congress>
+        <number>1693</number>
+        <type>HRES</type>
+        <latestAction>
+          <actionDate>2026-12-10</actionDate>
+          <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+          <actionTime>15:55:27</actionTime>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Procedurally related</type>
+            <identifiedBy>House</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Rural Hospital Revitalization Act of 2026</title>
+        <congress>119</congress>
+        <number>9005</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-05-21</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Rural Hospital Revitalization Act of 2026</title>
+        <congress>119</congress>
+        <number>4141</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-03-19</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>LAST ACRE Act of 2025</title>
+        <congress>119</congress>
+        <number>3212</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-05-06</actionDate>
+          <text>Referred to the Committee on Agriculture, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>LAST ACRE Act of 2025</title>
+        <congress>119</congress>
+        <number>1617</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-05-06</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Increasing Tribal Input on Nutrition Act of 2026</title>
+        <congress>119</congress>
+        <number>9425</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-06-24</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Increasing Tribal Input on Nutrition Act of 2025</title>
+        <congress>119</congress>
+        <number>3236</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-11-20</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Support for Ownership and Investment in Land Act of 2026</title>
+        <congress>119</congress>
+        <number>8472</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-04-23</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Tribal College and University Essential Community Facilities Act</title>
+        <congress>119</congress>
+        <number>10992</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-11-11</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Solid Waste Management Improvement Act</title>
+        <congress>119</congress>
+        <number>10993</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-11-11</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Supporting Rural Business Development Act</title>
+        <congress>119</congress>
+        <number>10994</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-11-11</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Rural Borrowing Improvement Act</title>
+        <congress>119</congress>
+        <number>10995</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-11-11</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Streamlining Government Programs for Rural Businesses Act</title>
+        <congress>119</congress>
+        <number>10996</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-11-11</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Connecting Rural Stakeholders Act</title>
+        <congress>119</congress>
+        <number>10997</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-11-11</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Youth Lead Act</title>
+        <congress>119</congress>
+        <number>2812</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-04-10</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Building Out Utility Infrastructure in Rural America Act</title>
+        <congress>119</congress>
+        <number>10998</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-11-11</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Keeping Rural America Safe Act</title>
+        <congress>119</congress>
+        <number>10999</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-11-11</actionDate>
+          <text>Referred to the Committee on Agriculture, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>FIGHT Act of 2026</title>
+        <congress>119</congress>
+        <number>8723</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-05-11</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Innovative FEED Act of 2025</title>
+        <congress>119</congress>
+        <number>2203</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-03-18</actionDate>
+          <text>Referred to the House Committee on Energy and Commerce.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Domestic Organic Investment Act of 2025</title>
+        <congress>119</congress>
+        <number>3427</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-12-10</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>American Food Supply Chain Resiliency Act</title>
+        <congress>119</congress>
+        <number>4842</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-06-18</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Advancing Automation Research and Development in Agriculture Act</title>
+        <congress>119</congress>
+        <number>4652</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-06-02</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Innovative FEED Act of 2025</title>
+        <congress>119</congress>
+        <number>1906</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-05-22</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Domestic Organic Investment Act of 2025</title>
+        <congress>119</congress>
+        <number>6593</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-01-13</actionDate>
+          <text>Referred to the Subcommittee on Nutrition and Foreign Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Nationwide Consumer and Fuel Retailer Choice Act of 2025</title>
+        <congress>119</congress>
+        <number>593</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-02-13</actionDate>
+          <text>Read twice and referred to the Committee on Environment and Public Works.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Checkoff Transparency Act</title>
+        <congress>119</congress>
+        <number>7851</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-03-05</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Healthy Lungs for Heroes Act</title>
+        <congress>119</congress>
+        <number>11077</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-11-18</actionDate>
+          <text>Referred to the Committee on Agriculture, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Civilian Conservation Center Enhancement Act of 2025</title>
+        <congress>119</congress>
+        <number>1788</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-05-15</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>A bill to direct the Secretary of Agriculture to improve safety standards for wildland firefighters.</title>
+        <congress>119</congress>
+        <number>5439</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-09-17</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>WEATHER Act of 2025</title>
+        <congress>119</congress>
+        <number>231</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-01-23</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>United States Grain Standards Reauthorization Act of 2025</title>
+        <congress>119</congress>
+        <number>4550</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-11-04</actionDate>
+          <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 263.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Opening Programs to Organic Farms Act</title>
+        <congress>119</congress>
+        <number>9968</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-07-27</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Opening Programs to Organic Farms Act</title>
+        <congress>119</congress>
+        <number>4951</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-07-13</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>AG VETS Act</title>
+        <congress>119</congress>
+        <number>1230</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-12-19</actionDate>
+          <text>Referred to the Subcommittee on Economic Opportunity.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>To amend the Clean Air Act with respect to the ethanol waiver for Reid Vapor Pressure under that Act, and for other purposes.</title>
+        <congress>119</congress>
+        <number>1346</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-05-14</actionDate>
+          <text>Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Farmer to Farmer Education Act of 2026</title>
+        <congress>119</congress>
+        <number>8533</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-04-27</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Fertilizer Transparency Act of 2026</title>
+        <congress>119</congress>
+        <number>8104</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-03-26</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Rural Broadband Assistance Act</title>
+        <congress>119</congress>
+        <number>3125</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-04-30</actionDate>
+          <text>Referred to the Committee on Agriculture, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Farmer to Farmer Education Act of 2025</title>
+        <congress>119</congress>
+        <number>1769</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-05-14</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>To require the Secretary of Agriculture to make cost-share grants for retrofitting agricultural tractors with rollover protection structures, and for other purposes.</title>
+        <congress>119</congress>
+        <number>6944</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-01-06</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>A bill to require the Secretary of Agriculture to make cost-share grants for retrofitting agricultural tractors with rollover protection structures, and for other purposes.</title>
+        <congress>119</congress>
+        <number>3580</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-01-05</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Fertilizer Transparency Act of 2026</title>
+        <congress>119</congress>
+        <number>4152</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-03-19</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (text: CR S1369-1370)</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Community College Agriculture Advancement Act of 2026</title>
+        <congress>119</congress>
+        <number>4730</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-06-10</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Collaborative Forest Landscape Restoration Program Reauthorization Act of 2025</title>
+        <congress>119</congress>
+        <number>3361</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-05-13</actionDate>
+          <text>Referred to the Committee on Agriculture, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>MATCH Act of 2025</title>
+        <congress>119</congress>
+        <number>5781</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-12-02</actionDate>
+          <text>Referred to the Subcommittee on Conservation, Research, and Biotechnology.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Protecting Mushroom Farmers Act</title>
+        <congress>119</congress>
+        <number>1613</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-03-28</actionDate>
+          <text>Referred to the Subcommittee on General Farm Commodities, Risk Management, and Credit.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Community College Agriculture Advancement Act of 2025</title>
+        <congress>119</congress>
+        <number>5468</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-12-02</actionDate>
+          <text>Referred to the Subcommittee on Conservation, Research, and Biotechnology.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>A bill to prohibit conservation payments that benefit foreign countries of concern.</title>
+        <congress>119</congress>
+        <number>5740</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-11-18</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Assistance for Rural Water Systems Act of 2026</title>
+        <congress>119</congress>
+        <number>7530</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-03-20</actionDate>
+          <text>Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Assistance for Rural Water Systems Act of 2025</title>
+        <congress>119</congress>
+        <number>783</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-02-27</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>TREES Act of 2025</title>
+        <congress>119</congress>
+        <number>3009</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-04-24</actionDate>
+          <text>Referred to the House Committee on Energy and Commerce.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Civilian Conservation Center Enhancement Act of 2025</title>
+        <congress>119</congress>
+        <number>3465</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-05-15</actionDate>
+          <text>Referred to the Committee on Natural Resources, and in addition to the Committees on Education and Workforce, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>BRUSH Fires Act</title>
+        <congress>119</congress>
+        <number>3553</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-03-05</actionDate>
+          <text>Ordered to be Reported (Amended) by Unanimous Consent.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Rural Water System Disaster Preparedness and Assistance Act</title>
+        <congress>119</congress>
+        <number>1019</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-03-13</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Risk-based Oversight for Integrity Act</title>
+        <congress>119</congress>
+        <number>4904</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-06-24</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Collaborative Forest Landscape Restoration Program Reauthorization Act of 2025</title>
+        <congress>119</congress>
+        <number>1662</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-05-07</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>MATCH Act of 2025</title>
+        <congress>119</congress>
+        <number>1107</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-03-25</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Farm Transitions Act of 2025</title>
+        <congress>119</congress>
+        <number>6385</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-01-13</actionDate>
+          <text>Referred to the Subcommittee on Conservation, Research, and Biotechnology.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>U.S. Swine Health Improvement Plan Act of 2026</title>
+        <congress>119</congress>
+        <number>4893</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-06-24</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Organic Imports Verification Act of 2025</title>
+        <congress>119</congress>
+        <number>1398</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-04-09</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>CAREERS Act</title>
+        <congress>119</congress>
+        <number>291</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-02-14</actionDate>
+          <text>Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>CURD Act</title>
+        <congress>119</congress>
+        <number>184</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-01-22</actionDate>
+          <text>Read twice and referred to the Committee on Health, Education, Labor, and Pensions.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>CURD Act</title>
+        <congress>119</congress>
+        <number>1394</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-02-14</actionDate>
+          <text>Referred to the House Committee on Energy and Commerce.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Organic Imports Verification Act of 2026</title>
+        <congress>119</congress>
+        <number>9423</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-06-30</actionDate>
+          <text>Referred to the Subcommittee on Nutrition and Foreign Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Forest Data Modernization Act of 2025</title>
+        <congress>119</congress>
+        <number>1213</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-02-11</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Forest Data Modernization Act of 2025</title>
+        <congress>119</congress>
+        <number>517</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-02-11</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Reduce Food Loss and Waste Act of 2025</title>
+        <congress>119</congress>
+        <number>835</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-03-04</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (text: CR S1498-1499)</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Colonel Gary LaGrange AgVets Act of 2026</title>
+        <congress>119</congress>
+        <number>5218</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-08-03</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Healthy H2O Act</title>
+        <congress>119</congress>
+        <number>4721</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-07-23</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Fertilizer Research Act of 2025</title>
+        <congress>119</congress>
+        <number>6192</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-01-13</actionDate>
+          <text>Referred to the Subcommittee on Forestry and Horticulture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Fertilizer Research Act of 2025</title>
+        <congress>119</congress>
+        <number>2808</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-09-16</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Healthy H2O Act</title>
+        <congress>119</congress>
+        <number>2436</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-07-24</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Increasing Insurance Access for Specialty Crops Act</title>
+        <congress>119</congress>
+        <number>4651</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-06-02</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Homegrown Fertilizer Act</title>
+        <congress>119</congress>
+        <number>4148</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-03-19</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Homegrown Fertilizer Act</title>
+        <congress>119</congress>
+        <number>8457</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-04-22</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>CHILE Act of 2026</title>
+        <congress>119</congress>
+        <number>9884</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-07-22</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>CHILE Act of 2026</title>
+        <congress>119</congress>
+        <number>4860</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-06-23</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Fair Milk Pricing for Farmers Act</title>
+        <congress>119</congress>
+        <number>295</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-02-14</actionDate>
+          <text>Referred to the Subcommittee on General Farm Commodities, Risk Management, and Credit.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Flood Resiliency and Land Stewardship Act</title>
+        <congress>119</congress>
+        <number>4134</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-06-25</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Farm Credit Adjustment Act</title>
+        <congress>119</congress>
+        <number>4655</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-06-02</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Emergency Rural Water Response Act of 2026</title>
+        <congress>119</congress>
+        <number>3620</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-01-13</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Farm Credit Adjustment Act</title>
+        <congress>119</congress>
+        <number>5010</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-01-13</actionDate>
+          <text>Referred to the Subcommittee on General Farm Commodities, Risk Management, and Credit.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>ACRES Act</title>
+        <congress>119</congress>
+        <number>204</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-07-23</actionDate>
+          <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 490.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Fair Milk Pricing for Farmers Act</title>
+        <congress>119</congress>
+        <number>581</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-02-13</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>To amend the Agriculture Improvement Act of 2018 to reauthorize the dairy business innovation initiatives.</title>
+        <congress>119</congress>
+        <number>985</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-03-14</actionDate>
+          <text>Referred to the Subcommittee on Livestock, Dairy, and Poultry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Farmers First Act of 2025</title>
+        <congress>119</congress>
+        <number>2282</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-07-15</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Mid-South Oilseed Double Cropping Study Act of 2025</title>
+        <congress>119</congress>
+        <number>2395</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2025-07-23</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>If You See It, Squish It Act of 2025</title>
+        <congress>119</congress>
+        <number>5614</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-09-26</actionDate>
+          <text>Referred to the House Committee on Agriculture.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Sustainable Agriculture Research Act</title>
+        <congress>119</congress>
+        <number>5854</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-12-02</actionDate>
+          <text>Referred to the Subcommittee on Conservation, Research, and Biotechnology.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Fresh Produce for Families Act of 2026</title>
+        <congress>119</congress>
+        <number>4841</number>
+        <type>S</type>
+        <latestAction>
+          <actionDate>2026-06-18</actionDate>
+          <text>Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+    </relatedBills>
+    <actions>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <text>Presented to President.</text>
+        <type>Floor</type>
+        <actionCode>E20000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <text>Presented to President.</text>
+        <type>President</type>
+        <actionCode>28000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Passed Senate without amendment by Yea-Nay Vote. 88 - 9. Record Vote Number: 317.</text>
+        <type>Floor</type>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>317</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-18T15:47:44Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <text>Passed Senate: Passed Senate without amendment by Yea-Nay Vote. 88 - 9. Record Vote Number: 317.</text>
+        <type>Floor</type>
+        <actionCode>17000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>317</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-18T15:47:44Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Considered by Senate.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <committees>
+          <item>
+            <systemCode>ssaf00</systemCode>
+            <name>Agriculture, Nutrition, and Forestry Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) fell when cloture was invoked on the measure in Senate.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Cloture invoked in Senate by Yea-Nay Vote. 92 - 7. Record Vote Number: 315. (CR S6641)</text>
+        <type>Floor</type>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>315</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-17T16:58:30Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Considered by Senate. (consideration: CR S6637)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-15</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Cloture motion on the measure presented in Senate. (CR S6539)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-15</actionDate>
+        <committees>
+          <item>
+            <systemCode>ssaf00</systemCode>
+            <name>Agriculture, Nutrition, and Forestry Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) made in Senate. (text: CR S6539)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-15</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Measure laid before Senate by motion. (consideration: CR S6538-6539)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-15</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion to proceed to consideration of measure agreed to in Senate by Voice Vote.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-15</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion to proceed to measure considered in Senate. (CR S6538)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion to proceed to measure considered in Senate. (CR S6491)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay Vote. 83 - 6. Record Vote Number: 307. (CR S6490-6491)</text>
+        <type>Floor</type>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>307</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-14T23:33:51Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Cloture motion on the motion to proceed to the measure presented in Senate. (CR S6394)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion to proceed to consideration of measure made in Senate. (CR S6394)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Received in the Senate, read twice, under the order of 12/11/26.</text>
+        <type>IntroReferral</type>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <actionTime>10:54:28</actionTime>
+        <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+        <type>Floor</type>
+        <actionCode>H38310</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <actionTime>10:54:22</actionTime>
+        <text>On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355). (text: CR H6875-7012)</text>
+        <type>Floor</type>
+        <actionCode>H37100</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>355</rollNumber>
+            <url>https://clerk.house.gov/evs/2026/roll355.xml</url>
+            <chamber>House</chamber>
+            <congress>119</congress>
+            <date>2026-12-11T15:54:22Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <actionTime>10:54:22</actionTime>
+        <text>Passed House: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355). (text: CR H6875-7012)</text>
+        <type>Floor</type>
+        <actionCode>8000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>355</rollNumber>
+            <url>https://clerk.house.gov/evs/2026/roll355.xml</url>
+            <chamber>House</chamber>
+            <congress>119</congress>
+            <date>2026-12-11T15:54:22Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <actionTime>10:27:51</actionTime>
+        <text>The previous question was ordered pursuant to the rule.</text>
+        <type>Floor</type>
+        <actionCode>H35000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <actionTime>09:51:08</actionTime>
+        <text>DEBATE - The House resumed debate on H.R. 11270.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <actionTime>09:18:47</actionTime>
+        <text>DEBATE - The House proceeded with one hour of debate on H.R. 11270.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <actionTime>09:18:26</actionTime>
+        <text>Rule provides for consideration of H.R. 11270 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <actionTime>09:18:21</actionTime>
+        <text>Considered under the provisions of rule H. Res. 1693. (consideration: CR H6875-7021)</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <actionTime>15:55:25</actionTime>
+        <text>Rule H. Res. 1693 passed House.</text>
+        <type>Floor</type>
+        <actionCode>H1L220</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-09</actionDate>
+        <actionTime>18:33:41</actionTime>
+        <text>Rules Committee Resolution H. Res. 1693 Reported to House. Rule provides for consideration of H.R. 11270 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.</text>
+        <type>Floor</type>
+        <actionCode>H1L210</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-09</actionDate>
+        <text>Referred to the House Committee on Agriculture.</text>
+        <type>IntroReferral</type>
+        <actionCode>H11100</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsag00</systemCode>
+            <name>Agriculture Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-09</actionDate>
+        <text>Introduced in House</text>
+        <type>IntroReferral</type>
+        <actionCode>Intro-H</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-09</actionDate>
+        <text>Introduced in House</text>
+        <type>IntroReferral</type>
+        <actionCode>1000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+    </actions>
+    <sponsors>
+      <item>
+        <bioguideId>T000467</bioguideId>
+        <fullName>Rep. Thompson, Glenn [R-PA-15]</fullName>
+        <firstName>Glenn</firstName>
+        <lastName>Thompson</lastName>
+        <party>R</party>
+        <state>PA</state>
+        <district>15</district>
+        <isByRequest>N</isByRequest>
+      </item>
+    </sponsors>
+    <cosponsors>
+      <item>
+        <bioguideId>C001119</bioguideId>
+        <fullName>Rep. Craig, Angie [D-MN-2]</fullName>
+        <firstName>Angie</firstName>
+        <lastName>Craig</lastName>
+        <party>D</party>
+        <state>MN</state>
+        <district>2</district>
+        <sponsorshipDate>2026-12-09</sponsorshipDate>
+        <isOriginalCosponsor>True</isOriginalCosponsor>
+      </item>
+    </cosponsors>
+    <policyArea>
+      <name>Agriculture and Food</name>
+    </policyArea>
+    <subjects>
+      <legislativeSubjects>
+        <item>
+          <name>Advisory bodies</name>
+          <updateDate>2026-12-15T13:56:10Z</updateDate>
+        </item>
+        <item>
+          <name>Agricultural conservation and pollution</name>
+          <updateDate>2026-12-15T13:56:10Z</updateDate>
+        </item>
+        <item>
+          <name>Agricultural education</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Agricultural insurance</name>
+          <updateDate>2026-12-15T13:56:05Z</updateDate>
+        </item>
+        <item>
+          <name>Agricultural marketing and promotion</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Agricultural practices and innovations</name>
+          <updateDate>2026-12-15T13:56:10Z</updateDate>
+        </item>
+        <item>
+          <name>Agricultural prices, subsidies, credit</name>
+          <updateDate>2026-12-15T13:56:05Z</updateDate>
+        </item>
+        <item>
+          <name>Agricultural research</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Agricultural trade</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Alaska</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Alaska Natives and Hawaiians</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Alternative and renewable resources</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Animal and plant health</name>
+          <updateDate>2026-12-15T13:56:10Z</updateDate>
+        </item>
+        <item>
+          <name>Aquaculture</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Atmospheric science and weather</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Aviation and airports</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Birds</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Business investment and capital</name>
+          <updateDate>2026-12-15T13:56:14Z</updateDate>
+        </item>
+        <item>
+          <name>Business records</name>
+          <updateDate>2026-12-15T13:56:05Z</updateDate>
+        </item>
+        <item>
+          <name>Buy American requirements</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Child care and development</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Civil actions and liability</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Commodity Credit Corporation</name>
+          <updateDate>2026-12-15T13:56:05Z</updateDate>
+        </item>
+        <item>
+          <name>Community life and organization</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Computer security and identity theft</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Computers and information technology</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Congressional oversight</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Cultural exchanges and relations</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Data collection, sharing, protection</name>
+          <updateDate>2026-12-15T13:56:14Z</updateDate>
+        </item>
+        <item>
+          <name>Delaware</name>
+          <updateDate>2026-12-15T14:06:08Z</updateDate>
+        </item>
+        <item>
+          <name>Disability assistance</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Disaster relief and insurance</name>
+          <updateDate>2026-12-15T13:56:10Z</updateDate>
+        </item>
+        <item>
+          <name>District of Columbia</name>
+          <updateDate>2026-12-15T14:05:55Z</updateDate>
+        </item>
+        <item>
+          <name>Economic development</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Education of the disadvantaged</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Educational facilities and institutions</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Educational technology and distance education</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Electric power generation and transmission</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Emergency communications systems</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Emergency planning and evacuation</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Employment discrimination and employee rights</name>
+          <updateDate>2026-12-15T13:56:14Z</updateDate>
+        </item>
+        <item>
+          <name>Energy efficiency and conservation</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Farmland</name>
+          <updateDate>2026-12-15T13:56:05Z</updateDate>
+        </item>
+        <item>
+          <name>Fires</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>First responders and emergency personnel</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Food assistance and relief</name>
+          <updateDate>2026-12-15T13:56:10Z</updateDate>
+        </item>
+        <item>
+          <name>Food industry and services</name>
+          <updateDate>2026-12-15T13:56:14Z</updateDate>
+        </item>
+        <item>
+          <name>Food supply, safety, and labeling</name>
+          <updateDate>2026-12-15T13:56:05Z</updateDate>
+        </item>
+        <item>
+          <name>Foreign aid and international relief</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Forests, forestry, trees</name>
+          <updateDate>2026-12-15T13:56:10Z</updateDate>
+        </item>
+        <item>
+          <name>Fruit and vegetables</name>
+          <updateDate>2026-12-15T13:56:05Z</updateDate>
+        </item>
+        <item>
+          <name>Geography and mapping</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Georgia</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Government information and archives</name>
+          <updateDate>2026-12-15T13:56:14Z</updateDate>
+        </item>
+        <item>
+          <name>Government lending and loan guarantees</name>
+          <updateDate>2026-12-15T13:56:05Z</updateDate>
+        </item>
+        <item>
+          <name>Grain</name>
+          <updateDate>2026-12-15T13:56:05Z</updateDate>
+        </item>
+        <item>
+          <name>Health care coverage and access</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Health facilities and institutions</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Health personnel</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Health promotion and preventive care</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Health technology, devices, supplies</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Higher education</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Horticulture and plants</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Hospital care</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Indian claims</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Indian lands and resources rights</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Indian social and development programs</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Industrial facilities</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Inflation and prices</name>
+          <updateDate>2026-12-15T13:56:14Z</updateDate>
+        </item>
+        <item>
+          <name>Insects</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>International organizations and cooperation</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Internet, web applications, social media</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Lakes and rivers</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Land transfers</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Licensing and registrations</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Livestock</name>
+          <updateDate>2026-12-15T13:56:10Z</updateDate>
+        </item>
+        <item>
+          <name>Long-term, rehabilitative, and terminal care</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Low- and moderate-income housing</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Mammals</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Maryland</name>
+          <updateDate>2026-12-15T14:05:37Z</updateDate>
+        </item>
+        <item>
+          <name>Meat</name>
+          <updateDate>2026-12-15T13:56:14Z</updateDate>
+        </item>
+        <item>
+          <name>Mental health</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Minority and disadvantaged businesses</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Minority education</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Motor fuels</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>National and community service</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Natural disasters</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Outdoor recreation</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Parks, recreation areas, trails</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Pest management</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Poverty and welfare assistance</name>
+          <updateDate>2026-12-15T13:56:10Z</updateDate>
+        </item>
+        <item>
+          <name>Preschool education</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Public participation and lobbying</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Public-private cooperation</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Research and development</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Residential rehabilitation and home repair</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Retail and wholesale trades</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Roads and highways</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Rural conditions and development</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Seafood</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Small business</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Social security and elderly assistance</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Social work, volunteer service, charitable organizations</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Soil pollution</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Solid waste and recycling</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Supply chain</name>
+          <updateDate>2026-12-15T13:56:05Z</updateDate>
+        </item>
+        <item>
+          <name>Technology transfer and commercialization</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Telephone and wireless communication</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Travel and tourism</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Urban and suburban affairs and development</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Veterans' education, employment, rehabilitation</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Veterinary medicine and animal diseases</name>
+          <updateDate>2026-12-15T13:56:12Z</updateDate>
+        </item>
+        <item>
+          <name>Virginia</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Vocational and technical education</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Water quality</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>Water use and supply</name>
+          <updateDate>2026-12-15T13:56:11Z</updateDate>
+        </item>
+        <item>
+          <name>West Virginia</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Wetlands</name>
+          <updateDate>2026-12-15T13:56:10Z</updateDate>
+        </item>
+        <item>
+          <name>Wilderness and natural areas, wildlife refuges, wild rivers, habitats</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+        <item>
+          <name>Wildlife conservation and habitat protection</name>
+          <updateDate>2026-12-15T13:56:13Z</updateDate>
+        </item>
+      </legislativeSubjects>
+      <policyArea>
+        <name>Agriculture and Food</name>
+        <updateDate>2026-12-10T13:39:57Z</updateDate>
+      </policyArea>
+    </subjects>
+    <summaries>
+      <summary>
+        <versionCode>00</versionCode>
+        <actionDate>2026-12-09</actionDate>
+        <actionDesc>Introduced in House</actionDesc>
+        <updateDate>2026-12-10T14:30:56Z</updateDate>
+        <text><![CDATA[<p><strong>Farm, Food, and National Security Act of 2026</strong></p><p>This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address</p><ul><li>commodity support,</li><li>conservation,</li><li>trade and international food aid,</li><li>nutrition assistance,</li><li>farm credit,</li><li>rural development,</li><li>research and extension activities,</li><li>forestry,</li><li>energy,</li><li>horticulture,</li><li>crop insurance,</li><li>livestock and other animals, and</li><li>foreign investments in U.S. agricultural land.</li></ul><p>The bill also</p><ul><li>delays by two years the Supplemental Nutrition Assistance Program (SNAP) requirement that states contribute a set percentage of SNAP benefit costs based on their payment error rate,</li><li>allows for the year-round sale of E15 (an ethanol and gasoline fuel blend) and modifies the Renewable Fuel Standard, and </li><li>reinstates mandatory country-of-origin labeling (COOL) for certain beef sold in U.S. retail stores.</li></ul>]]></text>
+      </summary>
+    </summaries>
+    <title>Farm, Food, and National Security Act of 2026</title>
+    <titles>
+      <item>
+        <titleType>Short Titles from ENR (Enrolled) bill text</titleType>
+        <titleTypeCode>147</titleTypeCode>
+        <title>Farm, Food, and National Security Act of 2026</title>
+        <updateDate>2026-12-19T07:08:48Z</updateDate>
+        <chamberCode>J</chamberCode>
+        <chamberName>Joint</chamberName>
+        <billTextVersionName>Enrolled Bill</billTextVersionName>
+        <billTextVersionCode>ENR</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Passed House</titleType>
+        <titleTypeCode>104</titleTypeCode>
+        <title>Farm, Food, and National Security Act of 2026</title>
+        <updateDate>2026-12-12T05:53:24Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title from EH (Engrossed in House) bill text</titleType>
+        <titleTypeCode>259</titleTypeCode>
+        <title>To provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.</title>
+        <updateDate>2026-12-12T05:53:24Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Display Title</titleType>
+        <titleTypeCode>45</titleTypeCode>
+        <title>Farm, Food, and National Security Act of 2026</title>
+        <updateDate>2026-12-10T09:53:25Z</updateDate>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Introduced</titleType>
+        <titleTypeCode>101</titleTypeCode>
+        <title>Farm, Food, and National Security Act of 2026</title>
+        <updateDate>2026-12-10T09:53:23Z</updateDate>
+        <billTextVersionName>Introduced in House</billTextVersionName>
+        <billTextVersionCode>IH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title as Introduced</titleType>
+        <titleTypeCode>6</titleTypeCode>
+        <title>To provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.</title>
+        <updateDate>2026-12-10T09:48:28Z</updateDate>
+        <billTextVersionName>Introduced in House</billTextVersionName>
+        <billTextVersionCode>IH</billTextVersionCode>
+      </item>
+    </titles>
+    <amendments>
+      <amendment>
+        <number>7109</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T18:40:05Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>S001217</bioguideId>
+            <fullName>Sen. Scott, Rick [R-FL]</fullName>
+            <firstName>Rick</firstName>
+            <lastName>Scott</lastName>
+            <party>R</party>
+            <state>FL</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-16T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7108</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T18:16:12Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>Y000064</bioguideId>
+            <fullName>Sen. Young, Todd [R-IN]</fullName>
+            <firstName>Todd</firstName>
+            <lastName>Young</lastName>
+            <party>R</party>
+            <state>IN</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-16T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7107</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T18:16:05Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>Y000064</bioguideId>
+            <fullName>Sen. Young, Todd [R-IN]</fullName>
+            <firstName>Todd</firstName>
+            <lastName>Young</lastName>
+            <party>R</party>
+            <state>IN</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-16T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7106</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T18:15:53Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>S001227</bioguideId>
+            <fullName>Sen. Schmitt, Eric [R-MO]</fullName>
+            <firstName>Eric</firstName>
+            <lastName>Schmitt</lastName>
+            <party>R</party>
+            <state>MO</state>
+            <middleName>S.</middleName>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-16T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7105</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T18:15:43Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>S001227</bioguideId>
+            <fullName>Sen. Schmitt, Eric [R-MO]</fullName>
+            <firstName>Eric</firstName>
+            <lastName>Schmitt</lastName>
+            <party>R</party>
+            <state>MO</state>
+            <middleName>S.</middleName>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-16T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7104</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T18:15:32Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>S001217</bioguideId>
+            <fullName>Sen. Scott, Rick [R-FL]</fullName>
+            <firstName>Rick</firstName>
+            <lastName>Scott</lastName>
+            <party>R</party>
+            <state>FL</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-16T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7103</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T17:54:12Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>P000603</bioguideId>
+            <fullName>Sen. Paul, Rand [R-KY]</fullName>
+            <firstName>Rand</firstName>
+            <lastName>Paul</lastName>
+            <party>R</party>
+            <state>KY</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-16T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7102</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T17:54:04Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>P000603</bioguideId>
+            <fullName>Sen. Paul, Rand [R-KY]</fullName>
+            <firstName>Rand</firstName>
+            <lastName>Paul</lastName>
+            <party>R</party>
+            <state>KY</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-16T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7101</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T17:53:53Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>S001198</bioguideId>
+            <fullName>Sen. Sullivan, Dan [R-AK]</fullName>
+            <firstName>Dan</firstName>
+            <lastName>Sullivan</lastName>
+            <party>R</party>
+            <state>AK</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-16T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7100</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T16:32:18Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>H001042</bioguideId>
+            <fullName>Sen. Hirono, Mazie K. [D-HI]</fullName>
+            <firstName>Mazie</firstName>
+            <lastName>Hirono</lastName>
+            <party>D</party>
+            <state>HI</state>
+            <middleName>K.</middleName>
+          </item>
+        </sponsors>
+        <cosponsors>
+          <countIncludingWithdrawnCosponsors>1</countIncludingWithdrawnCosponsors>
+          <count>1</count>
+          <item>
+            <bioguideId>S001198</bioguideId>
+            <fullName>Sen. Sullivan, Dan [R-AK]</fullName>
+            <firstName>Dan</firstName>
+            <lastName>Sullivan</lastName>
+            <party>R</party>
+            <state>AK</state>
+            <sponsorshipDate>2026-12-16</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+        </cosponsors>
+        <submittedDate>2026-12-16T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-16</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7099</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <purpose>To improve the bill.</purpose>
+        <updateDate>2026-12-22T15:57:22Z</updateDate>
+        <latestAction>
+          <actionDate>2026-12-17</actionDate>
+          <text>SA 7099 fell when SA 7098 fell.</text>
+          <links>
+            <link>
+              <name>SA 7098</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7098</url>
+            </link>
+            <link>
+              <name>SA 7099</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7099</url>
+            </link>
+          </links>
+        </latestAction>
+        <sponsors>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+          </item>
+        </sponsors>
+        <onBehalfOfSponsor>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+            <type>Proposed on behalf of</type>
+          </item>
+        </onBehalfOfSponsor>
+        <proposedDate>2026-12-15T05:00:00Z</proposedDate>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <amendedAmendment>
+          <number>7098</number>
+          <congress>119</congress>
+          <type>SAMDT</type>
+          <purpose>To improve the bill.</purpose>
+          <updateDate>2026-12-21T18:21:15Z</updateDate>
+        </amendedAmendment>
+        <actions>
+          <count>6</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-17</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>SA 7099 fell when SA 7098 fell.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-17</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate. (consideration: CR S6637)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7099 proposed by Senator Thune to Amendment SA 7098. To improve the bill. (consideration: CR S6539)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7099 proposed by Senator Thune to Amendment SA 7098.</text>
+              <type>Floor</type>
+              <actionCode>93000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7098</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <purpose>To improve the bill.</purpose>
+        <updateDate>2026-12-22T15:57:10Z</updateDate>
+        <latestAction>
+          <actionDate>2026-12-17</actionDate>
+          <text>SA 7098 fell when SA 7097 (the instructions of the motion to commit) fell.</text>
+          <links>
+            <link>
+              <name>SA 7097</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7097</url>
+            </link>
+            <link>
+              <name>SA 7098</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7098</url>
+            </link>
+          </links>
+        </latestAction>
+        <sponsors>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+          </item>
+        </sponsors>
+        <onBehalfOfSponsor>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+            <type>Proposed on behalf of</type>
+          </item>
+        </onBehalfOfSponsor>
+        <proposedDate>2026-12-15T05:00:00Z</proposedDate>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <amendedAmendment>
+          <number>7097</number>
+          <congress>119</congress>
+          <type>SAMDT</type>
+          <purpose>To improve the bill.</purpose>
+          <updateDate>2026-12-21T18:21:00Z</updateDate>
+        </amendedAmendment>
+        <amendmentsToAmendment>
+          <count>1</count>
+        </amendmentsToAmendment>
+        <actions>
+          <count>6</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-17</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>SA 7098 fell when SA 7097 (the instructions of the motion to commit) fell.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-17</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate. (consideration: CR S6637)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7098 proposed by Senator Thune to Amendment SA 7097 (the instructions of the motion to commit). To improve the bill. (consideration: CR S6539)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7098 proposed by Senator Thune to Amendment SA 7097 (the instructions of the motion to commit).</text>
+              <type>Floor</type>
+              <actionCode>93000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7097</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <purpose>To improve the bill.</purpose>
+        <updateDate>2026-12-22T15:56:49Z</updateDate>
+        <latestAction>
+          <actionDate>2026-12-17</actionDate>
+          <text>SA 7097 (the instructions of the motion to commit) fell when cloture invoked on the measure.</text>
+          <links>
+            <link>
+              <name>SA 7097</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7097</url>
+            </link>
+          </links>
+        </latestAction>
+        <sponsors>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+          </item>
+        </sponsors>
+        <onBehalfOfSponsor>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+            <type>Proposed on behalf of</type>
+          </item>
+        </onBehalfOfSponsor>
+        <proposedDate>2026-12-15T05:00:00Z</proposedDate>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <amendmentsToAmendment>
+          <count>1</count>
+        </amendmentsToAmendment>
+        <actions>
+          <count>6</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-17</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>SA 7097 (the instructions of the motion to commit) fell when cloture invoked on the measure.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-17</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate. (consideration: CR S6637)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7097 proposed by Senator Thune. To improve the bill. (consideration: CR S6539)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7097 proposed by Senator Thune.</text>
+              <type>Floor</type>
+              <actionCode>93000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7096</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <purpose>To improve the bill.</purpose>
+        <updateDate>2026-12-22T15:56:30Z</updateDate>
+        <latestAction>
+          <actionDate>2026-12-18</actionDate>
+          <text>SA 7096 fell when SA 7095 withdrawn.</text>
+          <links>
+            <link>
+              <name>SA 7095</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7095</url>
+            </link>
+            <link>
+              <name>SA 7096</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7096</url>
+            </link>
+          </links>
+        </latestAction>
+        <sponsors>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+          </item>
+        </sponsors>
+        <onBehalfOfSponsor>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+            <type>Proposed on behalf of</type>
+          </item>
+        </onBehalfOfSponsor>
+        <proposedDate>2026-12-15T05:00:00Z</proposedDate>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <amendedAmendment>
+          <number>7095</number>
+          <congress>119</congress>
+          <type>SAMDT</type>
+          <purpose>To improve the bill.</purpose>
+          <updateDate>2026-12-23T12:08:23Z</updateDate>
+        </amendedAmendment>
+        <actions>
+          <count>7</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-18</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>SA 7096 fell when SA 7095 withdrawn.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-18</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-17</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate. (consideration: CR S6637)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7096 proposed by Senator Thune to Amendment SA 7095. To improve the bill. (consideration: CR S6539)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7096 proposed by Senator Thune to Amendment SA 7095.</text>
+              <type>Floor</type>
+              <actionCode>93000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7095</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <purpose>To improve the bill.</purpose>
+        <updateDate>2026-12-22T15:58:06Z</updateDate>
+        <latestAction>
+          <actionDate>2026-12-18</actionDate>
+          <text>Proposed amendment SA 7095 withdrawn in Senate.</text>
+          <links>
+            <link>
+              <name>SA 7095</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7095</url>
+            </link>
+          </links>
+        </latestAction>
+        <sponsors>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+          </item>
+        </sponsors>
+        <onBehalfOfSponsor>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+            <type>Proposed on behalf of</type>
+          </item>
+        </onBehalfOfSponsor>
+        <proposedDate>2026-12-15T05:00:00Z</proposedDate>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <amendmentsToAmendment>
+          <count>1</count>
+        </amendmentsToAmendment>
+        <actions>
+          <count>7</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-18</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Proposed amendment SA 7095 withdrawn in Senate.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-18</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-17</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate. (consideration: CR S6637)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7095 proposed by Senator Thune. To improve the bill. (consideration: CR S6539)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7095 proposed by Senator Thune.</text>
+              <type>Floor</type>
+              <actionCode>93000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7094</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-18T01:13:33Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>S001227</bioguideId>
+            <fullName>Sen. Schmitt, Eric [R-MO]</fullName>
+            <firstName>Eric</firstName>
+            <lastName>Schmitt</lastName>
+            <party>R</party>
+            <state>MO</state>
+            <middleName>S.</middleName>
+          </item>
+        </sponsors>
+        <cosponsors>
+          <countIncludingWithdrawnCosponsors>2</countIncludingWithdrawnCosponsors>
+          <count>2</count>
+          <item>
+            <bioguideId>S001217</bioguideId>
+            <fullName>Sen. Scott, Rick [R-FL]</fullName>
+            <firstName>Rick</firstName>
+            <lastName>Scott</lastName>
+            <party>R</party>
+            <state>FL</state>
+            <sponsorshipDate>2026-12-15</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>H001082</bioguideId>
+            <fullName>Sen. Hern, Kevin [R-OK]</fullName>
+            <firstName>Kevin</firstName>
+            <lastName>Hern</lastName>
+            <party>R</party>
+            <state>OK</state>
+            <sponsorshipDate>2026-12-17</sponsorshipDate>
+            <isOriginalCosponsor>False</isOriginalCosponsor>
+          </item>
+        </cosponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7092</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-15T19:38:27Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>B001305</bioguideId>
+            <fullName>Sen. Budd, Ted [R-NC]</fullName>
+            <firstName>Ted</firstName>
+            <lastName>Budd</lastName>
+            <party>R</party>
+            <state>NC</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7091</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-15T19:38:18Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>B001305</bioguideId>
+            <fullName>Sen. Budd, Ted [R-NC]</fullName>
+            <firstName>Ted</firstName>
+            <lastName>Budd</lastName>
+            <party>R</party>
+            <state>NC</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7090</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-15T19:38:08Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>B001305</bioguideId>
+            <fullName>Sen. Budd, Ted [R-NC]</fullName>
+            <firstName>Ted</firstName>
+            <lastName>Budd</lastName>
+            <party>R</party>
+            <state>NC</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7089</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-18T17:31:23Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>C001098</bioguideId>
+            <fullName>Sen. Cruz, Ted [R-TX]</fullName>
+            <firstName>Ted</firstName>
+            <lastName>Cruz</lastName>
+            <party>R</party>
+            <state>TX</state>
+          </item>
+        </sponsors>
+        <cosponsors>
+          <countIncludingWithdrawnCosponsors>4</countIncludingWithdrawnCosponsors>
+          <count>4</count>
+          <item>
+            <bioguideId>L000575</bioguideId>
+            <fullName>Sen. Lankford, James [R-OK]</fullName>
+            <firstName>James</firstName>
+            <lastName>Lankford</lastName>
+            <party>R</party>
+            <state>OK</state>
+            <sponsorshipDate>2026-12-15</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>H001082</bioguideId>
+            <fullName>Sen. Hern, Kevin [R-OK]</fullName>
+            <firstName>Kevin</firstName>
+            <lastName>Hern</lastName>
+            <party>R</party>
+            <state>OK</state>
+            <sponsorshipDate>2026-12-16</sponsorshipDate>
+            <isOriginalCosponsor>False</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>M001243</bioguideId>
+            <fullName>Sen. McCormick, David [R-PA]</fullName>
+            <firstName>David</firstName>
+            <lastName>McCormick</lastName>
+            <party>R</party>
+            <state>PA</state>
+            <middleName>H.</middleName>
+            <sponsorshipDate>2026-12-17</sponsorshipDate>
+            <isOriginalCosponsor>False</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>M001244</bioguideId>
+            <fullName>Sen. Moody, Ashley [R-FL]</fullName>
+            <firstName>Ashley</firstName>
+            <lastName>Moody</lastName>
+            <party>R</party>
+            <state>FL</state>
+            <sponsorshipDate>2026-12-18</sponsorshipDate>
+            <isOriginalCosponsor>False</isOriginalCosponsor>
+          </item>
+        </cosponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7088</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-15T17:48:39Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>C001098</bioguideId>
+            <fullName>Sen. Cruz, Ted [R-TX]</fullName>
+            <firstName>Ted</firstName>
+            <lastName>Cruz</lastName>
+            <party>R</party>
+            <state>TX</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7087</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-15T15:48:00Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>L000577</bioguideId>
+            <fullName>Sen. Lee, Mike [R-UT]</fullName>
+            <firstName>Mike</firstName>
+            <lastName>Lee</lastName>
+            <party>R</party>
+            <state>UT</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7086</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-15T15:47:52Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>L000577</bioguideId>
+            <fullName>Sen. Lee, Mike [R-UT]</fullName>
+            <firstName>Mike</firstName>
+            <lastName>Lee</lastName>
+            <party>R</party>
+            <state>UT</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7085</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T19:36:46Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>L000577</bioguideId>
+            <fullName>Sen. Lee, Mike [R-UT]</fullName>
+            <firstName>Mike</firstName>
+            <lastName>Lee</lastName>
+            <party>R</party>
+            <state>UT</state>
+          </item>
+        </sponsors>
+        <cosponsors>
+          <countIncludingWithdrawnCosponsors>1</countIncludingWithdrawnCosponsors>
+          <count>1</count>
+          <item>
+            <bioguideId>H001082</bioguideId>
+            <fullName>Sen. Hern, Kevin [R-OK]</fullName>
+            <firstName>Kevin</firstName>
+            <lastName>Hern</lastName>
+            <party>R</party>
+            <state>OK</state>
+            <sponsorshipDate>2026-12-16</sponsorshipDate>
+            <isOriginalCosponsor>False</isOriginalCosponsor>
+          </item>
+        </cosponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7084</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-15T15:47:27Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>L000577</bioguideId>
+            <fullName>Sen. Lee, Mike [R-UT]</fullName>
+            <firstName>Mike</firstName>
+            <lastName>Lee</lastName>
+            <party>R</party>
+            <state>UT</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7083</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-16T19:37:03Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>L000577</bioguideId>
+            <fullName>Sen. Lee, Mike [R-UT]</fullName>
+            <firstName>Mike</firstName>
+            <lastName>Lee</lastName>
+            <party>R</party>
+            <state>UT</state>
+          </item>
+        </sponsors>
+        <cosponsors>
+          <countIncludingWithdrawnCosponsors>1</countIncludingWithdrawnCosponsors>
+          <count>1</count>
+          <item>
+            <bioguideId>H001082</bioguideId>
+            <fullName>Sen. Hern, Kevin [R-OK]</fullName>
+            <firstName>Kevin</firstName>
+            <lastName>Hern</lastName>
+            <party>R</party>
+            <state>OK</state>
+            <sponsorshipDate>2026-12-16</sponsorshipDate>
+            <isOriginalCosponsor>False</isOriginalCosponsor>
+          </item>
+        </cosponsors>
+        <submittedDate>2026-12-15T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>11270</number>
+          <title>Farm, Food, and National Security Act of 2026</title>
+          <updateDateIncludingText>2026-12-24</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-15</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+    </amendments>
+    <textVersions>
+      <item>
+        <type>Enrolled Bill</type>
+        <date/>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/uslm/BILLS-119hr11270enr.xml</url>
+            <type>United States Legislative Markup</type>
+          </item>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/xml/BILLS-119hr11270enr.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
+        <type>Engrossed in House</type>
+        <date>2026-12-11T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr11270eh/xml/BILLS-119hr11270eh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
+        <type>Received in Senate</type>
+        <date>2026-12-11T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/xml/BILLS-119hr11270rds.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
+        <type>Introduced in House</type>
+        <date>2026-12-09T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr11270ih/xml/BILLS-119hr11270ih.xml</url>
+          </item>
+        </formats>
+      </item>
+    </textVersions>
+    <latestAction>
+      <actionDate>2026-12-18</actionDate>
+      <text>Presented to President.</text>
+    </latestAction>
+  </bill>
+  <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:format>text/xml</dc:format>
+    <dc:language>EN</dc:language>
+    <dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+    <dc:contributor>Congressional Research Service, Library of Congress</dc:contributor>
+    <dc:description>This file contains bill summaries and statuses for federal legislation. A bill summary describes the most significant provisions of a piece of legislation and details the effects the legislative text may have on current law and federal programs. Bill summaries are authored by the Congressional Research Service (CRS) of the Library of Congress. As stated in Public Law 91-510 (2 USC 166 (d)(6)), one of the duties of CRS is "to prepare summaries and digests of bills and resolutions of a public general nature introduced in the Senate or House of Representatives". For more information, refer to the User Guide that accompanies this file.</dc:description>
+  </dublinCore>
+</billStatus>
