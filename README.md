@@ -17,7 +17,7 @@ Each item has a one-line explanation, the official text, the vote tally with the
 
 The site is at **https://dgoodenough.github.io/floorwatch/**.
 
-- `.github/workflows/update-feed.yml` runs every 5 minutes. Each run refreshes 4 times, a minute apart, and publishes `feed.json` to the `data` branch. GitHub sometimes delays scheduled runs, so the page is usually 1–5 minutes behind the floor.
+- `.github/workflows/update-feed.yml` publishes `feed.json` to the `data` branch. Each run starts the next one. On weekdays from 8 a.m. to midnight Eastern a run refreshes 4 times, a minute apart, so the page is usually 1–5 minutes behind the floor. At night and on weekends a run refreshes once and waits 12 minutes, so the page can be about 15 minutes behind, even if Congress is meeting. `.github/pace.sh` sets those hours. GitHub starts few of the scheduled runs (every 5 minutes on paper), so the schedule is only there to restart the chain if it breaks.
 - `.github/workflows/pages.yml` deploys `docs/index.html` to GitHub Pages. The page reads the newest `feed.json` from the `data` branch every 90 seconds.
 
 ## Run it locally instead

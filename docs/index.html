@@ -645,7 +645,7 @@ function renderStatus(){
   const host = u => { try{ return new URL(u).host || u; }catch(e){ return u; } };
   const errs = (st.errors||[]).map(([u,e])=>`<span class="err">Couldn't load ${esc(host(u))} (${esc(e)})</span>`);
   $("#status").innerHTML = errs.join(" · ");
-  $("#foot").innerHTML = `Sources: House Clerk; senate.gov roll calls and committee schedule; Senate Daily and Periodical Press Galleries; Senate Democrats' and the Senate Republican Cloakroom's floor staff (marked "via" when shown); GovInfo. Updated every minute or two on weekdays.
+  $("#foot").innerHTML = `Sources: House Clerk; senate.gov roll calls and committee schedule; Senate Daily and Periodical Press Galleries; Senate Democrats' and the Senate Republican Cloakroom's floor staff (marked "via" when shown); GovInfo. Updated every minute or two on weekdays from 8 a.m. to midnight Eastern, and about every 15 minutes the rest of the time.
     Explanations are written by FloorWatch's own rules: no AI, no API keys, free.`;
 }
 function render(){
