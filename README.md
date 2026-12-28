@@ -53,5 +53,6 @@ Options:
 ## Notes
 
 - The labels come from pattern rules (`HOUSE_RULES` and `SENATE_RULES` in `floorwatch.py`). If something is labeled wrong, add or reorder a rule. The first match wins.
-- If a source can't be reached or changes its format, a red note appears under the header and the rest keeps working.
+- If a source can't be reached or changes its format, a red note appears under the header and the rest keeps working. The part that failed keeps its last good copy, and the note says when that copy is from. If both chambers fail, the page's "updated" time stops moving, and it says "Stale" after 20 minutes.
+- Tests (no network needed): `python3 -m unittest discover -s tests`. They run on every pull request.
 - When running locally, cached roll calls and Senate first-seen times are stored in `floorwatch_data/`; on the live site they're stored in the `data` branch. Delete that folder or branch to reset.

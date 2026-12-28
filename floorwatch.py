@@ -63,6 +63,21 @@ def congress_session(day: dt.date) -> tuple[int, int]:
     return congress, session
 
 
+class SourceDown(Exception):
+    """An official source couldn't be loaded, so the last good copy of that part should stay up."""
+    def __init__(self, url: str, why: str):
+        super().__init__(why)
+        self.url = url
+
+
+def xml_root(data: bytes) -> ET.Element:
+    """Parse XML, treating a web page (a block or error page sent as a normal answer) as unreadable."""
+    root = ET.fromstring(data)
+    if root.tag.rsplit("}", 1)[-1].lower() == "html":
+        raise ET.ParseError("got a web page instead of data")
+    return root
+
+
 def norm(s: str) -> str:
     return re.sub(r"\s+", " ", unescape(s or "")).strip()
 
@@ -71,43 +86,83 @@ def norm(s: str) -> str:
 # Fetching (with an on-disk cache for things that never change)
 # --------------------------------------------------------------------------
 class Fetcher:
+    QUIET = 10 * 60       # a failed fetch covered by a copy this fresh isn't worth reporting
+    STALE = 3 * 3600      # how old a copy may be and still stand in for a failed fetch
+    GIVE_UP = 3           # after this many network failures in a row, stop asking that host
+
     def __init__(self, cache_dir: Path):
         self.cache_dir = cache_dir
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self.errors: dict[str, str] = {}
         self.missing: set[str] = set()
+        self.strikes: dict[str, int] = {}
+        # When each expiring copy was downloaded. File times can't be trusted: on the live site
+        # every run restores the cache from git, which makes every file look brand new.
+        self.times_path = cache_dir / "_fetched.json"
+        self.times: dict[str, float] = {}
+        try:
+            self.times = json.loads(self.times_path.read_text())
+        except Exception:
+            pass
 
-    def get(self, url: str, immutable: bool = False, timeout: int = 20, ttl: int | None = None) -> bytes | None:
-        key = re.sub(r"[^A-Za-z0-9._-]", "_", url.split("://", 1)[-1])[-180:]
-        path = self.cache_dir / key
+    def start(self):
+        """Begin a refresh: errors describe this refresh only, and every host gets a new chance."""
+        self.errors.clear()
+        self.strikes.clear()
+
+    def save(self):
+        self.times_path.write_text(json.dumps(self.times))
+
+    def _path(self, url: str) -> Path:
+        return self.cache_dir / re.sub(r"[^A-Za-z0-9._-]", "_", url.split("://", 1)[-1])[-180:]
+
+    def bad(self, url: str, why: str):
+        """The answer couldn't be read: report it, and don't keep it as if it were good."""
+        self.errors[url] = why
+        self._path(url).unlink(missing_ok=True)
+
+    def get(self, url: str, immutable: bool = False, timeout: int = 20, ttl: int | None = None,
+            stale: int = STALE) -> bytes | None:
+        path = self._path(url)
         if immutable and path.exists():
             return path.read_bytes()
-        if ttl and path.exists() and time.time() - path.stat().st_mtime < ttl:
-            return path.read_bytes()
+        age = None
+        if ttl and path.exists():
+            age = time.time() - self.times.setdefault(path.name, path.stat().st_mtime)
+            if age < ttl:
+                return path.read_bytes()
         if immutable and url in self.missing:
             return None
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                data = r.read()
-            self.errors.pop(url, None)
-            if immutable or ttl:
-                path.write_bytes(data)
-            return data
-        except urllib.error.HTTPError as e:
-            if ttl and path.exists() and time.time() - path.stat().st_mtime < 3 * 3600:
-                return path.read_bytes()  # a copy from the last few hours beats nothing
-            if e.code == 404:
-                if immutable:
-                    self.missing.add(url)
-            else:
-                self.errors[url] = f"HTTP {e.code}"
-            return None
-        except Exception as e:  # network down, timeout, TLS...
-            if ttl and path.exists() and time.time() - path.stat().st_mtime < 3 * 3600:
-                return path.read_bytes()
-            self.errors[url] = type(e).__name__ + ": " + str(e)[:120]
-            return None
+        host = urllib.parse.urlsplit(url).netloc
+        missing = False
+        if self.strikes.get(host, 0) >= self.GIVE_UP:
+            why = "not responding"
+        else:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    data = r.read()
+                self.strikes.pop(host, None)
+                self.errors.pop(url, None)
+                if immutable or ttl:
+                    path.write_bytes(data)
+                    self.times[path.name] = time.time()
+                return data
+            except urllib.error.HTTPError as e:
+                self.strikes.pop(host, None)
+                why, missing = f"HTTP {e.code}", e.code == 404
+            except Exception as e:  # network down, timeout, TLS...
+                self.strikes[host] = self.strikes.get(host, 0) + 1
+                why = f"{type(e).__name__}: {getattr(e, 'reason', None) or e}"[:140]
+        if age is not None and age < stale:  # an older copy beats nothing
+            if age > self.QUIET:
+                self.errors[url] = why
+            return path.read_bytes()
+        if not missing:
+            self.errors[url] = why
+        elif immutable:
+            self.missing.add(url)
+        return None
 
 
 # --------------------------------------------------------------------------
@@ -344,7 +399,7 @@ def parse_house_time(el_time, day: dt.date) -> dt.datetime:
 
 
 def parse_house_floor(xml_bytes: bytes, day: dt.date) -> list[dict]:
-    root = ET.fromstring(xml_bytes)
+    root = xml_root(xml_bytes)
     items = []
     for fa in root.iter("floor_action"):
         desc_el = fa.find("action_description")
@@ -364,7 +419,7 @@ def parse_house_floor(xml_bytes: bytes, day: dt.date) -> list[dict]:
 
 
 def parse_house_roll(xml_bytes: bytes) -> dict:
-    root = ET.fromstring(xml_bytes)
+    root = xml_root(xml_bytes)
     md = root.find("vote-metadata")
     g = lambda tag: norm(md.findtext(tag) or "") if md is not None else ""
     party = {}
@@ -573,13 +628,12 @@ def parse_cloakroom(js: bytes) -> list[dict]:
 
 
 def parse_hearings(xml_bytes: bytes, today: dt.date, days: int = 7) -> list[dict]:
-    try:
-        root = ET.fromstring(xml_bytes)
-    except ET.ParseError:
-        return []
+    root = xml_root(xml_bytes)
     out = []
     for m in root.iter("meeting"):
         g = lambda t: norm(m.findtext(t) or "")
+        if not g("committee"):  # a quiet day is one placeholder: "No committee hearings scheduled"
+            continue
         try:
             d = dt.date.fromisoformat(g("date_iso_8601")[:10]) if g("date_iso_8601") else \
                 dt.datetime.strptime(g("date")[:11], "%d-%b-%Y").date()
@@ -598,13 +652,19 @@ def parse_hearings(xml_bytes: bytes, today: dt.date, days: int = 7) -> list[dict
                     "refs": bill_refs(" ".join(docs) + " " + matter), "video": g("video_url"),
                     "nomination": bool(re.search(r"nominat", matter, re.I)),
                     "markup": bool(re.search(r"business meeting|markup|mark-up", matter + " " + g("type"), re.I))})
-    out.sort(key=lambda x: (x["day"], dt.datetime.strptime(x["time"], "%I:%M %p").time() if re.match(r"\d", x["time"]) else dt.time(0)))
+
+    def clock(t: str) -> dt.time:
+        try:
+            return dt.datetime.strptime(t, "%I:%M %p").time()
+        except ValueError:
+            return dt.time(0)
+    out.sort(key=lambda x: (x["day"], clock(x["time"])))
     return out
 
 
 
 def parse_senate_menu(xml_bytes: bytes) -> list[dict]:
-    root = ET.fromstring(xml_bytes)
+    root = xml_root(xml_bytes)
     year = int(root.findtext("congress_year") or now_et().year)
     out = []
     for v in root.iter("vote"):
@@ -630,7 +690,7 @@ def parse_senate_menu(xml_bytes: bytes) -> list[dict]:
 
 
 def parse_senate_vote(xml_bytes: bytes) -> dict:
-    root = ET.fromstring(xml_bytes)
+    root = xml_root(xml_bytes)
     g = lambda tag: norm(root.findtext(tag) or "")
     party: dict[str, dict] = {}
     for m in root.iter("member"):
@@ -673,6 +733,10 @@ class Engine:
         self.days_back = days_back
         self.fixed_date = fixed_date
         self.feed: dict = {"house": [], "senate": [], "votes": [], "status": {}}
+        self.good: dict[str, str] = {}     # part -> when it was last loaded successfully
+        self.notes: dict[str, str] = {}    # source url -> what failed, for the page's red note
+        self.failed: set[str] = set()      # parts showing their last good copy after this refresh
+        self.lost_days: set[str] = set()   # House days whose log couldn't be loaded this refresh
         self.lock = threading.Lock()
         self.titles: dict[str, str] = {}   # "H.R. 1234" -> title
         self.rules: dict[str, str] = {}    # "HRES900" -> "H.R. 1234"
@@ -686,17 +750,32 @@ class Engine:
                 self.bill_live = {}
 
     # ---- House ------------------------------------------------------------
+    def learn_rules(self, items: list[dict]):
+        """Learn which H.Res. are "rules" and for what."""
+        for it in items:
+            tgt = rule_target(it["text"])
+            if tgt:
+                for r in bill_refs(it["text"]):
+                    if canon(r).startswith("HRES"):
+                        self.rules[canon(r)] = tgt
+
     def house(self) -> tuple[list[dict], str | None]:
         today = self.fixed_date or now_et().date()
         days_found, items = [], []
+        lost: dict[dt.date, str] = {}
         for back in range(0, 21):
             d = today - dt.timedelta(days=back)
-            data = self.f.get(HOUSE_FLOOR_URL.format(ymd=f"{d:%Y%m%d}"), immutable=(back > 1))
+            url = HOUSE_FLOOR_URL.format(ymd=f"{d:%Y%m%d}")
+            data = self.f.get(url, immutable=(back > 1))
             if not data:
+                if url in self.f.errors:  # a day without a session is a plain 404, not an error
+                    lost[d] = url
                 continue
             try:
                 day_items = parse_house_floor(data, d)
-            except ET.ParseError:
+            except ET.ParseError as e:
+                self.f.bad(url, f"unreadable: {e}")
+                lost[d] = url
                 continue
             if not day_items:
                 continue
@@ -705,14 +784,15 @@ class Engine:
             if len(days_found) >= self.days_back:
                 break
         latest = max(days_found).isoformat() if days_found else None
-
-        # Learn which H.Res. are "rules" and for what.
-        for it in items:
-            tgt = rule_target(it["text"])
-            if tgt:
-                for r in bill_refs(it["text"]):
-                    if canon(r).startswith("HRES"):
-                        self.rules[canon(r)] = tgt
+        self.lost_days = {d.isoformat() for d in lost}
+        # The newest log couldn't be loaded: say so, and never go back to an older day than we already show.
+        if lost and (not latest or max(lost).isoformat() > latest):
+            url = lost[max(lost)]
+            shown = (self.feed.get("status") or {}).get("house_day")
+            if self.feed.get("house") and shown and (latest or "") < shown:
+                raise SourceDown(url, self.f.errors[url])
+            self.keep("house", "House data", url, self.f.errors[url])
+        self.learn_rules(items)
 
         # Fetch the roll calls referenced in the log (in parallel, cached forever).
         rolls = {}
@@ -730,8 +810,9 @@ class Engine:
                 if data:
                     try:
                         rolls[futs[fu]] = parse_house_roll(data)
-                    except ET.ParseError:
-                        pass
+                    except ET.ParseError as e:
+                        y, n = futs[fu]
+                        self.f.bad(HOUSE_ROLL_URL.format(year=y, num=n), f"unreadable: {e}")
 
         for it in items:
             hint = ""
@@ -869,13 +950,37 @@ class Engine:
 
         # Roll-call votes for the whole session (one file), detail for recent ones.
         votes = []
-        menu = self.f.get(SENATE_MENU_URL.format(c=c, s=s), ttl=45)
+        menu_url = SENATE_MENU_URL.format(c=c, s=s)
+        menu = self.f.get(menu_url, ttl=45)
         recent_cut = (today - dt.timedelta(days=max(7, self.days_back * 2))).isoformat()
+        menu_votes = None
         if menu:
             try:
                 menu_votes = parse_senate_menu(menu)
-            except ET.ParseError:
-                menu_votes = []
+            except ET.ParseError as e:
+                self.f.bad(menu_url, f"unreadable: {e}")
+        # The list only ever grows during a session, so losing it means the source failed.
+        old_votes = [v for v in self.feed.get("votes", []) if v["id"].startswith(f"s-vote-{c}-{s}-")]
+        if not menu_votes and old_votes:
+            self.f.errors.setdefault(menu_url, "the vote list is missing")
+            menu_votes = None
+        # With every Senate source down there is nothing new to show: keep the whole Senate feed as it was.
+        sources = {SENATE_LOG_URL: data, DAILYPRESS_URL: dp_data, menu_url: menu_votes}
+        down = [u for u in sources if u in self.f.errors]
+        if down and not any(got for u, got in sources.items() if u not in down):
+            if self.feed.get("senate"):
+                raise SourceDown(down[-1], self.f.errors[down[-1]])
+            self.keep("senate", "Senate data", down[-1], self.f.errors[down[-1]])
+        if menu_votes is None and old_votes:
+            self.keep("senate_votes", "Senate votes", menu_url, self.f.errors[menu_url])
+            votes = [{k: v for k, v in row.items() if k != "notes"} for row in old_votes]  # notes are re-added below
+            show_day = max([d for d in (log_day, max(v["ts"][:10] for v in votes)) if d])
+            if log_day and show_day > log_day:
+                items = []
+            items += [v for v in votes if v["ts"][:10] >= show_day]
+            log_day = show_day
+        elif menu_votes is not None:
+            self.good["senate_votes"] = now_et().isoformat()
             detail = {}
             recent = [v for v in menu_votes if v["day"] >= recent_cut]
             with cf.ThreadPoolExecutor(6) as ex:
@@ -887,8 +992,8 @@ class Engine:
                     if d:
                         try:
                             detail[futs[fu]] = parse_senate_vote(d)
-                        except ET.ParseError:
-                            pass
+                        except ET.ParseError as e:
+                            self.f.bad(SENATE_VOTE_URL.format(c=c, s=s, n=futs[fu]), f"unreadable: {e}")
             vote_days = [v["day"] for v in menu_votes if v["day"] <= today.isoformat()]
             show_day = max([d for d in (log_day, max(vote_days, default=None)) if d], default=today.isoformat())
             if log_day and show_day > log_day:
@@ -1055,7 +1160,13 @@ class Engine:
     def committees(self) -> list[dict]:
         today = self.fixed_date or now_et().date()
         data = self.f.get(HEARINGS_URL, ttl=1800)
-        return parse_hearings(data, today) if data else []
+        if not data:
+            raise SourceDown(HEARINGS_URL, self.f.errors.get(HEARINGS_URL, "HTTP 404"))
+        try:
+            return parse_hearings(data, today)
+        except ET.ParseError as e:
+            self.f.bad(HEARINGS_URL, f"unreadable: {e}")
+            raise SourceDown(HEARINGS_URL, f"unreadable: {e}")
 
     # ---- Bills ------------------------------------------------------------
     def build_bills(self, items: list[dict]) -> dict:
@@ -1088,7 +1199,8 @@ class Engine:
 
         def load(k):
             m = BILL_CANON.match(k)
-            data = self.f.get(BILLSTATUS_URL.format(c=c, t=m.group(1).lower(), n=m.group(2)), ttl=3 * 3600)
+            data = self.f.get(BILLSTATUS_URL.format(c=c, t=m.group(1).lower(), n=m.group(2)), ttl=3 * 3600,
+                              stale=30 * 86400)  # an old history beats a blank bill page
             if not data:
                 return k, {}
             try:
@@ -1098,8 +1210,9 @@ class Engine:
         with cf.ThreadPoolExecutor(8) as ex:
             for k, info in ex.map(load, sorted(wanted)):
                 infos[k] = info
-        # The fetch errors for bills that aren't in GovInfo yet aren't worth showing.
-        for url in [u for u in self.f.errors if "govinfo.gov" in u]:
+        # A few bills GovInfo can't serve yet aren't worth showing; most of them failing is.
+        down = [u for u in self.f.errors if "govinfo.gov" in u]
+        for url in down[1:] if len(down) * 2 > len(wanted) else down:
             self.f.errors.pop(url, None)
 
         # Rules (H.Res.) point at the bill they set up; fold their history into that bill.
@@ -1180,7 +1293,8 @@ class Engine:
                 q = f'"{bill_display(k)}"'
                 if names[k] and len(names[k]) < 90 and not names[k].lower().startswith(("to ", "a bill", "providing")):
                     q += f' OR "{names[k]}"'
-                rss = self.f.get(NEWS_URL.format(q=urllib.parse.quote(q + " when:30d")), ttl=2 * 3600)
+                rss = self.f.get(NEWS_URL.format(q=urllib.parse.quote(q + " when:30d")), ttl=2 * 3600,
+                                 stale=2 * 86400)
                 news = parse_news(rss) if rss else []
                 self.f.errors.pop(NEWS_URL.format(q=urllib.parse.quote(q + " when:30d")), None)
 
@@ -1220,23 +1334,61 @@ class Engine:
                         "vote": it.get("vote"), "pending": it.get("pending", False)}
         return {"text": latest["text"], "kind": latest["kind"]}
 
-    def refresh(self):
-        started = time.time()
-        try:
-            house, h_day = self.house()
-        except Exception:
-            traceback.print_exc()
-            house, h_day = self.feed.get("house", []), None
-        try:
-            if hasattr(self, "_dems_cache"):
-                del self._dems_cache
-            senate, s_votes, s_day = self.senate()
-        except Exception:
-            traceback.print_exc()
-            senate, s_votes, s_day = self.feed.get("senate", []), [], None
+    def keep(self, part: str, what: str, url: str, why: str):
+        """Record that `part` failed and its last good copy (if any) is staying up."""
+        status = self.feed.get("status") or {}
+        as_of = status["good"].get(part) if "good" in status else status.get("updated")
+        self.failed.add(part)
+        if as_of:
+            self.good[part] = as_of
+            t = dt.datetime.fromisoformat(as_of)
+            why += f"; showing {what} from {t:%a, %b} {t.day}, {t.strftime('%I:%M %p').lstrip('0')} ET"
+        self.notes[url] = why
 
-        all_items = house + senate + s_votes
-        for it in all_items:
+    def refresh(self):
+        """Rebuild the feed. Any part that fails keeps its copy from the previous feed (self.feed)."""
+        started = time.time()
+        prev, prev_status = self.feed, self.feed.get("status") or {}
+        now = now_et().isoformat()
+        self.failed, self.lost_days = set(), set()
+        self.good, self.notes = {}, {}
+        self.f.start()
+
+        def attempt(part, what, url, fn):
+            try:
+                out = fn()
+                if part not in self.failed:
+                    self.good[part] = now
+                return out
+            except Exception as e:
+                if not isinstance(e, SourceDown):
+                    traceback.print_exc()
+                self.keep(part, what, getattr(e, "url", url),
+                          str(e) if isinstance(e, SourceDown) else f"{type(e).__name__}: {str(e)[:120]}")
+                return None
+
+        prev_votes = {ch: [v for v in prev.get("votes", []) if v["chamber"] == ch] for ch in ("house", "senate")}
+        got = attempt("house", "House data", HOUSE_FLOOR_URL.rsplit("/", 1)[0], self.house)
+        if got:
+            house, h_day = got
+            h_feed = [i for i in house if i["ts"][:10] == h_day] if h_day else []
+            house_votes = [dict(i, is_roll=True) for i in house if i.get("vote") and i["vote"].get("roll")]
+            have = {v["id"] for v in house_votes}
+            house_votes += [v for v in prev_votes["house"] if v["ts"][:10] in self.lost_days and v["id"] not in have]
+        else:
+            house = h_feed = prev.get("house", [])
+            h_day, house_votes = prev_status.get("house_day"), prev_votes["house"]
+            self.learn_rules(house)
+
+        if hasattr(self, "_dems_cache"):
+            del self._dems_cache
+        got_s = attempt("senate", "Senate data", SENATE_LOG_URL, self.senate)
+        if got_s:
+            senate, s_votes, s_day = got_s
+        else:
+            senate, s_votes, s_day = prev.get("senate", []), prev_votes["senate"], prev_status.get("senate_day")
+
+        for it in (house if got else []) + (senate + s_votes if got_s else []):
             it["title"] = ((it.get("vote") or {}).get("title", "") or "") if it["chamber"] == "house" else ""
             for r in ([] if it["title"] else it.get("refs", [])):
                 t = self.titles.get(canon(r))
@@ -1244,30 +1396,39 @@ class Engine:
                     it["title"] = t
                     break
 
-        try:
-            committees = self.committees()
-        except Exception:
-            traceback.print_exc()
-            committees = []
-        house_votes = [dict(i, is_roll=True) for i in house if i.get("vote") and i["vote"].get("roll")]
+        committees = attempt("committees", "the committee schedule", HEARINGS_URL, self.committees)
+        if committees is None:  # keep the last good schedule, minus the days that have passed
+            today = (self.fixed_date or now_et().date()).isoformat()
+            committees = [m for m in prev.get("committees", []) if m["day"] >= today]
         votes = sorted(house_votes + s_votes, key=lambda x: x["ts"], reverse=True)
-        try:
-            bill_index = self.build_bills(house + senate + votes)
-        except Exception:
-            traceback.print_exc()
-            bill_index = {}
+        bill_index = attempt("bills", "bill pages", BILLSTATUS_URL.rsplit("/", 3)[0],
+                             lambda: self.build_bills(house + senate + votes))
+        if bill_index is None:
+            bill_index = prev.get("bills", {})
         for it in votes:
             it.setdefault("bill_keys", sorted({canon(r) for r in it.get("refs", []) if BILL_CANON.match(canon(r))}))
-        h_feed = [i for i in house if i["ts"][:10] == h_day] if h_day else []
-        s_feed = senate
+
+        # Parts showing an old copy first, then one line for each other source that had trouble.
+        errors = dict(self.notes)
+        hosts = {urllib.parse.urlsplit(u).netloc for u in errors}
+        for u, why in self.f.errors.items():
+            host = urllib.parse.urlsplit(u).netloc
+            if host not in hosts:
+                hosts.add(host)
+                errors[u] = why
+        for part, when in (prev_status.get("good") or {}).items():
+            self.good.setdefault(part, when)
+        # The feed is only as fresh as its newest chamber, so when both failed the page goes stale.
+        updated = max(self.good.get("house", ""), self.good.get("senate", "")) or now
         status = {
-            "updated": now_et().isoformat(), "took": round(time.time() - started, 1),
-            "house_day": h_day, "senate_day": s_day,
-            "errors": list(self.f.errors.items())[:6],
-            "now": {"house": self.now_line(h_feed), "senate": self.now_line(s_feed)},
+            "updated": updated, "took": round(time.time() - started, 1),
+            "house_day": h_day, "senate_day": s_day, "good": self.good,
+            "errors": list(errors.items())[:6],
+            "now": {"house": self.now_line(h_feed), "senate": self.now_line(senate)},
         }
+        self.f.save()
         with self.lock:
-            self.feed = {"house": h_feed, "senate": s_feed, "votes": votes, "bills": bill_index,
+            self.feed = {"house": h_feed, "senate": senate, "votes": votes, "bills": bill_index,
                          "committees": committees, "status": status}
 
     def loop(self, every: int):
@@ -1485,15 +1646,24 @@ def main(argv=None):
     fixed = dt.date.fromisoformat(args.date) if args.date else None
     engine = Engine(Path(args.data), args.days, fixed)
     if args.once:
-        engine.refresh()
         out = Path(args.out)
         out.mkdir(parents=True, exist_ok=True)
-        (out / "feed.json").write_text(json.dumps(engine.feed))
+        feed_path = out / "feed.json"
+        if feed_path.exists() and not fixed:  # the last good feed, for any part that fails this time
+            try:
+                engine.feed = json.loads(feed_path.read_text())
+            except ValueError:
+                print("The previous feed.json can't be read; starting fresh.", file=sys.stderr)
+        engine.refresh()
+        tmp = out / "feed.json.tmp"
+        tmp.write_text(json.dumps(engine.feed))
+        os.replace(tmp, feed_path)
         bdir = out / "bills"
         bdir.mkdir(exist_ok=True)
-        for old in bdir.glob("*.json"):
-            if old.stem.upper() not in engine.bills:
-                old.unlink()
+        if not engine.failed:  # after a failure a bill may only look unused, so leave its page alone
+            for old in bdir.glob("*.json"):
+                if old.stem.upper() not in engine.bills:
+                    old.unlink()
         for k, b in engine.bills.items():
             (bdir / f"{k.lower()}.json").write_text(json.dumps(b))
         st = engine.feed["status"]

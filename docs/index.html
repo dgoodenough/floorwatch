@@ -485,7 +485,8 @@ function renderFeed(){
     const list = all.filter(i=>!i.carry).filter(keep);
     const hidden = all.length - carry.length - list.length;
     const src = carry.length ? (carry[0].source||"").replace(/ \(party floor staff\)/," (party staff)") : "";
-    const exp = carry.length && !S.votesOnly ? `<div class="expect"><h4>Expected today · from ${esc(src)}</h4><ul>${carry.slice().reverse().map(c=>`<li class="${c.done?"done":""}">${esc(c.text)}</li>`).join("")}</ul></div>` : "";
+    const day = d.status[ch+"_day"], today = new Date().toLocaleDateString("en-CA", {timeZone:"America/New_York"});
+    const exp = carry.length && !S.votesOnly ? `<div class="expect"><h4>Expected ${day && day!==today ? esc(fmtDay(day+"T12:00")) : "today"} · from ${esc(src)}</h4><ul>${carry.slice().reverse().map(c=>`<li class="${c.done?"done":""}">${esc(c.text)}</li>`).join("")}</ul></div>` : "";
     return `<div class="fcol"><h2><b>${ch==="house"?"House":"Senate"}</b> ${list.length} events${hidden?` · ${hidden} routine hidden`:""}</h2>
       ${exp}${ch==="senate" && !S.votesOnly ? committeesHtml() : ""}${list.length ? feedHtml(list) : `<div class="empty">Nothing to show${hidden?" with these filters":""}.</div>`}</div>`;
   });
@@ -641,7 +642,8 @@ function renderStatus(){
   const fresh = Date.now() - new Date(st.updated).getTime() < (GH ? 20 : 3) * 60000;
   $("#dot").classList.toggle("stale", !fresh);
   $("#updated").textContent = (fresh?"Live · ":"Stale · ") + "updated " + fmtTime(st.updated);
-  const errs = (st.errors||[]).map(([u,e])=>`<span class="err">Couldn't reach ${esc(new URL(u).host)} (${esc(e)})</span>`);
+  const host = u => { try{ return new URL(u).host || u; }catch(e){ return u; } };
+  const errs = (st.errors||[]).map(([u,e])=>`<span class="err">Couldn't load ${esc(host(u))} (${esc(e)})</span>`);
   $("#status").innerHTML = errs.join(" · ");
   $("#foot").innerHTML = `Sources: House Clerk; senate.gov roll calls and committee schedule; Senate Daily and Periodical Press Galleries; Senate Democrats' and the Senate Republican Cloakroom's floor staff (marked "via" when shown); GovInfo. Updated every minute or two on weekdays.
     Explanations are written by FloorWatch's own rules: no AI, no API keys, free.`;
