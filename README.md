@@ -17,7 +17,7 @@ Each item has a one-line explanation, the official text, the vote tally with the
 
 The site is at **https://dgoodenough.github.io/floorwatch/**.
 
-- `.github/workflows/update-feed.yml` runs every 5 minutes. Each run refreshes 4 times, a minute apart, and publishes `feed.json` to the `data` branch. GitHub sometimes delays scheduled runs, so the page is usually 1–5 minutes behind the floor.
+- `.github/workflows/update-feed.yml` publishes `feed.json` to the `data` branch. Each run starts the next one. On weekdays from 8 a.m. to midnight Eastern a run refreshes 4 times, a minute apart, so the page is usually 1–5 minutes behind the floor. At night and on weekends a run refreshes once and waits 12 minutes, so the page can be about 15 minutes behind, even if Congress is meeting. `.github/pace.sh` sets those hours. GitHub starts few of the scheduled runs (every 5 minutes on paper), so the schedule is only there to restart the chain if it breaks.
 - `.github/workflows/pages.yml` deploys `docs/index.html` to GitHub Pages. The page reads the newest `feed.json` from the `data` branch every 90 seconds.
 
 ## Run it locally instead
@@ -53,5 +53,10 @@ Options:
 ## Notes
 
 - The labels come from pattern rules (`HOUSE_RULES` and `SENATE_RULES` in `floorwatch.py`). If something is labeled wrong, add or reorder a rule. The first match wins.
-- If a source can't be reached or changes its format, a red note appears under the header and the rest keeps working.
+- If a source can't be reached or changes its format, a red note appears under the header and the rest keeps working. The part that failed keeps its last good copy, and the note says when that copy is from. If both chambers fail, the page's "updated" time stops moving, and it says "Stale" after 20 minutes.
+- Tests (no network needed): `python3 -m unittest discover -s tests`. They run on every pull request.
 - When running locally, cached roll calls and Senate first-seen times are stored in `floorwatch_data/`; on the live site they're stored in the `data` branch. Delete that folder or branch to reset.
+
+## License
+
+[MIT](LICENSE).

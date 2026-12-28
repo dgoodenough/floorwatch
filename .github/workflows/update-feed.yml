@@ -1,7 +1,10 @@
 name: Update feed
 
-# Every 5 minutes (GitHub may delay scheduled runs). Each run refreshes 4 times,
-# a minute apart, so the page is usually 1-2 minutes behind the floor.
+# Each run starts the next one, so the feed keeps moving day and night:
+#   - weekdays 8am-midnight Eastern: 4 refreshes a minute apart, then the next run at once
+#   - nights and weekends: 1 refresh, a 12-minute wait, then the next run
+# .github/pace.sh decides which. GitHub starts only a handful of the scheduled runs below each day,
+# so the schedule is just a safety net that restarts the chain if it ever breaks.
 on:
   schedule:
     - cron: "*/5 * * * *"
@@ -11,6 +14,7 @@ permissions:
   contents: write
   actions: write
 
+# One run at a time, and at most one waiting (a newer one replaces it), so runs can't pile up.
 concurrency:
   group: update-feed
   cancel-in-progress: false
@@ -18,7 +22,8 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    # Setup (~1) + the refresh step's own limit (14) + the longest wait (12), with room to spare.
+    timeout-minutes: 32
     steps:
       - uses: actions/checkout@v4
 
@@ -26,44 +31,67 @@ jobs:
         with:
           python-version: "3.12"
 
+      # If the last good feed can't be fetched, stop here rather than publish a feed built from nothing.
       - name: Restore previous state from the data branch
+        shell: bash
         run: |
           mkdir -p data
-          if git ls-remote --exit-code origin data >/dev/null 2>&1; then
+          found=0
+          git ls-remote --exit-code origin refs/heads/data >/dev/null || found=$?
+          if [ "$found" -eq 0 ]; then
             git fetch --depth=1 origin data
             git archive FETCH_HEAD | tar -x -C data
+          elif [ "$found" -ne 2 ]; then  # 2 means there is no data branch yet
+            echo "::error::Can't read the data branch"
+            exit 1
           fi
 
-      - name: Refresh and publish (4 times, a minute apart)
+      - name: Refresh and publish
+        timeout-minutes: 14
+        shell: bash
         run: |
           git config user.name "floorwatch-bot"
           git config user.email "floorwatch-bot@users.noreply.github.com"
+          # Every step is joined with && so that a failure can never push an empty commit.
           publish() {
-            export GIT_INDEX_FILE="$RUNNER_TEMP/data-index"
-            rm -f "$GIT_INDEX_FILE"
-            git --work-tree=data add -A -f .
-            tree=$(git write-tree)
-            commit=$(git commit-tree "$tree" -m "feed $(date -u +%FT%TZ)")
+            local index="$RUNNER_TEMP/data-index" tree commit
+            rm -f "$index" &&
+            GIT_INDEX_FILE="$index" git --work-tree=data add -A -f . &&
+            tree=$(GIT_INDEX_FILE="$index" git write-tree) &&
+            commit=$(git commit-tree "$tree" -m "feed $(date -u +%FT%TZ)") &&
             git push -q -f origin "$commit:refs/heads/data"
-            unset GIT_INDEX_FILE
           }
-          for i in 1 2 3 4; do
-            python floorwatch.py --once --data data/state --out data || true
-            [ -f data/feed.json ] && publish
-            if [ "$i" -lt 4 ]; then sleep 55; fi
+          read -r pace _ < <(.github/pace.sh)
+          if [ "$pace" = session ]; then times=4; else times=1; fi
+          published=0
+          for ((i = 1; i <= times; i++)); do
+            if timeout 360 python floorwatch.py --once --data data/state --out data && publish; then
+              published=1
+            else
+              echo "::warning::Refresh $i of $times failed"
+            fi
+            # Stop early when refreshes are slow, to stay inside this step's time limit.
+            if [ "$i" -eq "$times" ] || [ "$SECONDS" -gt 360 ]; then break; fi
+            sleep 55
           done
+          [ "$published" -eq 1 ]
 
-      # GitHub's 5-minute schedule is often late, so while Congress is likely in session
-      # (weekdays 8am-midnight Eastern) each run starts the next one right away.
-      # Outside those hours the schedule alone keeps it going.
+      # Runs after a failure too, but not after someone cancels the run by hand.
       - name: Start the next run
-        if: always()
+        if: ${{ !cancelled() }}
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
+          JOB_STATUS: ${{ job.status }}
         run: |
-          dow=$(TZ=America/New_York date +%u); hour=$(TZ=America/New_York date +%H)
-          if [ "$dow" -le 5 ] && [ "$hour" -ge 8 ]; then
-            gh workflow run update-feed.yml --ref main -R "$GITHUB_REPOSITORY" || true
-          else
-            echo "Off-hours: leaving it to the schedule."
-          fi
+          read -r pace wait < <(.github/pace.sh || echo "quiet 720")
+          # After a failure, wait at least 5 minutes so a broken run can't restart in a tight loop.
+          if [ "$JOB_STATUS" != success ] && [ "$wait" -lt 300 ]; then wait=300; fi
+          echo "Pace: $pace. Starting the next run in $wait seconds."
+          sleep "$wait"
+          for try in 1 2 3; do
+            if gh workflow run update-feed.yml --ref main -R "$GITHUB_REPOSITORY"; then exit 0; fi
+            sleep 20
+          done
+          echo "::error::Couldn't start the next run; the schedule will restart the chain."
+          exit 1

@@ -56,11 +56,48 @@ def now_et() -> dt.datetime:
     return dt.datetime.now(EASTERN)
 
 
+# Sessions of Congress start on Jan 3 (20th Amendment), so Jan 1-2 still belong to the year before.
+# A law can move a session's first meeting a few days; nothing here depends on that, because until a new
+# session has votes the last one's are shown. Whole days only: Jan 3 of an odd year counts as the new
+# Congress even though the old one technically runs until noon.
+def session_year(day: dt.date) -> int:
+    return (day - dt.timedelta(days=2)).year
+
+
 def congress_session(day: dt.date) -> tuple[int, int]:
-    # A new Congress starts Jan 3 of odd years; close enough for a reader.
-    congress = (day.year - 1789) // 2 + 1
-    session = 1 if day.year % 2 == 1 else 2
-    return congress, session
+    year = session_year(day)
+    return (year - 1789) // 2 + 1, 1 if year % 2 == 1 else 2
+
+
+def congress_start(congress: int) -> dt.date:
+    return dt.date(1787 + 2 * congress, 1, 3)
+
+
+def day_of(ts: str) -> dt.date:
+    return dt.date.fromisoformat(ts[:10])
+
+
+def congress_of(ts: str) -> int:
+    return congress_session(day_of(ts))[0]
+
+
+def ordinal(n: int) -> str:
+    return f"{n}{'th' if n % 100 in (11, 12, 13) else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+class SourceDown(Exception):
+    """An official source couldn't be loaded, so the last good copy of that part should stay up."""
+    def __init__(self, url: str, why: str):
+        super().__init__(why)
+        self.url = url
+
+
+def xml_root(data: bytes) -> ET.Element:
+    """Parse XML, treating a web page (a block or error page sent as a normal answer) as unreadable."""
+    root = ET.fromstring(data)
+    if root.tag.rsplit("}", 1)[-1].lower() == "html":
+        raise ET.ParseError("got a web page instead of data")
+    return root
 
 
 def norm(s: str) -> str:
@@ -71,43 +108,86 @@ def norm(s: str) -> str:
 # Fetching (with an on-disk cache for things that never change)
 # --------------------------------------------------------------------------
 class Fetcher:
+    QUIET = 10 * 60       # a failed fetch covered by a copy this fresh isn't worth reporting
+    STALE = 3 * 3600      # how old a copy may be and still stand in for a failed fetch
+    GIVE_UP = 3           # after this many network failures in a row, stop asking that host
+
     def __init__(self, cache_dir: Path):
         self.cache_dir = cache_dir
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self.errors: dict[str, str] = {}
         self.missing: set[str] = set()
+        self.strikes: dict[str, int] = {}
+        # When each expiring copy was downloaded. File times can't be trusted: on the live site
+        # every run restores the cache from git, which makes every file look brand new.
+        self.times_path = cache_dir / "_fetched.json"
+        self.times: dict[str, float] = {}
+        try:
+            self.times = json.loads(self.times_path.read_text())
+        except Exception:
+            pass
 
-    def get(self, url: str, immutable: bool = False, timeout: int = 20, ttl: int | None = None) -> bytes | None:
-        key = re.sub(r"[^A-Za-z0-9._-]", "_", url.split("://", 1)[-1])[-180:]
-        path = self.cache_dir / key
+    def start(self):
+        """Begin a refresh: errors describe this refresh only, and every host gets a new chance."""
+        self.errors.clear()
+        self.strikes.clear()
+
+    def save(self):
+        self.times_path.write_text(json.dumps(self.times))
+
+    def _path(self, url: str) -> Path:
+        name = re.sub(r"[^A-Za-z0-9._-]", "_", url.split("://", 1)[-1])
+        if len(name) >= 180:  # cut long names, but keep two that end alike (same bill title) apart
+            name = hashlib.sha1(url.encode()).hexdigest()[:12] + name[-160:]
+        return self.cache_dir / name
+
+    def bad(self, url: str, why: str):
+        """The answer couldn't be read: report it, and don't keep it as if it were good."""
+        self.errors[url] = why
+        self._path(url).unlink(missing_ok=True)
+
+    def get(self, url: str, immutable: bool = False, timeout: int = 20, ttl: int | None = None,
+            stale: int = STALE) -> bytes | None:
+        path = self._path(url)
         if immutable and path.exists():
             return path.read_bytes()
-        if ttl and path.exists() and time.time() - path.stat().st_mtime < ttl:
-            return path.read_bytes()
+        age = None
+        if ttl and path.exists():
+            age = time.time() - self.times.setdefault(path.name, path.stat().st_mtime)
+            if age < ttl:
+                return path.read_bytes()
         if immutable and url in self.missing:
             return None
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                data = r.read()
-            self.errors.pop(url, None)
-            if immutable or ttl:
-                path.write_bytes(data)
-            return data
-        except urllib.error.HTTPError as e:
-            if ttl and path.exists() and time.time() - path.stat().st_mtime < 3 * 3600:
-                return path.read_bytes()  # a copy from the last few hours beats nothing
-            if e.code == 404:
-                if immutable:
-                    self.missing.add(url)
-            else:
-                self.errors[url] = f"HTTP {e.code}"
-            return None
-        except Exception as e:  # network down, timeout, TLS...
-            if ttl and path.exists() and time.time() - path.stat().st_mtime < 3 * 3600:
-                return path.read_bytes()
-            self.errors[url] = type(e).__name__ + ": " + str(e)[:120]
-            return None
+        host = urllib.parse.urlsplit(url).netloc
+        missing = False
+        if self.strikes.get(host, 0) >= self.GIVE_UP:
+            why = "not responding"
+        else:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    data = r.read()
+                self.strikes.pop(host, None)
+                self.errors.pop(url, None)
+                if immutable or ttl:
+                    path.write_bytes(data)
+                    self.times[path.name] = time.time()
+                return data
+            except urllib.error.HTTPError as e:
+                self.strikes.pop(host, None)
+                why, missing = f"HTTP {e.code}", e.code == 404
+            except Exception as e:  # network down, timeout, TLS...
+                self.strikes[host] = self.strikes.get(host, 0) + 1
+                why = f"{type(e).__name__}: {getattr(e, 'reason', None) or e}"[:140]
+        if age is not None and age < stale:  # an older copy beats nothing
+            if age > self.QUIET:
+                self.errors[url] = why
+            return path.read_bytes()
+        if not missing:
+            self.errors[url] = why
+        elif immutable:
+            self.missing.add(url)
+        return None
 
 
 # --------------------------------------------------------------------------
@@ -289,6 +369,19 @@ def canon(ref: str) -> str:
     return re.sub(r"[^A-Z0-9]", "", (ref or "").upper())
 
 
+def bill_key(ref: str, congress: int) -> str:
+    """ "H.R. 1" in the 119th Congress -> "119HR1". Every Congress starts again at H.R. 1, so anything that
+    is stored or linked uses this key. Empty if `ref` isn't a bill (a nomination, say)."""
+    c = canon(ref)
+    return f"{congress}{c}" if BILL_CANON.match(c) else ""
+
+
+def item_keys(it: dict) -> list[str]:
+    """Keys of the bills an item is about. A floor action concerns bills of the Congress it happened in."""
+    refs = [*it.get("refs", []), (it.get("vote") or {}).get("measure"), it.get("about")]
+    return sorted({bill_key(r, congress_of(it["ts"])) for r in refs if r} - {""})
+
+
 def rule_target(text: str) -> str | None:
     m = re.search(r"providing for (the )?consideration of (the )?(bill|joint resolution|resolution|"
                   r"concurrent resolution|senate amendment.{0,40}?)\s*\(([^)]+)\)", text or "", re.I)
@@ -344,7 +437,7 @@ def parse_house_time(el_time, day: dt.date) -> dt.datetime:
 
 
 def parse_house_floor(xml_bytes: bytes, day: dt.date) -> list[dict]:
-    root = ET.fromstring(xml_bytes)
+    root = xml_root(xml_bytes)
     items = []
     for fa in root.iter("floor_action"):
         desc_el = fa.find("action_description")
@@ -364,7 +457,7 @@ def parse_house_floor(xml_bytes: bytes, day: dt.date) -> list[dict]:
 
 
 def parse_house_roll(xml_bytes: bytes) -> dict:
-    root = ET.fromstring(xml_bytes)
+    root = xml_root(xml_bytes)
     md = root.find("vote-metadata")
     g = lambda tag: norm(md.findtext(tag) or "") if md is not None else ""
     party = {}
@@ -573,13 +666,12 @@ def parse_cloakroom(js: bytes) -> list[dict]:
 
 
 def parse_hearings(xml_bytes: bytes, today: dt.date, days: int = 7) -> list[dict]:
-    try:
-        root = ET.fromstring(xml_bytes)
-    except ET.ParseError:
-        return []
+    root = xml_root(xml_bytes)
     out = []
     for m in root.iter("meeting"):
         g = lambda t: norm(m.findtext(t) or "")
+        if not g("committee"):  # a quiet day is one placeholder: "No committee hearings scheduled"
+            continue
         try:
             d = dt.date.fromisoformat(g("date_iso_8601")[:10]) if g("date_iso_8601") else \
                 dt.datetime.strptime(g("date")[:11], "%d-%b-%Y").date()
@@ -598,13 +690,19 @@ def parse_hearings(xml_bytes: bytes, today: dt.date, days: int = 7) -> list[dict
                     "refs": bill_refs(" ".join(docs) + " " + matter), "video": g("video_url"),
                     "nomination": bool(re.search(r"nominat", matter, re.I)),
                     "markup": bool(re.search(r"business meeting|markup|mark-up", matter + " " + g("type"), re.I))})
-    out.sort(key=lambda x: (x["day"], dt.datetime.strptime(x["time"], "%I:%M %p").time() if re.match(r"\d", x["time"]) else dt.time(0)))
+
+    def clock(t: str) -> dt.time:
+        try:
+            return dt.datetime.strptime(t, "%I:%M %p").time()
+        except ValueError:
+            return dt.time(0)
+    out.sort(key=lambda x: (x["day"], clock(x["time"])))
     return out
 
 
 
 def parse_senate_menu(xml_bytes: bytes) -> list[dict]:
-    root = ET.fromstring(xml_bytes)
+    root = xml_root(xml_bytes)
     year = int(root.findtext("congress_year") or now_et().year)
     out = []
     for v in root.iter("vote"):
@@ -622,6 +720,8 @@ def parse_senate_menu(xml_bytes: bytes) -> list[dict]:
             day = dt.datetime.strptime(f"{norm(v.findtext('vote_date'))}-{year}", "%d-%b-%Y").date()
         except ValueError:
             continue
+        if session_year(day) < year:  # the list's year is the session's; it can run into Jan 1-2 of the next
+            day = day.replace(year=year + 1)
         out.append({"num": num, "day": day.isoformat(), "issue": issue, "question": question,
                     "result": result, "title": norm(v.findtext("title") or ""),
                     "yeas": int(v.findtext("vote_tally/yeas") or 0),
@@ -630,7 +730,7 @@ def parse_senate_menu(xml_bytes: bytes) -> list[dict]:
 
 
 def parse_senate_vote(xml_bytes: bytes) -> dict:
-    root = ET.fromstring(xml_bytes)
+    root = xml_root(xml_bytes)
     g = lambda tag: norm(root.findtext(tag) or "")
     party: dict[str, dict] = {}
     for m in root.iter("member"):
@@ -673,10 +773,14 @@ class Engine:
         self.days_back = days_back
         self.fixed_date = fixed_date
         self.feed: dict = {"house": [], "senate": [], "votes": [], "status": {}}
+        self.good: dict[str, str] = {}     # part -> when it was last loaded successfully
+        self.notes: dict[str, str] = {}    # source url -> what failed, for the page's red note
+        self.failed: set[str] = set()      # parts showing their last good copy after this refresh
+        self.lost_days: set[str] = set()   # House days whose log couldn't be loaded this refresh
         self.lock = threading.Lock()
-        self.titles: dict[str, str] = {}   # "H.R. 1234" -> title
-        self.rules: dict[str, str] = {}    # "HRES900" -> "H.R. 1234"
-        self.bills: dict[str, dict] = {}   # "HR1234" -> full bill page data
+        self.titles: dict[str, str] = {}   # "119HR1234" -> title
+        self.rules: dict[str, str] = {}    # "119HRES900" -> "H.R. 1234"
+        self.bills: dict[str, dict] = {}   # "119HR1234" -> full bill page data
         self.live_path = data_dir / "bill_live.json"
         self.bill_live: dict[str, dict] = {}
         if self.live_path.exists():
@@ -684,19 +788,49 @@ class Engine:
                 self.bill_live = json.loads(self.live_path.read_text())
             except Exception:
                 self.bill_live = {}
+        self.upgrade_saved_keys()
+
+    def upgrade_saved_keys(self):
+        """Older versions saved bills as "HR1", with no Congress. File each entry under the Congress of its date."""
+        moved: dict[str, set] = {}
+        for old in [k for k in self.bill_live if BILL_CANON.match(k)]:
+            for i, it in self.bill_live.pop(old).items():
+                new = bill_key(old, congress_of(it["ts"]))
+                self.bill_live.setdefault(new, {}).setdefault(i, it)
+                moved.setdefault(old, set()).add(new)
+        names = self.state.get("floor_names", {})
+        for old in [k for k in names if BILL_CANON.match(k)]:
+            name = names.pop(old)
+            if len(moved.get(old, ())) == 1:  # otherwise there's no telling whose name it was
+                names.setdefault(*moved[old], name)
 
     # ---- House ------------------------------------------------------------
+    def learn_rules(self, items: list[dict]):
+        """Learn which H.Res. are "rules" and for what."""
+        for it in items:
+            tgt = rule_target(it["text"])
+            if tgt:
+                for r in bill_refs(it["text"]):
+                    if canon(r).startswith("HRES"):
+                        self.rules[bill_key(r, congress_of(it["ts"]))] = tgt
+
     def house(self) -> tuple[list[dict], str | None]:
         today = self.fixed_date or now_et().date()
         days_found, items = [], []
+        lost: dict[dt.date, str] = {}
         for back in range(0, 21):
             d = today - dt.timedelta(days=back)
-            data = self.f.get(HOUSE_FLOOR_URL.format(ymd=f"{d:%Y%m%d}"), immutable=(back > 1))
+            url = HOUSE_FLOOR_URL.format(ymd=f"{d:%Y%m%d}")
+            data = self.f.get(url, immutable=(back > 1))
             if not data:
+                if url in self.f.errors:  # a day without a session is a plain 404, not an error
+                    lost[d] = url
                 continue
             try:
                 day_items = parse_house_floor(data, d)
-            except ET.ParseError:
+            except ET.ParseError as e:
+                self.f.bad(url, f"unreadable: {e}")
+                lost[d] = url
                 continue
             if not day_items:
                 continue
@@ -705,14 +839,15 @@ class Engine:
             if len(days_found) >= self.days_back:
                 break
         latest = max(days_found).isoformat() if days_found else None
-
-        # Learn which H.Res. are "rules" and for what.
-        for it in items:
-            tgt = rule_target(it["text"])
-            if tgt:
-                for r in bill_refs(it["text"]):
-                    if canon(r).startswith("HRES"):
-                        self.rules[canon(r)] = tgt
+        self.lost_days = {d.isoformat() for d in lost}
+        # The newest log couldn't be loaded: say so, and never go back to an older day than we already show.
+        if lost and (not latest or max(lost).isoformat() > latest):
+            url = lost[max(lost)]
+            shown = (self.feed.get("status") or {}).get("house_day")
+            if self.feed.get("house") and shown and (latest or "") < shown:
+                raise SourceDown(url, self.f.errors[url])
+            self.keep("house", "House data", url, self.f.errors[url])
+        self.learn_rules(items)
 
         # Fetch the roll calls referenced in the log (in parallel, cached forever).
         rolls = {}
@@ -721,7 +856,7 @@ class Engine:
             out = vote_outcome(it["text"])
             it["vote"] = out
             if out and out.get("roll"):
-                wanted.append((it["ts"][:4], out["roll"]))
+                wanted.append((session_year(day_of(it["ts"])), out["roll"]))
         with cf.ThreadPoolExecutor(6) as ex:
             futs = {ex.submit(self.f.get, HOUSE_ROLL_URL.format(year=y, num=n), True): (y, n)
                     for y, n in set(wanted)}
@@ -730,30 +865,31 @@ class Engine:
                 if data:
                     try:
                         rolls[futs[fu]] = parse_house_roll(data)
-                    except ET.ParseError:
-                        pass
+                    except ET.ParseError as e:
+                        y, n = futs[fu]
+                        self.f.bad(HOUSE_ROLL_URL.format(year=y, num=n), f"unreadable: {e}")
 
         for it in items:
             hint = ""
             v = it.get("vote")
-            roll = rolls.get((it["ts"][:4], v["roll"])) if v and v.get("roll") else None
+            year, congress = session_year(day_of(it["ts"])), congress_of(it["ts"])
+            roll = rolls.get((year, v["roll"])) if v and v.get("roll") else None
             if roll:
                 v.update({k: roll[k] for k in ("party", "question", "title", "measure", "yeas", "nays")})
                 v["result"] = roll["result"] or v.get("result", "")
-                v["url"] = HOUSE_ROLL_PAGE.format(year=it["ts"][:4], num=roll["roll"])
+                v["url"] = HOUSE_ROLL_PAGE.format(year=year, num=roll["roll"])
                 if roll["measure"]:
                     it["refs"] = [roll["measure"]] + [r for r in it["refs"] if r != roll["measure"]]
                     # Only the bill's own votes carry the bill's title (not amendments or rules).
                     if roll["title"] and not re.search(r"amendment|providing for consideration",
                                                        roll["title"] + roll["question"], re.I):
-                        self.titles.setdefault(canon(roll["measure"]), roll["title"])
+                        self.titles.setdefault(bill_key(roll["measure"], congress), roll["title"])
                 hint = roll["question"]
             it.update(classify("house", it["text"], hint))
             # A vote "on agreeing to the resolution" about a RULE is procedural, not final.
             target = None
             for r in it["refs"]:
-                if canon(r) in self.rules:
-                    target = self.rules[canon(r)]
+                target = self.rules.get(bill_key(r, congress), target)
             if not target and roll:
                 target = rule_target(roll["title"])
             if target and it["kind"] == "final":
@@ -770,6 +906,25 @@ class Engine:
         return items, latest
 
     # ---- Senate -----------------------------------------------------------
+    FIRST_VOTE_BY = 45  # days into a session after which a missing vote list is a failure
+
+    def vote_list(self, c: int, s: int) -> tuple[str, list[dict] | None, list[dict]]:
+        """One session's roll calls -> (url, the votes or None if there's no list, its rows in the previous feed)."""
+        url = SENATE_MENU_URL.format(c=c, s=s)
+        data = self.f.get(url, ttl=45)
+        votes = None
+        if data:
+            try:
+                votes = parse_senate_menu(data)
+            except ET.ParseError as e:
+                self.f.bad(url, f"unreadable: {e}")
+        # The list only ever grows during a session, so losing it means the source failed.
+        old = [v for v in self.feed.get("votes", []) if v["id"].startswith(f"s-vote-{c}-{s}-")]
+        if not votes and old:
+            self.f.errors.setdefault(url, "the vote list is missing")
+            votes = None
+        return url, votes, old
+
     def senate(self) -> tuple[list[dict], list[dict], str | None]:
         today = self.fixed_date or now_et().date()
         c, s = congress_session(today)
@@ -869,13 +1024,36 @@ class Engine:
 
         # Roll-call votes for the whole session (one file), detail for recent ones.
         votes = []
-        menu = self.f.get(SENATE_MENU_URL.format(c=c, s=s), ttl=45)
+        menu_url, menu_votes, old_votes = self.vote_list(c, s)
+        start = dt.date(session_year(today), 1, 3)
+        if not menu_votes and not old_votes:
+            if (today - start).days < self.FIRST_VOTE_BY:
+                # A new session has no list, or an empty one, until its first vote. That's no failure:
+                # show the last session's votes, the newest there are, until then.
+                if self.f.errors.get(menu_url, "").startswith("unreadable"):
+                    self.f.errors.pop(menu_url)
+                c, s = congress_session(start - dt.timedelta(days=1))
+                menu_url, menu_votes, old_votes = self.vote_list(c, s)
+            elif menu_votes is None:
+                self.f.errors.setdefault(menu_url, "HTTP 404")
         recent_cut = (today - dt.timedelta(days=max(7, self.days_back * 2))).isoformat()
-        if menu:
-            try:
-                menu_votes = parse_senate_menu(menu)
-            except ET.ParseError:
-                menu_votes = []
+        # With every Senate source down there is nothing new to show: keep the whole Senate feed as it was.
+        sources = {SENATE_LOG_URL: data, DAILYPRESS_URL: dp_data, menu_url: menu_votes}
+        down = [u for u in sources if u in self.f.errors]
+        if down and not any(got for u, got in sources.items() if u not in down):
+            if self.feed.get("senate"):
+                raise SourceDown(down[-1], self.f.errors[down[-1]])
+            self.keep("senate", "Senate data", down[-1], self.f.errors[down[-1]])
+        if menu_votes is None and old_votes:
+            self.keep("senate_votes", "Senate votes", menu_url, self.f.errors[menu_url])
+            votes = [{k: v for k, v in row.items() if k != "notes"} for row in old_votes]  # notes are re-added below
+            show_day = max([d for d in (log_day, max(v["ts"][:10] for v in votes)) if d])
+            if log_day and show_day > log_day:
+                items = []
+            items += [v for v in votes if v["ts"][:10] >= show_day]
+            log_day = show_day
+        elif menu_votes is not None:
+            self.good["senate_votes"] = now_et().isoformat()
             detail = {}
             recent = [v for v in menu_votes if v["day"] >= recent_cut]
             with cf.ThreadPoolExecutor(6) as ex:
@@ -887,8 +1065,8 @@ class Engine:
                     if d:
                         try:
                             detail[futs[fu]] = parse_senate_vote(d)
-                        except ET.ParseError:
-                            pass
+                        except ET.ParseError as e:
+                            self.f.bad(SENATE_VOTE_URL.format(c=c, s=s, n=futs[fu]), f"unreadable: {e}")
             vote_days = [v["day"] for v in menu_votes if v["day"] <= today.isoformat()]
             show_day = max([d for d in (log_day, max(vote_days, default=None)) if d], default=today.isoformat())
             if log_day and show_day > log_day:
@@ -1055,24 +1233,24 @@ class Engine:
     def committees(self) -> list[dict]:
         today = self.fixed_date or now_et().date()
         data = self.f.get(HEARINGS_URL, ttl=1800)
-        return parse_hearings(data, today) if data else []
+        if not data:
+            raise SourceDown(HEARINGS_URL, self.f.errors.get(HEARINGS_URL, "HTTP 404"))
+        try:
+            return parse_hearings(data, today)
+        except ET.ParseError as e:
+            self.f.bad(HEARINGS_URL, f"unreadable: {e}")
+            raise SourceDown(HEARINGS_URL, f"unreadable: {e}")
 
     # ---- Bills ------------------------------------------------------------
     def build_bills(self, items: list[dict]) -> dict:
         today = self.fixed_date or now_et().date()
         c, _ = congress_session(today)
         recent_cut = (today - dt.timedelta(days=14)).isoformat()
-        targets: dict[str, set] = {}
+        targets: set[str] = set()
         for it in items:
-            keys = {canon(r) for r in it.get("refs", [])}
-            if (it.get("vote") or {}).get("measure"):
-                keys.add(canon(it["vote"]["measure"]))
-            if it.get("about"):
-                keys.add(canon(it["about"]))
-            keys = {k for k in keys if BILL_CANON.match(k)}
-            it["bill_keys"] = sorted(keys)
-            for k in keys:
-                targets.setdefault(k, set())
+            it["bill_keys"] = item_keys(it)
+            for k in it["bill_keys"]:
+                targets.add(k)
                 # Only floor items go into the bill's live timeline (the votes table has the whole session).
                 if it["ts"][:10] >= recent_cut:
                     slim = {f: it[f] for f in SLIM if f in it}
@@ -1083,12 +1261,14 @@ class Engine:
                 self.bill_live[k] = {x["id"]: x for x in keep}
         self.live_path.write_text(json.dumps(self.bill_live))
 
-        wanted = set(targets) | set(self.bill_live)
+        wanted = targets | set(self.bill_live)
         infos: dict[str, dict] = {}
 
         def load(k):
-            m = BILL_CANON.match(k)
-            data = self.f.get(BILLSTATUS_URL.format(c=c, t=m.group(1).lower(), n=m.group(2)), ttl=3 * 3600)
+            bc, t, n = BILL_KEY.match(k).groups()
+            # Little happens to a bill once its Congress is over (it may still be signed), so check daily.
+            data = self.f.get(BILLSTATUS_URL.format(c=bc, t=t.lower(), n=n), ttl=(3 if int(bc) == c else 24) * 3600,
+                              stale=30 * 86400)  # an old history beats a blank bill page
             if not data:
                 return k, {}
             try:
@@ -1098,23 +1278,26 @@ class Engine:
         with cf.ThreadPoolExecutor(8) as ex:
             for k, info in ex.map(load, sorted(wanted)):
                 infos[k] = info
-        # The fetch errors for bills that aren't in GovInfo yet aren't worth showing.
-        for url in [u for u in self.f.errors if "govinfo.gov" in u]:
+        # A few bills GovInfo can't serve yet aren't worth showing; most of them failing is.
+        down = [u for u in self.f.errors if "govinfo.gov" in u]
+        for url in down[1:] if len(down) * 2 > len(wanted) else down:
             self.f.errors.pop(url, None)
 
         # Rules (H.Res.) point at the bill they set up; fold their history into that bill.
         rule_of: dict[str, str] = {}
         for k, info in infos.items():
             tgt = rule_target(info.get("official", "") or info.get("display", ""))
-            if k.startswith("HRES") and tgt:
-                rule_of[k] = canon(tgt)
+            bc, t, _ = BILL_KEY.match(k).groups()
+            if t == "HRES" and tgt:
+                rule_of[k] = bill_key(tgt, bc)
         for k, tgt in list(self.rules.items()):
-            rule_of.setdefault(k, canon(tgt))
+            rule_of.setdefault(k, bill_key(tgt, BILL_KEY.match(k).group(1)))
+        rule_of = {k: tgt for k, tgt in rule_of.items() if tgt}
 
         fnames = self.state.setdefault("floor_names", {})
         for it in items:
             for k, n in floor_names(it.get("text", "")).items():
-                fnames[k] = n
+                fnames[bill_key(k, congress_of(it["ts"]))] = n
         names, aka = {}, {}
         for k in wanted:
             info = infos.get(k, {})
@@ -1162,36 +1345,44 @@ class Engine:
             for x in timeline:
                 x.pop("vote_key", None)
 
-            m = BILL_CANON.match(k)
-            cg = f"https://www.congress.gov/bill/{c}th-congress/{CG_TYPE[m.group(1)]}/{m.group(2)}"
+            bc, t, n = BILL_KEY.match(k).groups()
+            bc = int(bc)
+            cg = f"https://www.congress.gov/bill/{ordinal(bc)}-congress/{CG_TYPE[t]}/{n}"
             links = [{"title": "Congress.gov: status, text, cosponsors", "url": cg, "kind": "Official"},
                      {"title": "Bill text", "url": cg + "/text", "kind": "Official"},
                      {"title": "GovTrack: plain-language overview and prognosis",
-                      "url": f"https://www.govtrack.us/congress/bills/{c}/{k.lower()}", "kind": "Analysis"}]
+                      "url": f"https://www.govtrack.us/congress/bills/{bc}/{t.lower()}{n}", "kind": "Analysis"}]
             links += [dict(x) for x in info.get("cbo", [])]
             links += [r for r in (report_link(x) for x in info.get("reports", [])) if r]
-            if k.startswith("HRES") and k in rule_of:
+            if t == "HRES" and k in rule_of:
                 links.append({"title": f"This is the rule for {bill_display(rule_of[k])}", "url": f"#bill-{rule_of[k].lower()}",
                               "kind": "Related"})
 
             news = []
             active = any(x["ts"][:10] >= recent_cut for x in timeline)
-            if active and not k.startswith("HRES"):
-                q = f'"{bill_display(k)}"'
-                if names[k] and len(names[k]) < 90 and not names[k].lower().startswith(("to ", "a bill", "providing")):
-                    q += f' OR "{names[k]}"'
-                rss = self.f.get(NEWS_URL.format(q=urllib.parse.quote(q + " when:30d")), ttl=2 * 3600)
-                news = parse_news(rss) if rss else []
-                self.f.errors.pop(NEWS_URL.format(q=urllib.parse.quote(q + " when:30d")), None)
+            # Once the next Congress starts, "H.R. 1" in the news is a different bill: search by name only.
+            search = [bill_display(k)] if bc == c else []
+            if names[k] and len(names[k]) < 90 and not names[k].lower().startswith(("to ", "a bill", "providing")):
+                search.append(names[k])
+            if active and search and t != "HRES":
+                q = " OR ".join(f'"{x}"' for x in search)
+                url = NEWS_URL.format(q=urllib.parse.quote(q + " when:30d"))
+                rss = self.f.get(url, ttl=2 * 3600, stale=2 * 86400)
+                news = [x for x in (parse_news(rss) if rss else [])
+                        if not x["date"] or x["date"] >= congress_start(bc).isoformat()]
+                self.f.errors.pop(url, None)
 
-            bills[k] = {"key": k, "ref": bill_display(k), "name": names[k], "aka": aka.get(k, ""), "congress": c,
+            bills[k] = {"key": k, "ref": bill_display(k), "name": names[k], "aka": aka.get(k, ""),
+                        "congress": bc, "congress_name": ordinal(bc),
                         "official": info.get("official", ""), "sponsor": info.get("sponsor", ""),
                         "policy": info.get("policy", ""), "introduced": info.get("introduced", ""),
                         "summary": info.get("summary", "")[:1500], "links": links, "news": news,
                         "rule_for": bill_display(rule_of[k]) if k in rule_of else "",
+                        "rule_for_key": rule_of.get(k, ""),
                         "timeline": timeline, "history_loaded": bool(info)}
         self.bills = bills
-        return {k: {"ref": b["ref"], "name": b["name"]} for k, b in bills.items()}
+        return {k: {"ref": b["ref"] + ("" if b["congress"] == c else f" ({b['congress_name']})"),
+                    "name": b["name"]} for k, b in bills.items()}
 
     # ---- Assemble ---------------------------------------------------------
     def now_line(self, items: list[dict]) -> dict:
@@ -1220,54 +1411,103 @@ class Engine:
                         "vote": it.get("vote"), "pending": it.get("pending", False)}
         return {"text": latest["text"], "kind": latest["kind"]}
 
-    def refresh(self):
-        started = time.time()
-        try:
-            house, h_day = self.house()
-        except Exception:
-            traceback.print_exc()
-            house, h_day = self.feed.get("house", []), None
-        try:
-            if hasattr(self, "_dems_cache"):
-                del self._dems_cache
-            senate, s_votes, s_day = self.senate()
-        except Exception:
-            traceback.print_exc()
-            senate, s_votes, s_day = self.feed.get("senate", []), [], None
+    def keep(self, part: str, what: str, url: str, why: str):
+        """Record that `part` failed and its last good copy (if any) is staying up."""
+        status = self.feed.get("status") or {}
+        as_of = status["good"].get(part) if "good" in status else status.get("updated")
+        self.failed.add(part)
+        if as_of:
+            self.good[part] = as_of
+            t = dt.datetime.fromisoformat(as_of)
+            why += f"; showing {what} from {t:%a, %b} {t.day}, {t.strftime('%I:%M %p').lstrip('0')} ET"
+        self.notes[url] = why
 
-        all_items = house + senate + s_votes
-        for it in all_items:
+    def refresh(self):
+        """Rebuild the feed. Any part that fails keeps its copy from the previous feed (self.feed)."""
+        started = time.time()
+        prev, prev_status = self.feed, self.feed.get("status") or {}
+        now = now_et().isoformat()
+        self.failed, self.lost_days = set(), set()
+        self.good, self.notes = {}, {}
+        self.f.start()
+
+        def attempt(part, what, url, fn):
+            try:
+                out = fn()
+                if part not in self.failed:
+                    self.good[part] = now
+                return out
+            except Exception as e:
+                if not isinstance(e, SourceDown):
+                    traceback.print_exc()
+                self.keep(part, what, getattr(e, "url", url),
+                          str(e) if isinstance(e, SourceDown) else f"{type(e).__name__}: {str(e)[:120]}")
+                return None
+
+        prev_votes = {ch: [v for v in prev.get("votes", []) if v["chamber"] == ch] for ch in ("house", "senate")}
+        got = attempt("house", "House data", HOUSE_FLOOR_URL.rsplit("/", 1)[0], self.house)
+        if got:
+            house, h_day = got
+            h_feed = [i for i in house if i["ts"][:10] == h_day] if h_day else []
+            house_votes = [dict(i, is_roll=True) for i in house if i.get("vote") and i["vote"].get("roll")]
+            have = {v["id"] for v in house_votes}
+            house_votes += [v for v in prev_votes["house"] if v["ts"][:10] in self.lost_days and v["id"] not in have]
+        else:
+            house = h_feed = prev.get("house", [])
+            h_day, house_votes = prev_status.get("house_day"), prev_votes["house"]
+            self.learn_rules(house)
+
+        if hasattr(self, "_dems_cache"):
+            del self._dems_cache
+        got_s = attempt("senate", "Senate data", SENATE_LOG_URL, self.senate)
+        if got_s:
+            senate, s_votes, s_day = got_s
+        else:
+            senate, s_votes, s_day = prev.get("senate", []), prev_votes["senate"], prev_status.get("senate_day")
+
+        for it in (house if got else []) + (senate + s_votes if got_s else []):
             it["title"] = ((it.get("vote") or {}).get("title", "") or "") if it["chamber"] == "house" else ""
             for r in ([] if it["title"] else it.get("refs", [])):
-                t = self.titles.get(canon(r))
+                t = self.titles.get(bill_key(r, congress_of(it["ts"])))
                 if t:
                     it["title"] = t
                     break
 
-        try:
-            committees = self.committees()
-        except Exception:
-            traceback.print_exc()
-            committees = []
-        house_votes = [dict(i, is_roll=True) for i in house if i.get("vote") and i["vote"].get("roll")]
+        committees = attempt("committees", "the committee schedule", HEARINGS_URL, self.committees)
+        if committees is None:  # keep the last good schedule, minus the days that have passed
+            today = (self.fixed_date or now_et().date()).isoformat()
+            committees = [m for m in prev.get("committees", []) if m["day"] >= today]
+        for m in committees:
+            m["bill_keys"] = [k for k in (bill_key(r, congress_of(m["day"])) for r in m["refs"]) if k]
         votes = sorted(house_votes + s_votes, key=lambda x: x["ts"], reverse=True)
-        try:
-            bill_index = self.build_bills(house + senate + votes)
-        except Exception:
-            traceback.print_exc()
-            bill_index = {}
+        bill_index = attempt("bills", "bill pages", BILLSTATUS_URL.rsplit("/", 3)[0],
+                             lambda: self.build_bills(house + senate + votes))
+        if bill_index is None:
+            bill_index = prev.get("bills", {})
         for it in votes:
-            it.setdefault("bill_keys", sorted({canon(r) for r in it.get("refs", []) if BILL_CANON.match(canon(r))}))
-        h_feed = [i for i in house if i["ts"][:10] == h_day] if h_day else []
-        s_feed = senate
+            it.setdefault("bill_keys", item_keys(it))
+
+        # Parts showing an old copy first, then one line for each other source that had trouble.
+        errors = dict(self.notes)
+        hosts = {urllib.parse.urlsplit(u).netloc for u in errors}
+        for u, why in self.f.errors.items():
+            host = urllib.parse.urlsplit(u).netloc
+            if host not in hosts:
+                hosts.add(host)
+                errors[u] = why
+        for part, when in (prev_status.get("good") or {}).items():
+            self.good.setdefault(part, when)
+        # The feed is only as fresh as its newest chamber, so when both failed the page goes stale.
+        updated = max(self.good.get("house", ""), self.good.get("senate", "")) or now
         status = {
-            "updated": now_et().isoformat(), "took": round(time.time() - started, 1),
-            "house_day": h_day, "senate_day": s_day,
-            "errors": list(self.f.errors.items())[:6],
-            "now": {"house": self.now_line(h_feed), "senate": self.now_line(s_feed)},
+            "updated": updated, "took": round(time.time() - started, 1),
+            "house_day": h_day, "senate_day": s_day, "good": self.good,
+            "errors": list(errors.items())[:6],
+            "now": {"house": self.now_line(h_feed), "senate": self.now_line(senate)},
         }
+        self.f.save()
         with self.lock:
-            self.feed = {"house": h_feed, "senate": s_feed, "votes": votes, "bills": bill_index,
+            self.feed = {"house": h_feed, "senate": senate, "votes": votes, "bills": bill_index,
                          "committees": committees, "status": status}
 
     def loop(self, every: int):
@@ -1283,6 +1523,7 @@ class Engine:
 BILLSTATUS_URL = "https://www.govinfo.gov/bulkdata/BILLSTATUS/{c}/{t}/BILLSTATUS-{c}{t}{n}.xml"
 NEWS_URL = "https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
 BILL_CANON = re.compile(r"^(HR|S|HRES|SRES|HJRES|SJRES|HCONRES|SCONRES)(\d+)$")
+BILL_KEY = re.compile(r"^(\d+)" + BILL_CANON.pattern[1:])
 CG_TYPE = {"HR": "house-bill", "S": "senate-bill", "HRES": "house-resolution", "SRES": "senate-resolution",
            "HJRES": "house-joint-resolution", "SJRES": "senate-joint-resolution",
            "HCONRES": "house-concurrent-resolution", "SCONRES": "senate-concurrent-resolution"}
@@ -1297,9 +1538,10 @@ SLIM = ("id", "chamber", "ts", "approx", "text", "kind", "badge", "label", "expl
         "refs", "about", "pending", "is_roll", "dateonly", "source", "notes", "link", "wrap")
 
 
-def bill_display(canon_ref: str) -> str:
-    m = BILL_CANON.match(canon_ref)
-    return f"{DISPLAY[m.group(1)]} {m.group(2)}" if m else canon_ref
+def bill_display(key: str) -> str:
+    """ "119HR1" -> "H.R. 1" """
+    m = BILL_KEY.match(key)
+    return f"{DISPLAY[m.group(2)]} {m.group(3)}" if m else key
 
 
 def plain_name(title: str) -> str:
@@ -1397,7 +1639,7 @@ def parse_news(rss: bytes, limit: int = 8) -> list[dict]:
     return out
 
 
-def billstatus_items(canon_ref: str, info: dict, about: str = "") -> list[dict]:
+def billstatus_items(key: str, info: dict, about: str = "") -> list[dict]:
     acts = info.get("actions", [])
     nonloc_floor_days = {a["date"] for a in acts if a["type"] in ("Floor", "ResolvingDifferences", "Veto")
                          and a["src_code"] != "9" and a["src"] != "Library of Congress"}
@@ -1409,14 +1651,14 @@ def billstatus_items(canon_ref: str, info: dict, about: str = "") -> list[dict]:
         if loc and a["type"] == "IntroReferral" and any(
                 x["type"] == "IntroReferral" and x["date"] == a["date"] and x is not a for x in acts):
             continue
-        key = (a["date"], a["text"][:80].lower())
-        if key in seen or not a["date"]:
+        same = (a["date"], a["text"][:80].lower())
+        if same in seen or not a["date"]:
             continue
-        seen.add(key)
+        seen.add(same)
         chamber = "house" if "House" in a["src"] or a["code"].startswith("H") else \
             "senate" if "Senate" in a["src"] else "congress"
         ts = f"{a['date']}T{a['time'] or '12:00:00'}-05:00"
-        it = {"id": f"bs-{canon_ref}-{i}", "chamber": chamber, "ts": ts, "dateonly": not a["time"],
+        it = {"id": f"bs-{key}-{i}", "chamber": chamber, "ts": ts, "dateonly": not a["time"],
               "text": a["text"], "refs": [], "source": "Congress.gov"}
         if a["type"] in STAGE:
             badge, label = STAGE[a["type"]]
@@ -1485,15 +1727,24 @@ def main(argv=None):
     fixed = dt.date.fromisoformat(args.date) if args.date else None
     engine = Engine(Path(args.data), args.days, fixed)
     if args.once:
-        engine.refresh()
         out = Path(args.out)
         out.mkdir(parents=True, exist_ok=True)
-        (out / "feed.json").write_text(json.dumps(engine.feed))
+        feed_path = out / "feed.json"
+        if feed_path.exists() and not fixed:  # the last good feed, for any part that fails this time
+            try:
+                engine.feed = json.loads(feed_path.read_text())
+            except ValueError:
+                print("The previous feed.json can't be read; starting fresh.", file=sys.stderr)
+        engine.refresh()
+        tmp = out / "feed.json.tmp"
+        tmp.write_text(json.dumps(engine.feed))
+        os.replace(tmp, feed_path)
         bdir = out / "bills"
         bdir.mkdir(exist_ok=True)
-        for old in bdir.glob("*.json"):
-            if old.stem.upper() not in engine.bills:
-                old.unlink()
+        if not engine.failed:  # after a failure a bill may only look unused, so leave its page alone
+            for old in bdir.glob("*.json"):
+                if old.stem.upper() not in engine.bills:
+                    old.unlink()
         for k, b in engine.bills.items():
             (bdir / f"{k.lower()}.json").write_text(json.dumps(b))
         st = engine.feed["status"]
