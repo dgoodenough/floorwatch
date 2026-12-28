@@ -108,7 +108,7 @@ class Case(unittest.TestCase):
         self.assertEqual((len(feed["house"]), len(feed["senate"]), len(feed["committees"])), (2, 1, 1))
         self.assertEqual(len(self.senate_votes(feed)), 2)
         self.assertEqual(feed["status"]["errors"], [])
-        self.assertEqual(self.bill_files(), {"hr1234", "s88", "s99"})
+        self.assertEqual(self.bill_files(), {"119hr1234", "119s88", "119s99"})
         return feed
 
 
@@ -133,7 +133,7 @@ class PartRaises(Case):
         self.assertEqual(self.senate_votes(new), self.senate_votes(old))
         self.assertEqual(new["status"]["senate_day"], "2026-11-17")
         self.assertIn(SENATE_NOTE, new["status"]["errors"][0][1])
-        self.assertEqual(self.bill_files(), {"hr1234", "s88", "s99"})
+        self.assertEqual(self.bill_files(), {"119hr1234", "119s88", "119s99"})
 
     def test_committees_keeps_only_days_still_ahead(self):
         self.good_run()
@@ -148,7 +148,7 @@ class PartRaises(Case):
         old = self.good_run()
         new = self.run_once("build_bills")
         self.assertEqual(new["bills"], old["bills"])
-        self.assertEqual(self.bill_files(), {"hr1234", "s88", "s99"})
+        self.assertEqual(self.bill_files(), {"119hr1234", "119s88", "119s99"})
         self.assertEqual(len(new["status"]["errors"]), 1)
 
     def test_everything(self):
@@ -226,7 +226,7 @@ class SourceFails(Case):
                 new = self.run_once()
                 self.assertEqual([i["id"] for i in new["senate"]], [i["id"] for i in old["senate"]])
                 self.assertEqual(self.senate_votes(new), self.senate_votes(old))
-                self.assertEqual(self.bill_files(), {"hr1234", "s88", "s99"})
+                self.assertEqual(self.bill_files(), {"119hr1234", "119s88", "119s99"})
                 self.assertIn("www.senate.gov", new["status"]["errors"][0][0])
 
     def test_senate_log_still_updates_without_the_vote_list(self):

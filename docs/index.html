@@ -293,7 +293,7 @@ function voteHtml(it){
   </div>`;
 }
 function chip(key){
-  const b = (S.data && S.data.bills || {})[key] || {ref:key, name:""};
+  const b = (S.data && S.data.bills || {})[key] || {ref:bareKey(key), name:""};
   return `<a class="billchip" href="#bill-${key.toLowerCase()}" title="${esc(b.name)}"><b>${esc(b.ref)}</b>${b.name?`<span>${esc(b.name)}</span>`:""}</a>`;
 }
 function chips(keys){ return (keys||[]).map(chip).join(""); }
@@ -324,8 +324,12 @@ function keep(it){
     if(!S.q.toLowerCase().split(/\s+/).every(w=>hay.includes(w))) return false; }
   return true;
 }
-const billOf = it => { if(it.about){ const k = it.about.replace(/[^A-Za-z0-9]/g,"").toUpperCase(); if(/^(HR|S|HRES|SRES|HJRES|SJRES|HCONRES|SCONRES)\d+$/.test(k)) return k; }
-  return (it.bill_keys||[]).find(k=>!k.startsWith("HRES")) || (it.bill_keys||[])[0] || null; };
+// Bill keys start with the Congress ("119HR1"), because every Congress starts again at H.R. 1.
+const bareKey = k => k.replace(/^\d+/, "");
+// Links made before keys had a Congress ("#bill-hr1") are all from the 119th.
+const fullKey = k => !k || !S.data || (S.data.bills||{})[k] || k !== bareKey(k) ? k : "119"+k;
+const billOf = it => { const keys = it.bill_keys||[], about = (it.about||"").replace(/[^A-Za-z0-9]/g,"").toUpperCase();
+  return keys.find(k=>bareKey(k)===about) || keys.find(k=>!bareKey(k).startsWith("HRES")) || keys[0] || null; };
 const bname = k => { const b = k && (S.data.bills||{})[k]; return b ? (b.name || b.ref) : ""; };
 function headline(it){
   if(it.wrap) return esc(it.text.length > 150 ? it.text.slice(0,150)+"…" : it.text) + `<span class="tag b-routine">WRAP-UP · NO ROLL CALL</span>`;
@@ -425,7 +429,7 @@ function feedHtml(list){
     const t0 = new Date(g.items[0].ts);
     if(prevT) out += gapHtml((prevT - t0)/36e5);
     if(g.key && (g.items.length > 1 || tierOf(g.items[0]) <= 3)){
-      const b = (S.data.bills||{})[g.key] || {ref:g.key};
+      const b = (S.data.bills||{})[g.key] || {ref:bareKey(g.key)};
       out += `<div class="story-h"><span class="ev-t"></span><span class="ev-r"></span><a href="#bill-${g.key.toLowerCase()}"><span class="nm">${esc(b.name||b.ref)}</span><span class="rf">${esc(b.ref)} ›</span></a></div><div class="story-b">`;
       g.items.forEach((it,i)=>{ if(i) out += gapHtml((new Date(g.items[i-1].ts)-new Date(it.ts))/36e5); out += evHtml(it, true); });
       out += `</div>`;
@@ -453,7 +457,7 @@ function renderNow(){
     const sess = !ns.on ? ns.s : (day && day < new Date(Date.now()-5*36e5).toISOString().slice(0,10) ? `Last met ${fmtDay(day+"T12:00")}` : "In session");
     out.push(`<div class="hero-c ${ch}"><div class="hero-k">${ch.toUpperCase()} <span class="st"><span class="sdot ${ns.on?"":"off"}"></span> ${esc(sess)}</span></div>
       <div class="hero-s">${ns.s}</div>
-      ${k?`<a class="link" href="#bill-${k.toLowerCase()}">${esc(((S.data.bills||{})[k]||{}).ref||k)}: bill page and history ›</a>`:""}
+      ${k?`<a class="link" href="#bill-${k.toLowerCase()}">${esc(((S.data.bills||{})[k]||{}).ref||bareKey(k))}: bill page and history ›</a>`:""}
       ${n.explain?`<div class="hero-w">${esc(n.explain)}</div>`:""}
       ${n.next?`<div class="hero-n"><b>NEXT</b>${esc(n.next)}</div>`:""}</div>`);
   }
@@ -469,7 +473,7 @@ function committeesHtml(){
   const shown = S.allCmte ? all : all.filter(m=>m.day===first);
   let lastDay = "";
   const rows = shown.map(m => { const head = m.day!==lastDay ? `<div class="cm-day">${m.day===today?"Today":new Date(m.day+"T12:00").toLocaleDateString([], {weekday:"long", month:"short", day:"numeric"})}</div>` : ""; lastDay = m.day;
-    const keys = (m.refs||[]).map(r=>r.replace(/[^A-Za-z0-9]/g,"").toUpperCase()).filter(k=>(S.data.bills||{})[k]);
+    const keys = (m.bill_keys||[]).filter(k=>(S.data.bills||{})[k]);
     return head + `<div class="cm"><span class="cm-t">${esc(m.time.replace(/^0/,""))}</span><div><b>${esc(m.committee)}</b>
       ${m.nomination?`<span class="tag b-schedule">NOMINEES</span>`:""}${m.markup?`<span class="tag b-amendment">VOTING ON BILLS</span>`:""}
       <div class="cm-m">${esc(m.matter.length>170?m.matter.slice(0,170)+"…":m.matter)} <span class="src">${esc(m.room)}</span></div>${keys.length?chips(keys):""}</div></div>`; }).join("");
@@ -560,8 +564,8 @@ function renderBill(){
   const key = S.billKey, b = billCache[key], el = $("#billView");
   const idx = (S.data && S.data.bills || {})[key] || {};
   const back = `<a class="bv-back" href="#">← Back to the floor</a>`;
-  if(!b){ el.innerHTML = back + `<div class="empty" style="margin-top:14px">Loading ${esc(idx.ref||key)}…</div>`; return; }
-  if(b.missing){ el.innerHTML = back + `<div class="empty" style="margin-top:14px">No page for ${esc(idx.ref||key)} yet. It appears after the bill shows up on the floor or in a vote.</div>`; return; }
+  if(!b){ el.innerHTML = back + `<div class="empty" style="margin-top:14px">Loading ${esc(idx.ref||bareKey(key))}…</div>`; return; }
+  if(b.missing){ el.innerHTML = back + `<div class="empty" style="margin-top:14px">No page for ${esc(idx.ref||bareKey(key))} yet. It appears after the bill shows up on the floor or in a vote.</div>`; return; }
 
   // ---- right: about the bill
   const groups = {}; for(const l of b.links){ (groups[l.kind] = groups[l.kind] || []).push(l); }
@@ -572,14 +576,14 @@ function renderBill(){
      : `<li class="src">No recent coverage found${recent?"":" (news is only looked up for bills active in the last two weeks)"}.</li>`;
   const latestReal = [...b.timeline].sort((x,y)=>y.ts.localeCompare(x.ts)).find(t=>t.kind==="final" && t.vote && t.vote.result);
   const side = `<div class="box">
-      <div class="bv-ref" style="margin-top:2px">${esc(b.ref)} · ${esc(b.congress)}th Congress${b.policy?" · "+esc(b.policy):""}</div>
+      <div class="bv-ref" style="margin-top:2px">${esc(b.ref)} · ${esc(b.congress_name || b.congress+"th")} Congress${b.policy?" · "+esc(b.policy):""}</div>
       <div class="bv-name">${esc(b.name || b.ref)}</div>
       ${b.aka ? `<div class="bv-off">Originally: ${esc(b.aka)}</div>` : (b.official && b.official!==b.name ? `<div class="bv-off">${esc(b.official)}</div>`:"")}
       ${b.aka ? `<div class="vehicle"><b>Shell bill.</b> This bill number is being used to carry different legislation. The floor now calls it the
         <em>${esc(b.name)}</em>, but its sponsor, summary and earlier votes belong to the original text (the ${esc(b.aka)}).</div>` : ""}
       <div class="bv-meta">${b.sponsor?(b.aka?"Original sponsor: ":"Sponsor: ")+esc(b.sponsor):""}${b.introduced?"<br>Introduced "+esc(new Date(b.introduced+"T12:00").toLocaleDateString([], {month:"long",day:"numeric",year:"numeric"})):""}</div>
       ${latestReal?`<div class="bv-meta" style="margin-top:8px"><b style="color:var(--ink)">Latest real vote:</b> ${headline(latestReal)} in the ${esc(latestReal.chamber==="house"?"House":"Senate")}, ${esc(new Date(latestReal.ts).toLocaleDateString([], {month:"short",day:"numeric",year:"numeric"}))} ${(latestReal.vote.yeas||latestReal.vote.nays)?`(${latestReal.vote.yeas}–${latestReal.vote.nays})`:(latestReal.vote.voice?"(voice vote)":"")}${b.aka?" · on the original text":""}</div>`:""}
-      ${b.rule_for?`<div class="measure" style="margin-top:8px">This resolution sets the debate rules for ${chips([b.rule_for.replace(/[^A-Za-z0-9]/g,"").toUpperCase()])}</div>`:""}
+      ${b.rule_for?`<div class="measure" style="margin-top:8px">This resolution sets the debate rules for ${chips([b.rule_for_key || b.rule_for.replace(/[^A-Za-z0-9]/g,"").toUpperCase()])}</div>`:""}
     </div>
     ${b.summary ? (b.aka
       ? `<details class="box"><summary><h3 style="display:inline">CRS summary of the original text (${esc(b.aka)})</h3></summary><div class="summary">${esc(b.summary.length>900?b.summary.slice(0,900)+"…":b.summary)}</div><div class="src" style="margin-top:6px">There's no official summary of the new text yet. The links below have the latest bill text.</div></details>`
@@ -632,8 +636,8 @@ function renderBill(){
 }
 function route(){
   const m = location.hash.match(/^#bill-([a-z0-9]+)$/i);
-  S.billKey = m ? m[1].toUpperCase() : null;
-  if(S.billKey){ window.scrollTo(0,0); loadBill(S.billKey); }
+  S.billKey = m ? fullKey(m[1].toUpperCase()) : null;
+  if(S.billKey){ window.scrollTo(0,0); if(S.data) loadBill(S.billKey); }   // else load() does, once it has the feed
   render();
 }
 window.addEventListener("hashchange", route);
@@ -680,6 +684,7 @@ async function fetchFeed(){
 async function load(){
   try{ S.data = await fetchFeed(); S.lastOk = Date.now(); }
   catch(e){ /* keep showing the last data */ }
+  S.billKey = fullKey(S.billKey);
   if(S.billKey) loadBill(S.billKey);
   render();
 }
