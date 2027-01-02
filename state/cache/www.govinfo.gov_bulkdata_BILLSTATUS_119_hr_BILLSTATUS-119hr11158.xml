@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<billStatus>
+  <version>3.0.0</version>
+  <bill>
+    <number>11158</number>
+    <updateDate>2026-12-21T16:47:11Z</updateDate>
+    <updateDateIncludingText>2026-12-21T16:47:11Z</updateDateIncludingText>
+    <originChamber>House</originChamber>
+    <originChamberCode>H</originChamberCode>
+    <type>HR</type>
+    <introducedDate>2026-11-24</introducedDate>
+    <congress>119</congress>
+    <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/11158</legislationUrl>
+    <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 178 (Tuesday, November 24, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. HIGGINS of Louisiana:H.R. 11158.Congress has the power to enact this legislation pursuantto the following:Article I, Section 8 of the U.S. Constitution[Page H6334]</pre>]]></constitutionalAuthorityStatementText>
+    <committees>
+      <item>
+        <systemCode>hsju00</systemCode>
+        <name>Judiciary Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-11-24T17:02:00Z</date>
+          </item>
+        </activities>
+      </item>
+    </committees>
+    <relatedBills>
+      <item>
+        <title>Ensuring United Families at the Border Act</title>
+        <congress>119</congress>
+        <number>61</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2025-01-03</actionDate>
+          <text>Referred to the House Committee on the Judiciary.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Permanent Trump Secure Border Act</title>
+        <congress>119</congress>
+        <number>9199</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-07-07</actionDate>
+          <text>Referred to the Subcommittee on Oversight, Investigations, and Accountability.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+      <item>
+        <title>Secure the Border Act of 2026</title>
+        <congress>119</congress>
+        <number>9200</number>
+        <type>HR</type>
+        <latestAction>
+          <actionDate>2026-07-07</actionDate>
+          <text>Referred to the Subcommittee on Transportation and Maritime Security.</text>
+        </latestAction>
+        <relationshipDetails>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>CRS</identifiedBy>
+          </item>
+        </relationshipDetails>
+      </item>
+    </relatedBills>
+    <actions>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>22:52:51</actionTime>
+        <text>On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 204 - 213 (Roll no. 370).</text>
+        <type>Floor</type>
+        <actionCode>H37300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>370</rollNumber>
+            <url>https://clerk.house.gov/evs/2026/roll370.xml</url>
+            <chamber>House</chamber>
+            <congress>119</congress>
+            <date>2026-12-17T03:52:51Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>22:52:51</actionTime>
+        <text>Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 204 - 213 (Roll no. 370).</text>
+        <type>Floor</type>
+        <actionCode>9000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>370</rollNumber>
+            <url>https://clerk.house.gov/evs/2026/roll370.xml</url>
+            <chamber>House</chamber>
+            <congress>119</congress>
+            <date>2026-12-17T03:52:51Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>22:50:05</actionTime>
+        <text>Considered as unfinished business. (consideration: CR H7508-7509)</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>14:35:22</actionTime>
+        <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+        <type>Floor</type>
+        <actionCode>H37220</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>14:05:17</actionTime>
+        <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 11158.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>14:05:14</actionTime>
+        <text>Considered under suspension of the rules. (consideration: CR H7275-7279; text: CR H7275-7276)</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>14:05:01</actionTime>
+        <text>Ms. Lee (FL) moved to suspend the rules and pass the bill.</text>
+        <type>Floor</type>
+        <actionCode>H30300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-11-24</actionDate>
+        <text>Referred to the House Committee on the Judiciary.</text>
+        <type>IntroReferral</type>
+        <actionCode>H11100</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsju00</systemCode>
+            <name>Judiciary Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-11-24</actionDate>
+        <text>Introduced in House</text>
+        <type>IntroReferral</type>
+        <actionCode>Intro-H</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-11-24</actionDate>
+        <text>Introduced in House</text>
+        <type>IntroReferral</type>
+        <actionCode>1000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+    </actions>
+    <sponsors>
+      <item>
+        <bioguideId>H001077</bioguideId>
+        <fullName>Rep. Higgins, Clay [R-LA-3]</fullName>
+        <firstName>Clay</firstName>
+        <lastName>Higgins</lastName>
+        <party>R</party>
+        <state>LA</state>
+        <district>3</district>
+        <isByRequest>N</isByRequest>
+      </item>
+    </sponsors>
+    <policyArea>
+      <name>Immigration</name>
+    </policyArea>
+    <subjects>
+      <legislativeSubjects/>
+      <policyArea>
+        <name>Immigration</name>
+        <updateDate>2026-11-25T16:00:22Z</updateDate>
+      </policyArea>
+    </subjects>
+    <summaries>
+      <summary>
+        <versionCode>00</versionCode>
+        <actionDate>2026-11-24</actionDate>
+        <actionDesc>Introduced in House</actionDesc>
+        <updateDate>2026-12-11T16:27:04Z</updateDate>
+        <text><![CDATA[<p><strong>Unaccompanied Children Protection and Accountability Act</strong></p><p>This bill generally addresses the detention, removal, and other rights of children who are non-U.S. nationals (<em>aliens</em> under federal law), including by revising detention restrictions and expanding expedited repatriation.</p><p>First, the bill addresses the detention of accompanied children by</p><ul><li>providing that there is no presumption against detaining such a child;</li><li>requiring detention to be governed by specified sections of the Immigration and Nationality Act, notwithstanding other laws, rulings, and settlements such as the 1997 <em>Flores </em>agreement, which places restrictions on the detention of minors; and</li><li>requiring an adult and their child to be detained together if the adult unlawfully enters the United States with the child and faces only a misdemeanor unlawful-entry charge.</li></ul><p>The bill also expands and revises expedited return procedures for certain unaccompanied children (children who are not trafficking victims nor at risk of trafficking and who lack a credible fear of persecution in the country of return), including by</p><ul><li>applying expedited repatriation rules currently applicable to inadmissible children from Canada and Mexico to those from other countries; and</li><li>eliminating the required determination that a child is able to independently and voluntarily decide to return.</li></ul><p>The bill also revises requirements for transferring certain unaccompanied children to the&nbsp;Department of Health and Human Services. For example, it extends the transfer deadline from 72 hours to 30 days.</p><p>Finally, the bill requires that representation for an unaccompanied child be provided at no cost to the government and restricts special immigrant juvenile status.</p>]]></text>
+      </summary>
+    </summaries>
+    <title>Unaccompanied Children Protection and Accountability Act</title>
+    <titles>
+      <item>
+        <titleType>Display Title</titleType>
+        <titleTypeCode>45</titleTypeCode>
+        <title>Unaccompanied Children Protection and Accountability Act</title>
+        <updateDate>2026-11-25T10:23:36Z</updateDate>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Introduced</titleType>
+        <titleTypeCode>101</titleTypeCode>
+        <title>Unaccompanied Children Protection and Accountability Act</title>
+        <updateDate>2026-11-25T10:23:35Z</updateDate>
+        <billTextVersionName>Introduced in House</billTextVersionName>
+        <billTextVersionCode>IH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title as Introduced</titleType>
+        <titleTypeCode>6</titleTypeCode>
+        <title>To reform certain standards with respect to family detention, repatriation of an unaccompanied alien child, and special immigrant juvenile status, and for other purposes.</title>
+        <updateDate>2026-11-25T10:18:55Z</updateDate>
+        <billTextVersionName>Introduced in House</billTextVersionName>
+        <billTextVersionCode>IH</billTextVersionCode>
+      </item>
+    </titles>
+    <textVersions>
+      <item>
+        <type>Introduced in House</type>
+        <date>2026-11-24T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr11158ih/xml/BILLS-119hr11158ih.xml</url>
+          </item>
+        </formats>
+      </item>
+    </textVersions>
+    <latestAction>
+      <actionDate>2026-12-16</actionDate>
+      <text>On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 204 - 213 (Roll no. 370).</text>
+      <actionTime>22:52:51</actionTime>
+    </latestAction>
+  </bill>
+  <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:format>text/xml</dc:format>
+    <dc:language>EN</dc:language>
+    <dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+    <dc:contributor>Congressional Research Service, Library of Congress</dc:contributor>
+    <dc:description>This file contains bill summaries and statuses for federal legislation. A bill summary describes the most significant provisions of a piece of legislation and details the effects the legislative text may have on current law and federal programs. Bill summaries are authored by the Congressional Research Service (CRS) of the Library of Congress. As stated in Public Law 91-510 (2 USC 166 (d)(6)), one of the duties of CRS is "to prepare summaries and digests of bills and resolutions of a public general nature introduced in the Senate or House of Representatives". For more information, refer to the User Guide that accompanies this file.</dc:description>
+  </dublinCore>
+</billStatus>

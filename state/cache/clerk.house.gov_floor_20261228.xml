@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<legislative_activity>
+<legislative_header>CURRENT HOUSE FLOOR PROCEEDINGS</legislative_header>
+<legislative_day date="20261228" previous-legislative-day-convened="20261224T11:00:00">LEGISLATIVE DAY OF DECEMBER 28, 2026 </legislative_day>
+<legislative_congress congress="119" session="2"> 119TH CONGRESS - SECOND SESSION </legislative_congress>
+<language>en-us</language>
+<copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+<pubDate>Tue, 29 Dec 2026 23:45:02 EST</pubDate>
+<floor_actions>
+<legislative_day_finished next-legislative-day-convenes="20261231T15:00">Yes</legislative_day_finished>
+<floor_action act-id="H61000" update-date-time="20261228T10:41" unique-id="51176">
+<action_time for-search="20261228T10:33:40">10:33:40 A.M. -</action_time>
+<action_description>
+The Speaker announced that the House do now adjourn. The next meeting is scheduled for 3:00 p.m. on December 31, 2026.
+</action_description>
+</floor_action>
+<floor_action act-id="H2C000" update-date-time="20261228T10:33" unique-id="51174">
+<action_time for-search="20261228T10:32:59">10:32:59 A.M. -</action_time>
+<action_description>
+PLEDGE OF ALLEGIANCE - The Chair led the House in reciting the Pledge of Allegiance to the Flag.
+</action_description>
+</floor_action>
+<floor_action act-id="H8D000" update-date-time="20261228T10:32" unique-id="51173">
+<action_time for-search="20261228T10:31:15">10:31:15 A.M. -</action_time>
+<action_description>
+SPEAKER'S APPROVAL OF THE JOURNAL - Pursuant to clause 13 of Rule I, the Journal of the last day's proceedings was approved.
+</action_description>
+</floor_action>
+<floor_action act-id="H21000" update-date-time="20261228T10:32" unique-id="51172">
+<action_time for-search="20261228T10:30:51">10:30:51 A.M. -</action_time>
+<action_description>
+Today's prayer was offered by Pastor Zack Randles, Waterfront Church, Washington DC
+</action_description>
+</floor_action>
+<floor_action act-id="H22000" update-date-time="20261228T10:32" unique-id="51171">
+<action_time for-search="20261228T10:30:24">10:30:24 A.M. -</action_time>
+<action_description>
+The Speaker designated the Honorable Steve Womack to act as Speaker pro tempore for today.
+</action_description>
+</floor_action>
+<floor_action act-id="H20100" update-date-time="20261228T10:30" unique-id="51170">
+<action_time for-search="20261228T10:30:00">10:30:00 A.M. -</action_time>
+<action_description>
+The House convened, starting a new legislative day.
+</action_description>
+</floor_action>
+</floor_actions>
+</legislative_activity>
